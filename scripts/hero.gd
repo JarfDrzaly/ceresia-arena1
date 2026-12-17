@@ -1,0 +1,368 @@
+extends Node2D
+## Dani or Angela. The lead is player controlled, the partner follows and can't be hurt.
+
+const T = preload("res://scripts/tuning.gd")
+const Art = preload("res://scripts/art.gd")
+const RADIUS := 6.0
+
+var arena: Node2D
+var who := "dani"
+var facing := Vector2.RIGHT
+var vel := Vector2.ZERO
+var z := 0.0
+var vz := 0.0
+var max_hp := T.START_HP
+var hp := T.START_HP
+var max_mp := T.START_MP
+var mp := float(T.START_MP)
+var spell_i := 0
+var safe_t := 0.0
+var hurt_t := 0.0
+var down_t := 0.0
+var run_t := 0.0
+var walk_t := 0.0
+
+var action := ""          # "", "swing", "heavy" or "cast"
+var action_t := 0.0
+var already_hit: Array = []
+var charging := false
+var charge_t := 0.0
+var heavy_ready := false
+var spell_charging := false
+var spell_charge_t := 0.0
+var attack_buffer := 0.0
+var spell_buffer := 0.0
+var jump_buffer := 0.0
+
+
+func restart(at: Vector2) -> void:
+	position = at
+	facing = Vector2.RIGHT
+	z = 0.0
+	vz = 0.0
+	max_hp = T.START_HP
+	hp = max_hp
+	max_mp = T.START_MP
+	mp = float(max_mp)
+	spell_i = 0
+	safe_t = 0.0
+	hurt_t = 0.0
+	down_t = 0.0
+	cancel()
+
+
+func cancel() -> void:
+	action = ""
+	charging = false
+	charge_t = 0.0
+	heavy_ready = false
+	spell_charging = false
+	spell_charge_t = 0.0
+	attack_buffer = 0.0
+	spell_buffer = 0.0
+	jump_buffer = 0.0
+	vel = Vector2.ZERO
+	run_t = 0.0
+
+
+## Remembers button presses for a moment so none are lost during hit-stop or recovery.
+func poll() -> void:
+	if Input.is_action_just_pressed("attack"):
+		attack_buffer = 0.18
+	if Input.is_action_just_pressed("spell"):
+		spell_buffer = 0.18
+	if Input.is_action_just_pressed("jump"):
+		jump_buffer = 0.12
+	if Input.is_action_just_pressed("spell_next"):
+		_cycle(1)
+	if Input.is_action_just_pressed("spell_prev"):
+		_cycle(-1)
+
+
+func _cycle(step: int) -> void:
+	spell_i = posmod(spell_i + step, arena.rank)
+	spell_charging = false
+	arena.sfx.play("tick")
+
+
+func _common(dt: float) -> void:
+	safe_t = maxf(0.0, safe_t - dt)
+	hurt_t = maxf(0.0, hurt_t - dt)
+	if down_t > 0.0:
+		down_t -= dt
+		if down_t <= 0.0:
+			hp = ceili(max_hp / 2.0)
+	mp = minf(max_mp, mp + T.MP_REGEN * dt)
+	if z > 0.0 or vz > 0.0:
+		vz -= T.GRAVITY * dt
+		z = maxf(0.0, z + vz * dt)
+		if z == 0.0:
+			vz = 0.0
+	queue_redraw()
+
+
+func tick_partner(dt: float) -> void:
+	_common(dt)
+	if down_t > 0.0:
+		return
+	var to: Vector2 = arena.lead().position - position
+	var dist := to.length()
+	if dist > 26.0:
+		var step := minf((dist - 26.0) * 6.0, T.RUN_SPEED * 1.15)
+		position = arena.collide(position + to.normalized() * step * dt, RADIUS)
+		facing = Vector2.from_angle(snappedf(to.angle(), PI / 4.0))
+		walk_t += dt * step / 60.0
+
+
+func tick_lead(dt: float) -> void:
+	_common(dt)
+	attack_buffer -= dt
+	spell_buffer -= dt
+	jump_buffer -= dt
+
+	if hurt_t > 0.0:
+		vel = vel.move_toward(Vector2.ZERO, 500.0 * dt)
+		position = arena.collide(position + vel * dt, RADIUS)
+		return
+
+	var dir := Input.get_vector("move_left", "move_right", "move_up", "move_down", 0.3)
+	if dir != Vector2.ZERO:
+		dir = Vector2.from_angle(snappedf(dir.angle(), PI / 4.0))
+	_move(dir, dt)
+	if jump_buffer > 0.0 and z == 0.0 and action == "":
+		jump_buffer = 0.0
+		vz = T.JUMP_VELOCITY
+		z = 0.01
+		arena.sfx.play("jump")
+	_weapon(dt)
+	_magic(dt)
+
+
+func _move(dir: Vector2, dt: float) -> void:
+	if dir != Vector2.ZERO:
+		run_t += dt
+		if action == "":
+			facing = dir
+	else:
+		run_t = 0.0
+	var speed := lerpf(T.WALK_SPEED, T.RUN_SPEED, clampf((run_t - T.RUN_DELAY) / T.RUN_BUILDUP, 0.0, 1.0))
+	if action == "swing" or action == "heavy":
+		speed *= T.WEAPONS[who][action]["move"]
+		run_t = 0.0
+	elif action == "cast":
+		speed = 0.0
+	elif (charging and charge_t > 0.2) or spell_charging:
+		speed = T.WALK_SPEED * 0.65
+		run_t = 0.0
+	vel = vel.move_toward(dir * speed, (T.ACCEL if dir != Vector2.ZERO else T.FRICTION) * dt)
+	position = arena.collide(position + vel * dt, RADIUS)
+	walk_t = walk_t + vel.length() * dt / 60.0 if vel.length() > 5.0 else 0.0
+
+
+func _weapon(dt: float) -> void:
+	if action == "swing" or action == "heavy":
+		var w: Dictionary = T.WEAPONS[who][action]
+		var before := action_t
+		action_t += dt
+		if before < w["startup"] and action_t >= w["startup"]:
+			arena.sfx.play("slam" if w.has("radius") else "swing")
+			if w.has("radius"):
+				arena.add_fx("slam", position + facing * 26.0, {"size": w["radius"]})
+				arena.shake = 3.0
+		if action_t >= w["startup"] and action_t < w["startup"] + w["active"] + dt:
+			_strike(w)
+		if action_t >= w["startup"] + w["active"] + w["recover"]:
+			action = ""
+
+	if attack_buffer > 0.0 and action == "":
+		attack_buffer = 0.0
+		_begin("swing")
+		charging = true
+		charge_t = 0.0
+	if charging:
+		var need: float = T.WEAPONS[who]["charge_time"]
+		if Input.is_action_pressed("attack"):
+			if charge_t < need and charge_t + dt >= need:
+				arena.sfx.play("ready")
+			charge_t += dt
+		else:
+			heavy_ready = charge_t >= need
+			charging = false
+	if heavy_ready and action == "":
+		heavy_ready = false
+		_begin("heavy")
+
+
+func _begin(kind: String) -> void:
+	action = kind
+	action_t = 0.0
+	already_hit.clear()
+
+
+func _strike(w: Dictionary) -> void:
+	for s in arena.slimes.duplicate():
+		if already_hit.has(s):
+			continue
+		var hit := false
+		if w.has("radius"):
+			hit = s.position.distance_to(position + facing * 26.0) <= w["radius"] + T.SLIME_RADIUS
+		else:
+			var to: Vector2 = s.position - position
+			var in_arc := absf(facing.angle_to(to)) <= deg_to_rad(w["arc"])
+			hit = to.length() <= w["reach"] + T.SLIME_RADIUS and (in_arc or to.length() < 12.0)
+		if hit:
+			already_hit.append(s)
+			var push: Vector2 = (s.position - position).normalized()
+			s.take_hit(w["damage"], push * w["knock"])
+
+
+func _magic(dt: float) -> void:
+	if action == "cast":
+		action_t += dt
+		if action_t >= T.CAST_TIME:
+			action = ""
+	if spell_charging:
+		spell_charge_t += dt
+		if spell_charge_t >= T.ARROW_CHARGE and spell_charge_t - dt < T.ARROW_CHARGE:
+			arena.sfx.play("ready")
+		if not Input.is_action_pressed("spell") and action == "":
+			spell_charging = false
+			_cast(3 if spell_charge_t >= T.ARROW_CHARGE else 1)
+		return
+	if spell_buffer > 0.0 and action == "":
+		spell_buffer = 0.0
+		charging = false
+		var spell: Dictionary = T.SPELLS[who][spell_i]
+		if mp < spell["cost"]:
+			arena.sfx.play("deny")
+		elif spell["id"] == "arrow":
+			spell_charging = true
+			spell_charge_t = 0.0
+		else:
+			_cast(1)
+
+
+func _cast(count: int) -> void:
+	var spell: Dictionary = T.SPELLS[who][spell_i]
+	mp -= spell["cost"]
+	_begin("cast")
+	var opts := {"dir": facing, "damage": spell["damage"], "freeze": spell.get("freeze", 0.0)}
+	var id: String = spell["id"]
+	if id == "arrow":
+		for i in count:
+			var o := opts.duplicate()
+			o["dir"] = facing.rotated((i - (count - 1) / 2.0) * 0.6)
+			o["delay"] = i * 0.07
+			arena.add_fx("arrow", position + facing * 10.0 + Vector2(0, -10), o)
+	elif id == "volcano":
+		arena.star_t = 1.1
+		arena.add_fx("volcano", position, opts)
+	elif id == "thorn":
+		arena.add_fx("thorn", position, opts)
+	else:
+		arena.add_fx(id, position + facing * 6.0, opts)
+	arena.sfx.play("ice" if id == "shatter" or id == "prowler" else "fire")
+
+
+func hurt(amount: int, push: Vector2) -> void:
+	if safe_t > 0.0 or down_t > 0.0 or self != arena.lead():
+		return
+	cancel()
+	hp = maxi(0, hp - amount)
+	safe_t = T.HURT_SAFE_TIME
+	hurt_t = 0.22
+	vel = push
+	arena.hitstop = 0.06
+	arena.shake = 2.5
+	arena.sfx.play("hurt")
+	if hp == 0:
+		down_t = T.DOWN_TIME
+		arena.hero_fainted()
+
+
+func _draw() -> void:
+	draw_set_transform(Vector2.ZERO, 0.0, Vector2(1, 0.45))
+	draw_circle(Vector2.ZERO, 8.0, Color(0, 0, 0, 0.3))
+	draw_set_transform(Vector2.ZERO)
+	if safe_t > 0.0 and hurt_t <= 0.0 and fmod(safe_t, 0.16) < 0.07:
+		return
+	if down_t > 0.0:
+		draw_set_transform(Vector2(12, -3), -PI / 2.0)
+		Art.hero(self, who, Vector2.DOWN, 0.0, true)
+		draw_set_transform(Vector2.ZERO)
+		return
+
+	var up := Vector2(0, -z)
+	var weapon_behind := facing.y < -0.1
+	if weapon_behind:
+		_draw_weapon(up)
+	var flip := -1.0 if facing.x < -0.1 and absf(facing.x) >= absf(facing.y) - 0.01 else 1.0
+	draw_set_transform(up, 0.0, Vector2(flip, 1))
+	Art.hero(self, who, facing, walk_t, hurt_t > 0.0)
+	draw_set_transform(Vector2.ZERO)
+	if not weapon_behind:
+		_draw_weapon(up)
+	if self == arena.lead():
+		_draw_charge(up)
+
+
+func _draw_weapon(up: Vector2) -> void:
+	if action != "swing" and action != "heavy":
+		return
+	var w: Dictionary = T.WEAPONS[who][action]
+	var hand := up + Vector2(0, -10)
+	var p := clampf((action_t - w["startup"]) / w["active"], 0.0, 1.0)
+	var base := facing.angle()
+	if w.has("radius"):
+		# Overhead slam: the hammer rises, then drops in front of her.
+		var lift := clampf(action_t / w["startup"], 0.0, 1.0)
+		var tip := hand + Vector2(0, -24.0 * lift) if action_t < w["startup"] else up + facing * 26.0
+		_hammer(hand, tip)
+		return
+	var half := deg_to_rad(w["arc"])
+	var a := base - half + p * half * 2.0
+	if action_t >= w["startup"]:
+		var fade := 1.0 - clampf((action_t - w["startup"] - w["active"]) / w["recover"], 0.0, 1.0)
+		var pts := PackedVector2Array()
+		var steps := 12
+		for i in steps + 1:
+			pts.append(hand + Vector2.from_angle(lerpf(base - half, a, i / float(steps))) * w["reach"])
+		for i in range(steps, -1, -1):
+			var grow := i / float(steps)
+			pts.append(hand + Vector2.from_angle(lerpf(base - half, a, grow)) * (w["reach"] - 1.0 - 9.0 * grow))
+		if p > 0.05:
+			var tint := Color(1, 1, 1, 0.9 * fade) if action == "swing" else Color(1, 0.85, 0.4, 0.95 * fade)
+			draw_colored_polygon(pts, tint)
+	var end: Vector2 = hand + Vector2.from_angle(a) * (w["reach"] - 5.0)
+	if who == "dani":
+		var start := hand + Vector2.from_angle(a) * 6.0
+		draw_line(start, end, Color(0.15, 0.15, 0.25), 4.0)
+		draw_line(start, end, Color(0.9, 0.95, 1), 2.0)
+	else:
+		_hammer(hand, end)
+
+
+func _hammer(from: Vector2, to: Vector2) -> void:
+	draw_line(from, to, Color(0.2, 0.12, 0.08), 4.0)
+	draw_line(from, to, Color(0.6, 0.4, 0.22), 2.0)
+	draw_rect(Rect2(to - Vector2(7, 6), Vector2(14, 12)), Color(0.18, 0.18, 0.25))
+	draw_rect(Rect2(to - Vector2(6, 5), Vector2(12, 10)), Color(0.68, 0.72, 0.8))
+	draw_rect(Rect2(to - Vector2(6, 1), Vector2(12, 2)), Color(0.95, 0.78, 0.3))
+
+
+func _draw_charge(up: Vector2) -> void:
+	var amount := 0.0
+	var tint := Color(1, 1, 1)
+	if charging and charge_t > 0.2:
+		amount = clampf(charge_t / T.WEAPONS[who]["charge_time"], 0.0, 1.0)
+	elif spell_charging:
+		amount = clampf(spell_charge_t / T.ARROW_CHARGE, 0.0, 1.0)
+		tint = Color(1, 0.6, 0.25)
+	if amount <= 0.0:
+		return
+	var c := up + Vector2(0, -13)
+	if amount >= 1.0:
+		var pulse := 17.0 + sin(Time.get_ticks_msec() * 0.02) * 2.0
+		draw_arc(c, pulse, 0, TAU, 28, Color(1, 0.9, 0.4), 2.0)
+	else:
+		draw_arc(c, 17.0, -PI / 2.0, -PI / 2.0 + TAU * amount, 28, tint, 1.5)
