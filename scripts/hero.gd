@@ -8,6 +8,8 @@ const RADIUS := 6.0
 var arena: Node2D
 var who := "dani"
 var facing := Vector2.RIGHT
+var aim := Vector2.RIGHT      # where the current attack points, after aim assist
+var grace_t := 0.0
 var vel := Vector2.ZERO
 var z := 0.0
 var vz := 0.0
@@ -141,10 +143,14 @@ func tick_lead(dt: float) -> void:
 func _move(dir: Vector2, dt: float) -> void:
 	if dir != Vector2.ZERO:
 		run_t += dt
-		if action == "":
+		# Letting go of a diagonal rarely happens on both axes at once, so hold it briefly.
+		var off_diagonal := absf(facing.x * facing.y) > 0.1 and absf(dir.x * dir.y) < 0.1 and facing.dot(dir) > 0.5
+		grace_t = grace_t + dt if off_diagonal else 0.0
+		if action == "" and (not off_diagonal or grace_t >= T.DIAGONAL_GRACE):
 			facing = dir
 	else:
 		run_t = 0.0
+		grace_t = 0.0
 	var speed := lerpf(T.WALK_SPEED, T.RUN_SPEED, clampf((run_t - T.RUN_DELAY) / T.RUN_BUILDUP, 0.0, 1.0))
 	if action == "swing" or action == "heavy":
 		speed *= T.WEAPONS[who][action]["move"]
@@ -154,7 +160,11 @@ func _move(dir: Vector2, dt: float) -> void:
 	elif (charging and charge_t > 0.2) or spell_charging:
 		speed = T.WALK_SPEED * 0.65
 		run_t = 0.0
-	vel = vel.move_toward(dir * speed, (T.ACCEL if dir != Vector2.ZERO else T.FRICTION) * dt)
+	# Turning keeps your speed and takes no time. Only starting and stopping ramp.
+	if dir != Vector2.ZERO:
+		vel = dir * move_toward(vel.length(), speed, T.ACCEL * dt)
+	else:
+		vel = vel.move_toward(Vector2.ZERO, T.FRICTION * dt)
 	position = arena.collide(position + vel * dt, RADIUS)
 	walk_t = walk_t + vel.length() * dt / 60.0 if vel.length() > 5.0 else 0.0
 
@@ -167,7 +177,7 @@ func _weapon(dt: float) -> void:
 		if before < w["startup"] and action_t >= w["startup"]:
 			arena.sfx.play("slam" if w.has("radius") else "swing")
 			if w.has("radius"):
-				arena.add_fx("slam", position + facing * 26.0, {"size": w["radius"]})
+				arena.add_fx("slam", position + aim * 26.0, {"size": w["radius"]})
 				arena.shake = 3.0
 		if action_t >= w["startup"] and action_t < w["startup"] + w["active"] + dt:
 			_strike(w)
@@ -197,6 +207,23 @@ func _begin(kind: String) -> void:
 	action = kind
 	action_t = 0.0
 	already_hit.clear()
+	aim = facing
+	if kind == "cast":
+		return
+	var w: Dictionary = T.WEAPONS[who][kind]
+	var best := INF
+	for s in arena.slimes:
+		var to: Vector2 = s.position - position
+		if to.length() < best and to.length() <= _reach_to(w, to) * 1.15 and absf(facing.angle_to(to)) <= deg_to_rad(w["assist"]):
+			best = to.length()
+			aim = to.normalized()
+	if best < INF:
+		facing = Vector2.from_angle(snappedf(aim.angle(), PI / 4.0))
+
+
+## How far an attack reaches toward `to`, including the diagonal leeway.
+func _reach_to(w: Dictionary, to: Vector2) -> float:
+	return w["reach"] * (1.0 + w["diagonal"] * absf(sin(2.0 * to.angle()))) + T.SLIME_RADIUS
 
 
 func _strike(w: Dictionary) -> void:
@@ -205,11 +232,11 @@ func _strike(w: Dictionary) -> void:
 			continue
 		var hit := false
 		if w.has("radius"):
-			hit = s.position.distance_to(position + facing * 26.0) <= w["radius"] + T.SLIME_RADIUS
+			hit = s.position.distance_to(position + aim * 26.0) <= w["radius"] + T.SLIME_RADIUS
 		else:
 			var to: Vector2 = s.position - position
-			var in_arc := absf(facing.angle_to(to)) <= deg_to_rad(w["arc"])
-			hit = to.length() <= w["reach"] + T.SLIME_RADIUS and (in_arc or to.length() < 12.0)
+			var in_arc := absf(aim.angle_to(to)) <= deg_to_rad(w["arc"])
+			hit = to.length() <= _reach_to(w, to) and (in_arc or to.length() < 12.0)
 		if hit:
 			already_hit.append(s)
 			var push: Vector2 = (s.position - position).normalized()
@@ -312,11 +339,11 @@ func _draw_weapon(up: Vector2) -> void:
 	var w: Dictionary = T.WEAPONS[who][action]
 	var hand := up + Vector2(0, -10)
 	var p := clampf((action_t - w["startup"]) / w["active"], 0.0, 1.0)
-	var base := facing.angle()
+	var base := aim.angle()
 	if w.has("radius"):
 		# Overhead slam: the hammer rises, then drops in front of her.
 		var lift := clampf(action_t / w["startup"], 0.0, 1.0)
-		var tip := hand + Vector2(0, -24.0 * lift) if action_t < w["startup"] else up + facing * 26.0
+		var tip := hand + Vector2(0, -24.0 * lift) if action_t < w["startup"] else up + aim * 26.0
 		_hammer(hand, tip)
 		return
 	var half := deg_to_rad(w["arc"])

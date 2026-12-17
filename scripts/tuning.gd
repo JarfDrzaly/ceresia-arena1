@@ -5,28 +5,31 @@ extends RefCounted
 const BLOCK := 16.0
 
 # --- Movement (shared) ---
-const WALK_SPEED := 72.0
-const RUN_SPEED := 122.0
-const RUN_DELAY := 0.35      # hold a direction this long before speeding up
-const RUN_BUILDUP := 0.6     # then take this long to reach RUN_SPEED
-const ACCEL := 520.0
-const FRICTION := 700.0
+const WALK_SPEED := 112.0
+const RUN_SPEED := 138.0
+const RUN_DELAY := 0.5       # hold a direction this long before speeding up
+const RUN_BUILDUP := 0.4     # then take this long to reach RUN_SPEED
+const ACCEL := 1400.0         # only getting going takes time, turning is instant
+const FRICTION := 2200.0
+const DIAGONAL_GRACE := 0.07   # keeps you facing diagonally as you let go of the stick
 const JUMP_VELOCITY := 165.0
 const GRAVITY := 560.0
 const DODGE_HEIGHT := 8.0    # higher than this, the slime passes underneath
 
 # --- Weapons. The damage values come from the concept doc. ---
+# "assist" turns an attack toward a nearby enemy within this many degrees.
+# "diagonal" is the extra reach at 45 degrees (0.25 = 25% farther).
 const WEAPONS := {
 	"dani": {
 		"charge_time": 0.6,
-		"swing": {"damage": 1, "reach": 25.0, "arc": 75.0, "startup": 0.04, "active": 0.13, "recover": 0.09, "move": 0.45, "knock": 90.0},
-		"heavy": {"damage": 2, "reach": 31.0, "arc": 110.0, "startup": 0.05, "active": 0.17, "recover": 0.16, "move": 0.3, "knock": 170.0},
+		"swing": {"damage": 1, "reach": 29.0, "arc": 90.0, "assist": 100.0, "diagonal": 0.25, "startup": 0.03, "active": 0.13, "recover": 0.08, "move": 0.75, "knock": 90.0},
+		"heavy": {"damage": 2, "reach": 33.0, "arc": 110.0, "assist": 100.0, "diagonal": 0.25, "startup": 0.05, "active": 0.17, "recover": 0.16, "move": 0.3, "knock": 170.0},
 	},
 	"angela": {
 		"charge_time": 0.8,
-		"swing": {"damage": 2, "reach": 33.0, "arc": 75.0, "startup": 0.17, "active": 0.18, "recover": 0.24, "move": 0.2, "knock": 150.0},
+		"swing": {"damage": 2, "reach": 33.0, "arc": 80.0, "assist": 80.0, "diagonal": 0.15, "startup": 0.17, "active": 0.18, "recover": 0.24, "move": 0.2, "knock": 150.0},
 		# The slam hits a circle in front of her instead of an arc.
-		"heavy": {"damage": 4, "reach": 33.0, "radius": 21.0, "arc": 0.0, "startup": 0.26, "active": 0.1, "recover": 0.36, "move": 0.0, "knock": 230.0},
+		"heavy": {"damage": 4, "reach": 33.0, "radius": 21.0, "arc": 0.0, "assist": 80.0, "diagonal": 0.15, "startup": 0.26, "active": 0.1, "recover": 0.36, "move": 0.0, "knock": 230.0},
 	},
 }
 

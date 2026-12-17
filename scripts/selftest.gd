@@ -81,6 +81,39 @@ func _run_checks() -> void:
 	await frames(40)
 	check("Swing misses behind", arena.damage_log, [])
 
+	# Facing right, with the slime at every angle that should be forgiving.
+	for who in ["dani", "angela"]:
+		for at in [Vector2(25, 25), Vector2(25, -25), Vector2(30, 30), Vector2(12, 30), Vector2(12, -30)]:
+			s = await stage(who)
+			s.position = arena.lead().position + at
+			await hold("attack", 0.05)
+			await frames(60)
+			check("%s diagonal tap %s" % [who, at], arena.damage_log, [1 if who == "dani" else 2])
+	s = await stage("dani")
+	s.position = arena.lead().position + Vector2(45, 45)
+	await hold("attack", 0.05)
+	await frames(40)
+	check("Far diagonal still misses", arena.damage_log, [])
+
+	await stage("dani", 1, 300.0)
+	Input.action_press("move_right")
+	await frames(20)
+	Input.action_release("move_right")
+	Input.action_press("move_left")
+	await frames(2)
+	check("Reverses right away", arena.lead().vel.x < -100.0, true)
+	Input.action_release("move_left")
+	await frames(6)
+	check("Stops right away", arena.lead().vel, Vector2.ZERO)
+	Input.action_press("move_right")
+	Input.action_press("move_down")
+	await frames(10)
+	Input.action_release("move_down")
+	await frames(2)
+	Input.action_release("move_right")
+	await frames(6)
+	check("Keeps facing diagonally after letting go", arena.lead().facing.y > 0.5, true)
+
 	await stage("dani", 1, 80.0)
 	await hold("spell", 0.05)
 	await frames(90)
@@ -145,7 +178,7 @@ func _run_checks() -> void:
 	await frames(60)
 	var late: float = arena.lead().vel.length()
 	Input.action_release("move_right")
-	check("Holding a direction speeds up", late > early * 1.4, true)
+	check("Holding a direction speeds up", late > early * 1.15, true)
 
 	await stage("dani", 1, 250.0)
 	for p in arena.pickups:
