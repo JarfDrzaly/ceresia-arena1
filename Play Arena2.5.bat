@@ -7,4 +7,6 @@ if not exist "%GODOT%" (
   pause
   exit /b 1
 )
+rem First run only: prepare the pictures so portraits and the F2 comparison load.
+if not exist "%~dp0.godot" "%GODOT%" --headless --path "%~dp0." --import
 start "" "%GODOT%" --path "%~dp0."

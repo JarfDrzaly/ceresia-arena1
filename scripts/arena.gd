@@ -16,6 +16,7 @@ const Npc = preload("res://scripts/npc.gd")
 const ToolDisplay = preload("res://scripts/tool_display.gd")
 const LiveChecks = preload("res://scripts/live_tool_checks.gd")
 
+const BUILD := "Arena2.5 pass 4"   # shown on screen and in the window title
 const SIZE := Vector2(640, 384)
 const WALL := 18.0
 const ROCKS := [Vector3(150, 130, 14), Vector3(490, 130, 14), Vector3(150, 290, 14), Vector3(490, 290, 14)]
@@ -51,6 +52,7 @@ var sfx: Node
 
 func _ready() -> void:
 	_setup_input()
+	get_window().title = "Ceresia - " + BUILD
 	add_child(Ground.new())
 	tool_display = ToolDisplay.new()
 	tool_display.arena = self

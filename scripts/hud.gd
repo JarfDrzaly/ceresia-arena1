@@ -9,7 +9,7 @@ const CONTROLS := [
 	["X", "X / J", "Strike; talk to someone nearby"],
 	["B", "K", "Cast. Hold Flame Arrows for three arrows"],
 	["A", "Space", "Jump"],
-	["A", "Space / E", "Talk when an A shows, next line"],
+	["X", "X / J", "Talk when an X shows, next line"],
 	["Y", "L", "Change character"],
 	["LB / RB", "Q / E", "Choose a spell"],
 	["Right stick", "-", "Nudge the camera (click: reset)"],
@@ -70,6 +70,7 @@ func _draw() -> void:
 		_draw_pause()
 	elif not arena.dialogue.active:
 		_label(Vector2(8, 264), "Menu / Esc: controls", 8)
+		_label(Vector2(372, 249), arena.BUILD, 8, HORIZONTAL_ALIGNMENT_RIGHT, 100)
 		if not arena.dialogue.active:
 			_label(Vector2(112, 264), arena.tool_display.status(), 8)
 

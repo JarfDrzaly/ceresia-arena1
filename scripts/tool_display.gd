@@ -17,11 +17,20 @@ const BOMB_FUSE := 2.4
 const THROW_TIME := 0.35
 const RUN_SPEED := 195.0
 const RUN_ACCEL := 900.0
+const RUN_WINDUP := 0.3       # feet kick up dust in place before the dash
+const RUN_BONK := 110.0       # bounce back after dashing into something solid
+const RUN_TURN := TAU          # steering, in radians per second: a quarter turn takes 0.25 s
 const HOOK_CAST_SPEED := 220.0
 const HOOK_REEL_SPEED := 140.0
+# From beside a left rock, base reaches the middle and plus reaches the right rock.
+const HOOK_REACH := 170.0
+const HOOK_REACH_PLUS := 340.0
+const HOOK_RAMP := 90.0        # the chain gains its starting speed again every this many pixels
+const HOOK_RAMP_MAX := 3.0
 const HOOK_STUN := 1.5
 const HOOK_STUN_PLUS := 3.0
 const SECRET_COLORS := [Color("#f5cf64"),Color("#ee8eaa"),Color("#92ceff")]
+const T = preload("res://scripts/tuning.gd")
 var arena: Node2D
 var selected := Vector2i(-1,0)
 var contacted := Vector2i(-1,0)
@@ -37,6 +46,9 @@ var run_active := false
 var run_speed := 0.0
 var run_dir := Vector2.ZERO
 var run_safe := Vector2.ZERO
+var run_grace := 0.0
+var run_want := Vector2.ZERO
+var run_wind := 0.0
 var hook_phase := ""
 var hook_kind := ""
 var hook_end := Vector2.ZERO
@@ -46,6 +58,9 @@ var hook_plus := false
 var hook_enemy: Node2D
 var hook_hero: Node2D
 var hook_pull_to := Vector2.ZERO
+var hook_from := Vector2.ZERO
+var hook_best := 0.0
+var hook_stall := 0.0
 var dummy := DUMMY_HOME
 var stun := 0.0
 var lantern := false
@@ -127,7 +142,7 @@ func report(line: String) -> void:
 func status() -> String:
 	if notice_t > 0: return notice
 	if selected.x < 0: return "Walk onto a tool stand to equip it."
-	if selected.x == 2: return "Hold R / RT to run straight." + (" A / Space jumps." if selected.y == 1 else "")
+	if selected.x == 2: return "Hold R / RT to dash. A / Space jumps." + (" Steer to turn." if selected.y == 1 else "")
 	if selected.x == 0 and bomb_carry: return "R / RT: throw the bomb. The fuse is still running."
 	if selected == Vector2i(0,1) and bomb_left > 0 and throw_left <= 0 and arena.lead().position.distance_to(bomb_pos) <= 19.0:
 		return "R / RT: pick up the lit bomb."
@@ -221,9 +236,12 @@ func start_run(hero: Node2D, dir: Vector2) -> void:
 	if running() or hooking() or hero.z > 0.0: return
 	run_dir = dir if dir != Vector2.ZERO else Vector2.DOWN
 	run_safe = hero.position
-	run_speed = maxf(60.0,hero.vel.dot(run_dir))
+	run_speed = 60.0
+	run_wind = RUN_WINDUP
+	run_grace = 0.0
+	run_want = run_dir
 	run_active = true
-	report("Running straight. Release R / RT to stop.")
+	report("Dashing. Release R / RT to stop.")
 
 func stop_run(hero: Node2D) -> void:
 	run_active = false
@@ -232,25 +250,65 @@ func stop_run(hero: Node2D) -> void:
 	hero.vel = Vector2.ZERO
 	hero.grace_t = 0.0
 
+## Same eight directions as walking, but the run curves toward them instead of
+## snapping. Speed is kept, and neutral keeps the heading.
+func steer_run(dt: float) -> void:
+	var dir := Input.get_vector("move_left", "move_right", "move_up", "move_down", 0.3)
+	if dir == Vector2.ZERO:
+		run_grace = 0.0
+		return
+	dir = Vector2.from_angle(snappedf(dir.angle(), PI / 4.0))
+	# Same leeway as walking, so letting go of a diagonal does not bend the run.
+	var off_diagonal := absf(run_want.x * run_want.y) > 0.1 and absf(dir.x * dir.y) < 0.1 and run_want.dot(dir) > 0.5
+	run_grace = run_grace + dt if off_diagonal else 0.0
+	if not off_diagonal or run_grace >= T.DIAGONAL_GRACE:
+		run_want = dir
+	run_dir = Vector2.from_angle(rotate_toward(run_dir.angle(), run_want.angle(), RUN_TURN * dt))
+
+## Runs on the spot. The stick picks the direction the dash will start in.
+func wind_up(hero: Node2D, dt: float) -> void:
+	run_wind -= dt
+	var dir := Input.get_vector("move_left", "move_right", "move_up", "move_down", 0.3)
+	if dir != Vector2.ZERO:
+		run_dir = Vector2.from_angle(snappedf(dir.angle(), PI / 4.0))
+		run_want = run_dir
+	hero.facing = Vector2.from_angle(snappedf(run_dir.angle(), PI / 4.0))
+	hero.vel = Vector2.ZERO
+	hero.jump_buffer = 0.0
+	hero.walk_t += dt*4.5
+
 func step_run(hero: Node2D, dt: float) -> bool:
 	if not running(): return false
-	var inside_strip := FRAGILE.grow(1).has_point(hero.position)
-	if not Input.is_action_pressed("use_tool") and not inside_strip:
+	var held := Input.is_action_pressed("use_tool")
+	# Releasing in mid-air or over the fragile strip carries on to safe ground first.
+	if not held and hero.z <= 0.0 and not FRAGILE.grow(1).has_point(hero.position):
 		stop_run(hero)
 		return false
-	hero.jump_buffer = 0.0
-	hero.facing = run_dir
+	if run_wind > 0.0:
+		wind_up(hero, dt)
+		return true
+	# Both versions can jump mid-dash. Only plus steers.
+	if held and selected.y == 1: steer_run(dt)
+	hero.facing = Vector2.from_angle(snappedf(run_dir.angle(), PI / 4.0))
 	run_speed = move_toward(run_speed,RUN_SPEED,RUN_ACCEL*dt)
 	var proposed: Vector2 = hero.position + run_dir*run_speed*dt
 	var next: Vector2 = arena.collide(proposed,7)
-	if blocked(next,true) or proposed.distance_to(next) > 1.0:
+	# Brushing past a wall or rock slides along it. Running into one stops.
+	if blocked(next,true) or proposed.distance_to(next) > maxf(1.0, run_speed*dt*0.6):
+		var fast := run_speed > 150.0
 		stop_run(hero)
+		if fast:
+			hero.vel = -run_dir*RUN_BONK
+			hero.hurt_t = 0.2
+			arena.shake = 2.5
+			arena.sfx.play("hit")
+			report("Bonk!")
 		return true
 	hero.position = next
 	hero.vel = run_dir*run_speed
 	hero.walk_t += run_speed*dt/55.0
 	if not FRAGILE.grow(1).has_point(next): run_safe = next
-	if not Input.is_action_pressed("use_tool") and not FRAGILE.grow(1).has_point(next):
+	if not held and hero.z <= 0.0 and not FRAGILE.grow(1).has_point(next):
 		stop_run(hero)
 	return true
 
@@ -264,9 +322,10 @@ func start_hook(hero: Node2D, dir: Vector2, plus: bool) -> void:
 	hook_plus = plus
 	hook_start = hero.position
 	hook_tip = hook_start
-	var reach := 90.0 if plus else 54.0
+	var reach := HOOK_REACH_PLUS if plus else HOOK_REACH
+	reach = hook_clear(hook_start, dir, reach)
 	hook_end = hook_start + dir * reach
-	hook_end = hook_end.clamp(Vector2(21,21),Vector2(619,363))
+	hook_from = hook_start
 	hook_kind = ""
 	hook_enemy = null
 	var candidates: Array[Array] = []
@@ -280,13 +339,30 @@ func start_hook(hero: Node2D, dir: Vector2, plus: bool) -> void:
 		var p: Vector2 = entry[0]
 		var delta := p - hook_start
 		var along := delta.dot(dir)
-		if along <= 8.0 or along >= best or delta.length() > reach or absf(delta.cross(dir)) > entry[3]: continue
+		if along <= 8.0 or along >= best or absf(delta.cross(dir)) > entry[3]: continue
 		best = along
 		hook_end = p
 		hook_kind = entry[1]
 		hook_enemy = entry[2]
 	hook_phase = "fire"
 	report("Latchline out…")
+
+## How far the chain can go before a wall, rock or person stops it.
+func hook_clear(from: Vector2, dir: Vector2, reach: float) -> float:
+	var d := 0.0
+	while d < reach:
+		var p := from + dir * (d + 2.0)
+		if not Rect2(21,21,598,342).has_point(p): return d
+		for rock in arena.ROCKS:
+			if p.distance_to(Vector2(rock.x,rock.y)) < rock.z: return d
+		for n in arena.npcs:
+			if p.distance_to(n.position) < n.RADIUS: return d
+		d += 2.0
+	return reach
+
+## Short casts keep their old pace. Long ones speed up so nobody waits on the chain.
+func hook_speed(base: float, at: Vector2) -> float:
+	return base * minf(1.0 + at.distance_to(hook_from)/HOOK_RAMP, HOOK_RAMP_MAX)
 
 func step_hook(dt: float) -> void:
 	if not hooking(): return
@@ -295,7 +371,10 @@ func step_hook(dt: float) -> void:
 		return
 	match hook_phase:
 		"fire":
-			hook_tip = hook_tip.move_toward(hook_end,HOOK_CAST_SPEED*dt)
+			# A long cast takes a moment, so it follows an enemy that shifts a little.
+			if hook_kind == "enemy" and is_instance_valid(hook_enemy) and hook_enemy.position.distance_to(hook_end) < 14.0:
+				hook_end = hook_enemy.position
+			hook_tip = hook_tip.move_toward(hook_end,hook_speed(HOOK_CAST_SPEED,hook_tip)*dt)
 			if hook_tip.distance_squared_to(hook_end) > 0.01: return
 			if hook_kind == "ring":
 				hook_phase = "reel"
@@ -311,14 +390,18 @@ func step_hook(dt: float) -> void:
 				if hook_plus:
 					hook_pull_to = arena.collide(hook_start + hook_start.direction_to(hook_end)*18.0,7)
 					hook_phase = "pull"
+					hook_from = hook_end
+					hook_best = INF
+					hook_stall = 0.0
 					report("Pulling the stunned target.")
 					return
 				report("Target stunned in place.")
 			else:
 				report("No latch. Face a stone ring or enemy.")
 			hook_phase = "return"
+			hook_from = hook_tip
 		"reel":
-			hook_hero.position = hook_hero.position.move_toward(hook_end,HOOK_REEL_SPEED*dt)
+			hook_hero.position = hook_hero.position.move_toward(hook_end,hook_speed(HOOK_REEL_SPEED,hook_hero.position)*dt)
 			hook_hero.walk_t += dt*1.5
 			if hook_hero.position.distance_squared_to(hook_end) < 0.01:
 				hook_phase = ""
@@ -326,16 +409,22 @@ func step_hook(dt: float) -> void:
 		"pull":
 			if hook_kind == "enemy" and not is_instance_valid(hook_enemy):
 				hook_phase = "return"
+				hook_from = hook_tip
 				return
 			var previous: Vector2 = hook_enemy.position if hook_kind == "enemy" else dummy
-			var next := previous.move_toward(hook_pull_to,HOOK_REEL_SPEED*dt)
+			var next := previous.move_toward(hook_pull_to,hook_speed(HOOK_REEL_SPEED,previous)*dt)
 			if hook_kind == "enemy": hook_enemy.position = next
 			else: dummy = next
 			hook_tip = next
-			if hook_tip.distance_squared_to(hook_pull_to) < 0.01:
+			# Let go if a rock or person holds the target back.
+			var left := previous.distance_to(hook_pull_to)
+			hook_stall = 0.0 if left < hook_best - 0.1 else hook_stall + dt
+			hook_best = minf(hook_best,left)
+			if hook_tip.distance_squared_to(hook_pull_to) < 0.01 or hook_stall > 0.15:
 				hook_phase = "return"
+				hook_from = hook_tip
 		"return":
-			hook_tip = hook_tip.move_toward(hook_hero.position,HOOK_CAST_SPEED*dt)
+			hook_tip = hook_tip.move_toward(hook_hero.position,hook_speed(HOOK_CAST_SPEED,hook_tip)*dt)
 			if hook_tip.distance_squared_to(hook_hero.position) < 0.01:
 				hook_phase = ""
 
@@ -411,9 +500,14 @@ func _draw() -> void:
 		draw_line(p+Vector2(2,-3),p+Vector2(4,-6),Color("#f6a874"),1.4)
 		draw_circle(p+Vector2(4,-7),1.6,Color("#ffe097"))
 		draw_arc(p,8,0,TAU * bomb_left/BOMB_FUSE,20,Color("#eeb586"),1)
-	if running():
+	if running() and run_wind > 0.0:
+		for i in 4:
+			var puff := fmod(age*5.0 + i*0.25, 1.0)
+			var at: Vector2 = arena.lead().position - run_dir*(4.0+puff*13.0) + run_dir.orthogonal()*((i-1.5)*3.0) - Vector2(0,puff*4.0)
+			draw_circle(at,1.5+puff*2.0,Color(0.96,0.92,0.78,0.8*(1.0-puff)))
+	elif running():
 		for i in 3:
-			var p: Vector2 = arena.lead().position - run_dir*(5+i*3)+run_dir.orthogonal()*((i-1)*3)
+			var p: Vector2 = arena.lead().position - Vector2(0,arena.lead().z) - run_dir*(5+i*3)+run_dir.orthogonal()*((i-1)*3)
 			draw_line(p,p-run_dir*(6+i),COLORS[2],1)
 	if hooking() and is_instance_valid(hook_hero):
 		var hand: Vector2 = hook_hero.position + Vector2(0,-7)

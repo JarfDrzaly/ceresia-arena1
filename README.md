@@ -5,9 +5,11 @@ All art and sound here is placeholder, drawn or generated in code.
 
 See [BUILD_NOTES.md](BUILD_NOTES.md) for what changed in each build and what is still open.
 
+## Play
+
 For the next tuning pass, see [the handoff for Claude](docs/claude-arena2-5-handoff.md).
 
-## Play
+The boss fight test is a separate Godot project in [boss-test](boss-test/README.md).
 
 Open `project.godot` in Godot 4.8 and press F5. On Windows, you can also double-click `Play Arena2.5.bat`.
 
@@ -65,9 +67,10 @@ The left-stick click no longer activates anything. **Backspace / View** resets.
   out before reeling you across, with the chain visible throughout. Both versions
   stun enemies. Base stuns in place for 1.5 seconds; the upgraded line reaches
   farther and reels enemies toward you while stunning them for about 3 seconds.
-- **Springheels:** face across the fragile strip and hold R / RT to run in that
-  straight line. Release to stop. Both versions run the same speed and distance;
-  the plus version only adds the separate jump perk on A / Space.
+  From a left rock, base reaches the middle of the arena and plus the right rock.
+- **Springheels:** hold R / RT to wind up (the stick aims), then dash. Release to
+  stop. A / Space jumps mid-dash. Base goes in a straight line; plus can also steer,
+  curving at about half the sharpness of walking, and jumps higher.
 - **Mothlight Lantern:** toggle on with R and walk east toward Tilly to reveal the
   trail and rewards. Its upgraded light is wider and a moth guides toward the trail.
 

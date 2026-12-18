@@ -50,6 +50,13 @@ func joy(button: JoyButton) -> void:
 	Input.parse_input_event(release)
 	await frames(2)
 
+func axis(which: JoyAxis, value: float) -> void:
+	var event := InputEventJoypadMotion.new()
+	event.device = 0
+	event.axis = which
+	event.axis_value = value
+	Input.parse_input_event(event)
+
 func rt() -> void:
 	var event := InputEventJoypadMotion.new()
 	event.device = 0
@@ -155,28 +162,172 @@ func run() -> void:
 	hero.position = Vector2(255,207)
 	hero.facing = Vector2.UP
 	await key(KEY_R)
-	await frames(33)
+	await frames(65)
 	check("A missed hook retracts without moving the player", not display.hooking() and hero.position == Vector2(255,207))
+	# Reach: one target just past the old range and one past the new range, for each version.
+	for plus in [false,true]:
+		var label := "Plus" if plus else "Base"
+		var near := 330.0 if plus else 160.0
+		var far := 360.0 if plus else 185.0
+		await stand_at(1,plus)
+		await frames(15)
+		hero.position = Vector2(180,204)
+		hero.facing = Vector2.RIGHT
+		slime.position = Vector2(180+near,204)
+		slime.frozen_t = 0.0
+		await key(KEY_R)
+		await frames(110 if plus else 35)
+		check(label + " Latchline reaches " + ("rock to rock" if plus else "from the left rocks to the middle"), slime.frozen_t > 0.5 and (slime.position.distance_to(hero.position) < 25 if plus else slime.position == Vector2(340,204)))
+		await frames(45)
+		slime.position = Vector2(180+far,204)
+		slime.frozen_t = 0.0
+		hero.position = Vector2(180,204)
+		hero.facing = Vector2.RIGHT
+		await key(KEY_R)
+		await frames(10)
+		var out: bool = display.hooking() and display.hook_tip.x > 180
+		await frames(95)
+		check(label + " Latchline still misses and retracts beyond its range", out and not display.hooking() and slime.frozen_t == 0.0 and slime.position == Vector2(180+far,204) and hero.position == Vector2(180,204))
+	for plus in [false,true]:
+		await stand_at(1,plus)
+		await frames(15)
+		hero.position = Vector2(172,132)
+		hero.facing = Vector2.RIGHT
+		await key(KEY_R)
+		await frames(4)
+		var waited: bool = display.hook_phase == "fire" and hero.position.x == 172
+		await frames(75)
+		check(("Plus" if plus else "Base") + " Latchline crosses the gap from beside the left rock", waited and hero.position.distance_to(Vector2(318,132)) < 2)
+	# Plus, with a rock between the target and the hero: the chain stops at the rock.
+	await stand_at(1,true)
+	await frames(15)
+	hero.position = Vector2(120,290)
+	hero.facing = Vector2.RIGHT
+	slime.position = Vector2(220,290)
+	slime.frozen_t = 0.0
+	await key(KEY_R)
+	await frames(40)
+	check("Rocks stop the chain", not display.hooking() and slime.frozen_t == 0.0)
+	# A rock beside the hero holds the pulled slime back; the hook must still let go.
+	hero.position = Vector2(172,276)
+	hero.facing = Vector2.RIGHT
+	slime.position = Vector2(400,276)
+	await key(KEY_R)
+	await frames(120)
+	check("A pull always ends and frees the hero", not display.hooking() and slime.position.x < 260)
+	slime.position = Vector2(420,210)
 	await stand_at(2,false)
 	hero.position = Vector2(415,146)
 	hero.facing = Vector2.UP
 	key_state(KEY_R,true)
-	await frames(5)
+	await frames(12)
+	check("Springheels wind up in place first", display.running() and display.run_wind > 0 and hero.position == Vector2(415,146))
+	await frames(11)
 	check("Springheels start moving frame by frame instead of jumping ahead", hero.position.y < 146 and hero.position.y > 133 and hero.z == 0)
-	key_state(KEY_D,true)
 	await frames(21)
-	key_state(KEY_D,false)
-	check("Held R runs in one line past the fragile floor without steering", hero.position.x == 415 and hero.position.y < 103 and display.running() and hero.z == 0)
+	check("Held R with no direction runs straight past the fragile floor", hero.position.x == 415 and hero.position.y < 103 and display.running() and hero.z == 0)
 	await frames(10)
 	key_state(KEY_R,false)
 	await frames(4)
 	check("Releasing R stops the run", not display.running() and hero.vel == Vector2.ZERO)
+	# Base dashes in a straight line, whatever the stick does, and can jump.
+	await stand_at(2,false)
+	await frames(15)
+	hero.position = Vector2(220,200)
+	hero.facing = Vector2.RIGHT
+	key_state(KEY_R,true)
+	await frames(38)
+	key_state(KEY_S,true)
+	await frames(15)
+	key_state(KEY_S,false)
+	check("Base dash ignores the stick and stays straight", display.running() and hero.position.y == 200 and hero.vel.normalized().is_equal_approx(Vector2.RIGHT))
+	key_state(KEY_SPACE,true)
+	await frames(4)
+	key_state(KEY_SPACE,false)
+	var base_vz: float = hero.vz
+	check("Base jumps mid-dash at full speed", display.running() and hero.z > 0 and hero.vel.length() > 190)
+	key_state(KEY_R,false)
+	await frames(45)
+	check("Base dash stops on landing after release", not display.running() and hero.z == 0 and hero.vel == Vector2.ZERO)
+	await stand_at(2,true)
+	await frames(15)
+	hero.position = Vector2(220,200)
+	hero.facing = Vector2.RIGHT
+	key_state(KEY_R,true)
+	await frames(38)
+	var speed: float = hero.vel.length()
+	key_state(KEY_S,true)
+	await frames(6)
+	var mid: Vector2 = hero.vel.normalized()
+	check("Plus run starts curving right away", mid.y > 0.3 and mid.x > 0.3)
+	await frames(14)
+	check("Plus run finishes the turn at full speed", display.running() and hero.vel.normalized().is_equal_approx(Vector2.DOWN) and hero.vel.length() >= speed and speed > 190)
+	key_state(KEY_S,false)
+	var x: float = hero.position.x
+	var y: float = hero.position.y
+	await frames(10)
+	check("Plus run keeps its new heading with the stick neutral", display.running() and hero.position.x == x and hero.position.y > y + 25)
+	key_state(KEY_W,true)
+	await frames(34)
+	key_state(KEY_W,false)
+	check("Plus run can reverse without releasing", display.running() and hero.vel.normalized().is_equal_approx(Vector2.UP))
+	key_state(KEY_SPACE,true)
+	await frames(4)
+	key_state(KEY_SPACE,false)
+	check("Plus jumps mid-run at full speed, higher than base", display.running() and hero.z > 0 and hero.vel.length() > 190 and hero.vz > base_vz + 30)
+	key_state(KEY_R,false)
+	y = hero.position.y
+	await frames(8)
+	check("Releasing R in mid-air carries the jump through", hero.z > 0 and hero.position.y < y - 20)
+	await frames(45)
+	check("The carried jump stops on landing", hero.z == 0 and not display.running() and hero.vel == Vector2.ZERO)
+	# The same steering on a controller: left stick and right trigger held together.
+	await stand_at(2,true)
+	await frames(15)
+	hero.position = Vector2(220,200)
+	hero.facing = Vector2.RIGHT
+	axis(JOY_AXIS_TRIGGER_RIGHT,1.0)
+	axis(JOY_AXIS_LEFT_X,1.0)
+	await frames(33)
+	axis(JOY_AXIS_LEFT_X,0.0)
+	axis(JOY_AXIS_LEFT_Y,1.0)
+	await frames(20)
+	check("Left stick steers the run while RT is held", display.running() and hero.vel.normalized().is_equal_approx(Vector2.DOWN))
+	axis(JOY_AXIS_LEFT_Y,0.0)
+	axis(JOY_AXIS_TRIGGER_RIGHT,0.0)
+	await frames(4)
+	check("Letting go of RT stops the steered run", not display.running())
+	await stand_at(2,true)
+	await frames(15)
+	hero.position = Vector2(220,200)
+	hero.facing = Vector2.RIGHT
+	key_state(KEY_R,true)
+	await frames(4)
+	key_state(KEY_A,true)
+	await frames(4)
+	key_state(KEY_A,false)
+	check("The stick aims the dash during the wind-up", display.run_wind > 0 and hero.facing.is_equal_approx(Vector2.LEFT))
+	await frames(80)
+	check("Dashing into the wall bounces back and ends the run", not display.running() and hero.position.x > 26 and hero.position.x < 60)
+	key_state(KEY_R,false)
+	await frames(20)
+	hero.position = Vector2(255,139)
+	hero.facing = Vector2.RIGHT
+	key_state(KEY_R,true)
+	await frames(22)
+	key_state(KEY_SPACE,true)
+	await frames(4)
+	key_state(KEY_SPACE,false)
+	await frames(50)
+	key_state(KEY_R,false)
+	await frames(4)
+	check("The running jump does not clear the Latchline gap", hero.position.x < 290 and hero.z == 0 and not display.running())
 	await stand_at(2,false)
 	var origin := Vector2(450,165)
 	hero.position = origin
 	hero.facing = Vector2.UP
 	key_state(KEY_R,true)
-	await frames(24)
+	await frames(36)
 	key_state(KEY_R,false)
 	await frames(4)
 	var base_run: Vector2 = hero.position
@@ -184,7 +335,7 @@ func run() -> void:
 	hero.position = origin
 	hero.facing = Vector2.UP
 	key_state(KEY_R,true)
-	await frames(24)
+	await frames(36)
 	key_state(KEY_R,false)
 	await frames(4)
 	check("Upgraded Springheels run exactly like base, even on the hill", hero.position.distance_to(base_run) < 0.1 and hero.z == 0)

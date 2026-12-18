@@ -186,3 +186,53 @@ Bombs and Mothlight Lantern were not retuned in this pass.
 
 Godot 4.8 verification: 79 original, 11 hub/Tilly, and 32 live-tool checks
 passed. Playback feel and physical Xbox input await hands-on playtesting.
+
+## Arena2.5 reach, steering and running-jump revision
+Made from Jared's notes in claude-arena2-5-handoff.md. Waiting on his playtest.
+
+- Latchline reach: base 54 to 64 pixels, plus 90 to 102. Cast, reel, stun and pull
+  are unchanged. The values are `HOOK_REACH` and `HOOK_REACH_PLUS` in `tool_display.gd`.
+- Springheels steer in 8 directions while R / RT is held, at full speed. With no
+  direction held, the run keeps its heading.
+- Springheels Plus jumps during the run on A / Space and keeps its speed. Releasing
+  R / RT in mid-air carries through and stops on landing. The jump does not clear the
+  Latchline gap. Base has no running jump.
+- The pause menu now says X talks, not A.
+
+Bombs, Mothlight Lantern, NPCs, dialogue and art are unchanged.
+
+Godot 4.8 verification: 79 original, 11 hub/Tilly, and 50 live-tool checks passed.
+Feel and physical Xbox input await hands-on playtesting.
+
+## Arena2.5 playtest pass 2
+From Jared's playtest. The window title now reads "Arena2.5, playtest pass 2", to
+tell this copy from the older ones. This replaces the reach and steering above.
+
+- Latchline reach: base 170 pixels (a left rock to the middle), plus 340 (rock to
+  rock). Long casts and reels speed up as they go. Rocks and people stop the chain.
+- Springheels steer in the same 8 directions as walking, but curve into the turn: a
+  quarter turn takes 0.25 seconds (`RUN_TURN` in `tool_display.gd`). Brushing a
+  wall slides along it, and running into one still stops the run.
+
+Godot 4.8 verification: 79 original, 11 hub/Tilly, and 56 live-tool checks passed.
+Controller input was simulated. Feel awaits hands-on playtesting.
+
+## Arena2.5 playtest pass 3
+Jared asked for Springheels inspired by the dash boots in A Link to the Past.
+
+- Holding R / RT runs on the spot for 0.3 seconds, kicking up dust. The stick aims.
+- Then the dash starts, with the pass 2 steering. Plus still jumps mid-dash.
+- Dashing into something solid bounces the hero back and ends the run.
+- "Arena2.5 pass 3" shows near the bottom right of the screen and in the window title.
+- Latchline reach is unchanged from pass 2, which matches Jared's marked screenshot.
+
+The values are `RUN_WINDUP`, `RUN_TURN` and `RUN_BONK` in `tool_display.gd`.
+
+Godot 4.8 verification: 79 original, 11 hub/Tilly, and 59 live-tool checks passed.
+Controller input was simulated. Feel awaits hands-on playtesting.
+
+`Play Arena2.5.bat` now imports the pictures on first run. Before, the F2 comparison failed to load on a fresh copy.
+
+## Arena2.5 playtest pass 4
+From Jared's playtest of pass 3: base Springheels dash straight and can jump, with no
+steering. Plus keeps steering and its higher jump. He approved everything else.
