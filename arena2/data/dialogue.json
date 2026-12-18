@@ -1,0 +1,36 @@
+{
+  "_notes": [
+    "All talk in the game lives in this file.",
+    "portraits: id -> placeholder letter and color. A real picture at res://art/portraits/<id>.png replaces the placeholder automatically.",
+    "npcs: who stands in the arena, where, what colors, and which conversation they start.",
+    "conversations: 'lines' is what everyone hears. 'by_lead' can hold other lines for when 'dani' or 'angela' is in front; if it has none for the lead, 'lines' is used.",
+    "Each line: speaker (name tag), portrait (an id from portraits, or null for no portrait), text."
+  ],
+  "portraits": {
+    "P": {"letter": "P", "color": "#5b6ee1"},
+    "D": {"letter": "D", "color": "#e8a83a"},
+    "A": {"letter": "A", "color": "#c9302c"}
+  },
+  "npcs": [
+    {"id": "pnpc", "name": "PNPC", "at": [96, 170], "color": "#5b6ee1", "hair": "#4a3426", "talk": "pnpc_test"},
+    {"id": "rnpc", "name": "RNPC", "at": [96, 252], "color": "#2bb59a", "hair": "#8d92a8", "talk": "rnpc_test"}
+  ],
+  "conversations": {
+    "pnpc_test": {
+      "lines": [
+        {"speaker": "PNPC", "portrait": "P", "text": "this is a test."},
+        {"speaker": "Dani", "portrait": "D", "text": "test you say?"},
+        {"speaker": "Angela", "portrait": "A", "text": "what are you talking about"}
+      ],
+      "by_lead": {}
+    },
+    "rnpc_test": {
+      "lines": [
+        {"speaker": "RNPC", "portrait": null, "text": "I don't have a portrait."},
+        {"speaker": "Dani", "portrait": "D", "text": "good because you're not an key character."},
+        {"speaker": "Angela", "portrait": "A", "text": "that's odd coming from you especially Dani."}
+      ],
+      "by_lead": {}
+    }
+  }
+}

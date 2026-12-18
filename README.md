@@ -5,6 +5,8 @@ All art and sound here is placeholder, drawn or generated in code.
 
 See [BUILD_NOTES.md](BUILD_NOTES.md) for what changed in each build and what is still open.
 
+**Arena2** (dialogue box, portraits and two test NPCs) is its own Godot project in [arena2/](arena2/). Open `arena2/project.godot`, or double-click `arena2/Play Arena2.bat`. Its notes, including how to add NPCs, conversations and portraits, are in [arena2/BUILD_NOTES.md](arena2/BUILD_NOTES.md).
+
 ## Play
 
 Open `project.godot` in Godot 4.8 and press F5. On Jared's PC, double-click `Play Arena1.bat`.

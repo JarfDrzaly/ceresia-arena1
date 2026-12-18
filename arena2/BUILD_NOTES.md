@@ -1,0 +1,149 @@
+# Arena build notes
+
+## Where it stands
+
+Arena2 (December 18, 2026) adds talking: a dialogue box, portraits and two test NPCs. Everything from Arena1 build 2 is unchanged. Waiting on Jared's playtest.
+
+## Arena2 (December 18, 2026)
+
+Made from Jared's task doc for 12-18-26. Started from Arena1 build 2, which was the latest version saved on the PC (no later changes were on disk).
+
+What's new:
+
+- A dialogue box along the bottom of the screen, with a name tag and text that types out.
+- A portrait square to the left of the box, shown only when the line has a portrait. For now these are placeholders: a colored square with the speaker's first letter (P, D, A).
+- Two NPCs on the left side of the arena, away from the slime. Walk up to one and an "A" bubble appears over their head.
+  - PNPC (blue) has a portrait.
+  - RNPC (teal) has no portrait. Dani's and Angela's replies still show theirs.
+- While the box is open, the world holds still: the slime, effects and magic refill all wait.
+
+Automatic checks: 79 of 79 passed (Arena1's 50, plus 29 for talking).
+
+### Controls added
+
+| Xbox | Keyboard | Action |
+|---|---|---|
+| A, when the "A" bubble shows | Space or E | Talk (A jumps as usual when nobody is near) |
+| A, in the box | Enter, Space or E | Show the whole line at once, then go to the next line |
+
+Enter normally opens the pause menu. While the box is open it only moves the text on.
+
+### How to add talking (for Arena2.5)
+
+All talk lives in `data/dialogue.json`. Nothing in the scripts needs to change to add a person, a conversation or a portrait.
+
+**Add a portrait.** Add an entry under `"portraits"`, for example `"T": {"letter": "T", "color": "#e07a9a"}`. That is the placeholder. To use a real picture, save it as `art/portraits/T.png` (the file name is the portrait id). It replaces the placeholder automatically, no code change. Square pictures work best, they are drawn at 58 by 58 pixels on the 480 by 270 screen.
+
+**Add an NPC.** Add an entry under `"npcs"`:
+
+```json
+{"id": "tilly", "name": "Tilly", "at": [560, 80], "color": "#e07a9a", "hair": "#6b3fa0", "talk": "tilly_hello"}
+```
+
+`at` is the spot in the arena in pixels. The arena is 640 by 384, the slime starts at 420, 210 and notices you from 130 pixels away, so keep NPCs well clear of it. NPCs are solid, so leave room to walk around them.
+
+**Add a conversation.** Add an entry under `"conversations"` with the same name as the NPC's `talk`:
+
+```json
+"tilly_hello": {
+  "lines": [
+    {"speaker": "Tilly", "portrait": "T", "text": "Hi I'll have a place that you will stop by later."}
+  ],
+  "by_lead": {}
+}
+```
+
+Each line has `speaker` (the name tag), `portrait` (an id from `"portraits"`, or `null` for none) and `text`. Long text wraps by itself. Keep a line to about two rows; there is no scrolling yet.
+
+**Lines that depend on who is in front.** Put a full set of lines under `by_lead` with the key `"dani"` or `"angela"`. When that hero is in front, those lines are used. Otherwise `lines` is used. Both test conversations leave `by_lead` empty for now, so they are the same for both heroes.
+
+**Where the code is,** if something needs to change:
+
+| File | What it does |
+|---|---|
+| `data/dialogue.json` | Every NPC, conversation and placeholder portrait |
+| `scripts/dialogue.gd` | The box: layout, typing, name tag, portrait slot, next-line arrow |
+| `scripts/portraits.gd` | Finds a portrait picture by id |
+| `scripts/npc.gd` | NPC placeholder look and the "A" bubble |
+| `scripts/arena.gd` | Who you can talk to (`_find_talk_target`) and starting a talk (`start_talk`) |
+| `scripts/tuning.gd` | `TALK_RANGE` (how close to stand) and `TEXT_SPEED` (letters per second) |
+
+Items for Arena2.5 (Popstone Bombs, Latchline, Springheels, Mothlight Lantern and their upgrades) are not started here. The upgrade pedestals in `scripts/pickup.gd` and `take_upgrade` in `scripts/arena.gd` are the closest pattern to follow.
+
+### Open for Jared
+
+- Is the box size and text speed right? Both are easy to change.
+- Should the hero need to face the NPC to talk, or is standing close enough (as now)?
+- Standing sprite options are in `C:\Users\jared\Cclaude\ceresia-art\sprites` (see that folder's `preview_all.png`). They are not in the game yet. Once you pick a style and size, they can replace the block-drawn heroes.
+
+## Build 2 (December 16, 2026)
+
+Made from Jared's notes on build 1. Movement was too heavy when changing direction, and attacks needed leeway when an enemy was diagonal, Dani's basic attack most of all.
+
+| | Build 1 | Build 2 |
+|---|---|---|
+| Turning | Slid through the turn | Instant, keeps your speed |
+| Normal speed | 72 | 112 |
+| Speed after holding a direction | 122, after about 1 second | 138, after about 1 second |
+| Dani's basic reach | 25 | 29, up to 25% more on diagonals |
+| Dani's speed while swinging | 45% | 75% |
+| Angela's reach | 33 | 33, up to 15% more on diagonals |
+| Aim help | None | Attacks turn toward a nearby slime |
+
+Speeds are in pixels per second and reach is in pixels. One block is 16 pixels. Damage did not change.
+
+Automatic checks: 50 of 50 passed.
+
+## Build 1 (December 16, 2026)
+
+The first playable version.
+
+- Dani and Angela, with instant swapping. The partner follows and can't be hurt.
+- Three spells each.
+- One slime that holds still and squashes down before it lunges, and returns after it is beaten.
+- Upgrades: heart jewel (health), magic jewel (magic) and crystal shard (next spell for both).
+- Health and magic shown as pictures, with no numbers.
+
+Automatic checks: 36 of 36 passed.
+
+Jared's verdict: the basics of the battle formula were there and the abilities were what he was looking for.
+
+## Values
+
+From the concept doc:
+
+| | Normal | Strong |
+|---|---|---|
+| Dani, short sword | 1 | 2 |
+| Angela, hammer | 2 | 4 (slam) |
+
+Holding attack starts with a normal hit, then the strong one on release.
+
+First guesses, not approved: spell damage, magic costs, freeze times, magic refill speed, slime health (8) and all timings.
+
+| Dani | Damage | Cost | Angela | Damage | Cost |
+|---|---|---|---|---|---|
+| Flame Arrows (1, or 3 if held) | 1 each | 1 | Rose Thorn | 2 | 1 |
+| Inferno | 3 | 2 | Shatter Shot | 3, freezes | 2 |
+| Star Volcano | 5 | 4 | Ice Prowler | 5, freezes | 4 |
+
+## Reference study
+
+From parts of the first 90 minutes of Jared's Saturn gameplay video. Used for feel only. No art, code or layouts were copied.
+
+- Full speed comes almost at once and stopping is nearly instant.
+- Moving diagonally is about as fast as moving straight.
+- One sword attack sends out a bright crescent that stays visible for about half a second.
+- Enemies flash a solid color and get knocked back when hit.
+
+## Decisions
+
+- Her name is Angela Purazza.
+- Dani uses the concept doc's short sword. The glossary says dagger.
+- The final art style follows the cave picture Jared shared. That comes later.
+
+## Still open
+
+- Should Dani's charged attack send out a short flying crescent? Suggested, not answered yet.
+- Sprite sizes, animation timings and the enemy roster are not locked.
+- The automatic checks don't cover a physical Xbox controller.
