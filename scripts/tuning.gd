@@ -76,6 +76,10 @@ const SLIME_REST := 0.9
 const SLIME_DAMAGE := 1
 const SLIME_RESPAWN := 2.0
 
+# --- Talking ---
+const TALK_RANGE := 30.0                   # how close to stand to someone before A talks
+const TEXT_SPEED := 45.0                   # letters per second in the dialogue box
+
 # --- Camera ---
 const CAMERA_NUDGE_SPEED := 120.0
 const CAMERA_NUDGE_MAX := 60.0

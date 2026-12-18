@@ -6,13 +6,15 @@ const Art = preload("res://scripts/art.gd")
 
 const CONTROLS := [
 	["Left stick", "WASD", "Move (keep holding to run)"],
-	["X", "J", "Attack. Hold, then let go for a strong hit"],
+	["X", "X / J", "Strike; talk to someone nearby"],
 	["B", "K", "Cast. Hold Flame Arrows for three arrows"],
 	["A", "Space", "Jump"],
+	["A", "Space / E", "Talk when an A shows, next line"],
 	["Y", "L", "Change character"],
 	["LB / RB", "Q / E", "Choose a spell"],
 	["Right stick", "-", "Nudge the camera (click: reset)"],
-	["View", "R", "Start the test over"],
+	["View", "Bksp", "Start the test over"],
+	["RT", "R", "Use the tool you touched"],
 ]
 
 var arena: Node2D
@@ -66,8 +68,10 @@ func _draw() -> void:
 		_label(Vector2(0, 130), "Try again!", 24, HORIZONTAL_ALIGNMENT_CENTER, 480)
 	if arena.paused:
 		_draw_pause()
-	else:
+	elif not arena.dialogue.active:
 		_label(Vector2(8, 264), "Menu / Esc: controls", 8)
+		if not arena.dialogue.active:
+			_label(Vector2(112, 264), arena.tool_display.status(), 8)
 
 
 func _panel(r: Rect2, edge: Color) -> void:
