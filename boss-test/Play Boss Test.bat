@@ -7,4 +7,6 @@ if not exist "%GODOT%" (
   pause
   exit /b 1
 )
+rem First run only: prepare the pictures for the game.
+if not exist "%~dp0.godot" "%GODOT%" --headless --path "%~dp0." --import
 start "" "%GODOT%" --path "%~dp0."

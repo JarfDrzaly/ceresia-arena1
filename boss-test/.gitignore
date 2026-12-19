@@ -1,0 +1,7 @@
+# Godot rebuilds this folder by itself
+.godot/
+/android/
+
+# Local test stand-in, never uploaded. See README.
+art/dragon_test.png
+art/dragon_test.png.import
