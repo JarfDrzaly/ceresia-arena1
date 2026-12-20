@@ -1,0 +1,4 @@
+# Ceresia dialogue portraits
+Ten transparent 64×64 RGBA PNGs, directly cropped from the approved Dani and Angela expression artwork. The review preview mimics the existing 58×58 dialogue slot at an enlarged reading size. The optional 320×128 atlas uses five 64×64 cells per row with no padding, Dani on top, Angela below; see the manifest for the exact column order.
+
+For the existing Ceresia portrait lookup, copy the individual files from `portraits/` to `res://art/portraits/` in the chosen Godot project. The neutral PNGs retain existing IDs `D` and `A`, so current dialogue lines can use them without data changes. To select another expression, set a line’s `portrait` field to the matching extensionless filename (e.g. `D_worried` or `A_happy`). Use nearest filtering. Leave the portrait ID null for lines that intentionally have no portrait. This pack does not modify scenes, dialogue data, controls, or gameplay.
