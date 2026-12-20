@@ -1,0 +1,47 @@
+{
+  "style": "approved-anime-chibi",
+  "cell": [
+    64,
+    64
+  ],
+  "walk_sheet": [
+    256,
+    512
+  ],
+  "pivot": [
+    32,
+    60
+  ],
+  "rows": [
+    "S",
+    "SE",
+    "E",
+    "NE",
+    "N",
+    "NW",
+    "W",
+    "SW"
+  ],
+  "walk_columns": 4,
+  "suggested_frame_ms": 120,
+  "characters": {
+    "dani": {
+      "walk": "dani-walk.png",
+      "idle_south": "dani-idle-south.png",
+      "south_visible_height_px": 55,
+      "south_visible_width_px_range": [
+        35,
+        36
+      ]
+    },
+    "angela": {
+      "walk": "angela-walk.png",
+      "idle_south": "angela-idle-south.png",
+      "south_visible_height_px": 57,
+      "south_visible_width_px_range": [
+        34,
+        35
+      ]
+    }
+  }
+}
