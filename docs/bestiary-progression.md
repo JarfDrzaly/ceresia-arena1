@@ -2,6 +2,14 @@
 
 Design draft for review. [bestiary.csv](bestiary.csv) is a snapshot of 33 draft encounters, not a runtime import. Placement and numbers are starting points; this handoff does not change gameplay.
 
+## Visual direction: 1995–2001
+
+Apply this era target to the whole game, not just the shop. Use original art with the feel of a late-1990s to early-2000s anime JRPG.
+
+- **Environments:** painted room backgrounds with readable paths and strong shapes. Separate foreground pieces, water, and effects into layers when they need to overlap the characters or move.
+- **Character art:** keep the approved expressive anime-chibi sprites, clean outlines, readable eyes, and short cel-shaded color ramps. For portraits and cutscenes, favor bold expressions and flatter shadow shapes over smooth, glossy rendering.
+- **Interface and effects:** keep panels and text clear at gameplay size. Favor simple frames and short, distinct animated poses over modern gloss or effects that obscure the sprites.
+
 ## Regular enemies
 
 - Regular enemies: 3–12 HP. Damage is 1–4 player HP per connected signature hit, not DPS. Save 4 damage for clearly telegraphed hits.
@@ -42,6 +50,10 @@ The second tier is +2 total from that weapon's base, not +3. This covers regular
 ## Tilly’s workshop in Kadri
 
 Make the workshop a place Dani and Angela can revisit between dungeons. Talking to Tilly opens the shop over an illustrated workshop backdrop. Keep Tilly on the left, a two-column grid on the right, and one wide dialogue box along the bottom.
+
+![Tilly’s Workshop layout mockup, with Tilly at left, eight shop slots at right, and a dialogue box below](art/tillys-workshop-ui-mockup.png)
+
+*Layout reference only, shown with all eight slots unlocked. Keep the composition and character cues, not the mockup’s glossy finish. Use live menu text and icons; undiscovered tools stay hidden. Prices are intentionally absent.*
 
 | Row | Left slot | Right slot |
 | --- | --- | --- |
