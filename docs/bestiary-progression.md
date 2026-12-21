@@ -39,4 +39,22 @@ Gate harder routes with the traversal ability that makes them manageable. Give t
 
 The second tier is +2 total from that weapon's base, not +3. This covers regular strikes, not spells or Tilly's tools. The shop offers both weapon tracks. Keep tiers separate per weapon so the shop can sell them separately or as a bundle once prices are set. Prices, unlock timing and bundling are open. Don't quietly assume both shop upgrades were bought when balancing mandatory bosses.
 
+## Tilly’s workshop in Kadri
+
+Make the workshop a place Dani and Angela can revisit between dungeons. Talking to Tilly opens the shop over an illustrated workshop backdrop. Keep Tilly on the left, a two-column grid on the right, and one wide dialogue box along the bottom.
+
+| Row | Left slot | Right slot |
+| --- | --- | --- |
+| Tool upgrades | Popstone Bomb | Latchline |
+| Tool upgrades | Springheels | Mothlight Lantern |
+| Amulet crafting | Heart Amulet | Magic Amulet |
+| Character upgrades | Dani’s sword | Angela’s hammer |
+
+- Keep undiscovered tool slots blank and unselectable. Reveal each upgrade slot once the party unlocks its base tool. The bottom box shows the focused upgrade’s effect and cost, or the materials needed to craft it.
+- Tilly crafts the amulets from pieces found out in the world. Crafting gives the party a reason to return without replacing exploration. Material counts and prices remain open.
+- The bottom row shows each character’s next weapon tier, with separate progress for sword and hammer. See the [regular strike upgrades](#shop-regular-strike-upgrades) above.
+- After a successful purchase or craft, play a short, skippable animation in the shop: two hammer taps, a puff of dust, then Tilly holds up the finished item. Reuse the hammering and dust and swap in the item she presents. Skipping skips only the animation, not the reward; grant it once and return to the same shop selection.
+
+## First playtest
+
 First playtest: Moss Slime → Woods Wolf → Possessed Shield Guard. Then check that a gated route is blocked before its traversal unlock and readable afterward, and verify regular strike damage for each weapon at base, +1 and +2.
