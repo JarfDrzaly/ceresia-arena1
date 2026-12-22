@@ -1,0 +1,11 @@
+# Godot rebuilds this folder by itself
+.godot/
+/android/
+
+# Exported builds, logs and temporary files
+/build/
+export_credentials.cfg
+*.log
+*.tmp
+*.zip
+Thumbs.db

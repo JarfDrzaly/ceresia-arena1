@@ -3,6 +3,8 @@
 A small combat test for Ceresia, an original top-down action game. Made with Godot 4.8.
 All art and sound here is placeholder, drawn or generated in code.
 
+**Newest: [PLAYTEST_NOTES.md](PLAYTEST_NOTES.md)** covers the December 21 builds. Start with the painted [beach demo](Ceresia-Beach-Cove/), the current focus for how Ceresia should look. The next need is a carrying animation.
+
 See [BUILD_NOTES.md](BUILD_NOTES.md) for what changed in each build and what is still open.
 
 **Arena2** (dialogue box, portraits and two test NPCs) is its own Godot project in [arena2/](arena2/). Open `arena2/project.godot`, or double-click `arena2/Play Arena2.bat`. Its notes, including how to add NPCs, conversations and portraits, are in [arena2/BUILD_NOTES.md](arena2/BUILD_NOTES.md).

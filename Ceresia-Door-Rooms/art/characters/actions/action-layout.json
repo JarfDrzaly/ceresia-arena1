@@ -1,0 +1,3237 @@
+{
+  "cell": [
+    96,
+    96
+  ],
+  "pivot_xy": [
+    48,
+    78
+  ],
+  "frames_per_row": 4,
+  "sampling": "nearest",
+  "characters": {
+    "Dani": {
+      "atlas": "Dani-animation.png",
+      "size": [
+        384,
+        3936
+      ],
+      "rows": [
+        {
+          "row": 0,
+          "action": "jump",
+          "facing": "S",
+          "duration_ms": [
+            75,
+            65,
+            95,
+            105
+          ],
+          "loop": false,
+          "mirrored": false,
+          "visible_bounds_xywh": [
+            [
+              26,
+              26,
+              41,
+              52
+            ],
+            [
+              26,
+              20,
+              42,
+              58
+            ],
+            [
+              25,
+              17,
+              44,
+              61
+            ],
+            [
+              26,
+              26,
+              44,
+              52
+            ]
+          ]
+        },
+        {
+          "row": 1,
+          "action": "jump",
+          "facing": "SE",
+          "duration_ms": [
+            75,
+            65,
+            95,
+            105
+          ],
+          "loop": false,
+          "mirrored": false,
+          "visible_bounds_xywh": [
+            [
+              28,
+              29,
+              44,
+              49
+            ],
+            [
+              30,
+              21,
+              42,
+              57
+            ],
+            [
+              23,
+              24,
+              44,
+              54
+            ],
+            [
+              26,
+              22,
+              42,
+              56
+            ]
+          ]
+        },
+        {
+          "row": 2,
+          "action": "jump",
+          "facing": "E",
+          "duration_ms": [
+            75,
+            65,
+            95,
+            105
+          ],
+          "loop": false,
+          "mirrored": false,
+          "visible_bounds_xywh": [
+            [
+              28,
+              29,
+              42,
+              49
+            ],
+            [
+              26,
+              19,
+              38,
+              59
+            ],
+            [
+              25,
+              20,
+              40,
+              58
+            ],
+            [
+              29,
+              26,
+              40,
+              52
+            ]
+          ]
+        },
+        {
+          "row": 3,
+          "action": "jump",
+          "facing": "NE",
+          "duration_ms": [
+            75,
+            65,
+            95,
+            105
+          ],
+          "loop": false,
+          "mirrored": false,
+          "visible_bounds_xywh": [
+            [
+              28,
+              28,
+              39,
+              50
+            ],
+            [
+              25,
+              21,
+              41,
+              57
+            ],
+            [
+              29,
+              22,
+              42,
+              56
+            ],
+            [
+              23,
+              24,
+              43,
+              54
+            ]
+          ]
+        },
+        {
+          "row": 4,
+          "action": "jump",
+          "facing": "N",
+          "duration_ms": [
+            75,
+            65,
+            95,
+            105
+          ],
+          "loop": false,
+          "mirrored": false,
+          "visible_bounds_xywh": [
+            [
+              30,
+              27,
+              38,
+              51
+            ],
+            [
+              29,
+              21,
+              40,
+              57
+            ],
+            [
+              27,
+              20,
+              43,
+              58
+            ],
+            [
+              25,
+              25,
+              42,
+              53
+            ]
+          ]
+        },
+        {
+          "row": 5,
+          "action": "jump",
+          "facing": "NW",
+          "duration_ms": [
+            75,
+            65,
+            95,
+            105
+          ],
+          "loop": false,
+          "mirrored": true,
+          "visible_bounds_xywh": [
+            [
+              30,
+              28,
+              39,
+              50
+            ],
+            [
+              31,
+              21,
+              41,
+              57
+            ],
+            [
+              26,
+              22,
+              42,
+              56
+            ],
+            [
+              31,
+              24,
+              43,
+              54
+            ]
+          ]
+        },
+        {
+          "row": 6,
+          "action": "jump",
+          "facing": "W",
+          "duration_ms": [
+            75,
+            65,
+            95,
+            105
+          ],
+          "loop": false,
+          "mirrored": true,
+          "visible_bounds_xywh": [
+            [
+              27,
+              29,
+              42,
+              49
+            ],
+            [
+              33,
+              19,
+              38,
+              59
+            ],
+            [
+              32,
+              20,
+              40,
+              58
+            ],
+            [
+              28,
+              26,
+              40,
+              52
+            ]
+          ]
+        },
+        {
+          "row": 7,
+          "action": "jump",
+          "facing": "SW",
+          "duration_ms": [
+            75,
+            65,
+            95,
+            105
+          ],
+          "loop": false,
+          "mirrored": true,
+          "visible_bounds_xywh": [
+            [
+              25,
+              29,
+              44,
+              49
+            ],
+            [
+              25,
+              21,
+              42,
+              57
+            ],
+            [
+              30,
+              24,
+              44,
+              54
+            ],
+            [
+              29,
+              22,
+              42,
+              56
+            ]
+          ]
+        },
+        {
+          "row": 8,
+          "action": "strike",
+          "facing": "S",
+          "duration_ms": [
+            55,
+            90,
+            60,
+            115
+          ],
+          "loop": false,
+          "mirrored": false,
+          "visible_bounds_xywh": [
+            [
+              24,
+              19,
+              50,
+              59
+            ],
+            [
+              29,
+              18,
+              47,
+              60
+            ],
+            [
+              19,
+              21,
+              55,
+              57
+            ],
+            [
+              30,
+              19,
+              45,
+              59
+            ]
+          ]
+        },
+        {
+          "row": 9,
+          "action": "strike",
+          "facing": "SE",
+          "duration_ms": [
+            55,
+            90,
+            60,
+            115
+          ],
+          "loop": false,
+          "mirrored": false,
+          "visible_bounds_xywh": [
+            [
+              29,
+              20,
+              45,
+              58
+            ],
+            [
+              29,
+              19,
+              47,
+              59
+            ],
+            [
+              28,
+              22,
+              67,
+              56
+            ],
+            [
+              30,
+              20,
+              43,
+              58
+            ]
+          ]
+        },
+        {
+          "row": 10,
+          "action": "strike",
+          "facing": "E",
+          "duration_ms": [
+            55,
+            90,
+            60,
+            115
+          ],
+          "loop": false,
+          "mirrored": false,
+          "visible_bounds_xywh": [
+            [
+              29,
+              21,
+              50,
+              57
+            ],
+            [
+              24,
+              19,
+              46,
+              59
+            ],
+            [
+              29,
+              21,
+              66,
+              57
+            ],
+            [
+              28,
+              20,
+              40,
+              58
+            ]
+          ]
+        },
+        {
+          "row": 11,
+          "action": "strike",
+          "facing": "NE",
+          "duration_ms": [
+            55,
+            90,
+            60,
+            115
+          ],
+          "loop": false,
+          "mirrored": false,
+          "visible_bounds_xywh": [
+            [
+              20,
+              22,
+              53,
+              56
+            ],
+            [
+              21,
+              21,
+              51,
+              57
+            ],
+            [
+              35,
+              20,
+              60,
+              58
+            ],
+            [
+              23,
+              22,
+              51,
+              56
+            ]
+          ]
+        },
+        {
+          "row": 12,
+          "action": "strike",
+          "facing": "N",
+          "duration_ms": [
+            55,
+            90,
+            60,
+            115
+          ],
+          "loop": false,
+          "mirrored": false,
+          "visible_bounds_xywh": [
+            [
+              34,
+              22,
+              45,
+              56
+            ],
+            [
+              33,
+              22,
+              42,
+              56
+            ],
+            [
+              32,
+              23,
+              58,
+              55
+            ],
+            [
+              29,
+              22,
+              43,
+              56
+            ]
+          ]
+        },
+        {
+          "row": 13,
+          "action": "strike",
+          "facing": "NW",
+          "duration_ms": [
+            55,
+            90,
+            60,
+            115
+          ],
+          "loop": false,
+          "mirrored": true,
+          "visible_bounds_xywh": [
+            [
+              24,
+              22,
+              53,
+              56
+            ],
+            [
+              25,
+              21,
+              51,
+              57
+            ],
+            [
+              2,
+              20,
+              60,
+              58
+            ],
+            [
+              23,
+              22,
+              51,
+              56
+            ]
+          ]
+        },
+        {
+          "row": 14,
+          "action": "strike",
+          "facing": "W",
+          "duration_ms": [
+            55,
+            90,
+            60,
+            115
+          ],
+          "loop": false,
+          "mirrored": true,
+          "visible_bounds_xywh": [
+            [
+              18,
+              21,
+              50,
+              57
+            ],
+            [
+              27,
+              19,
+              46,
+              59
+            ],
+            [
+              2,
+              21,
+              66,
+              57
+            ],
+            [
+              29,
+              20,
+              40,
+              58
+            ]
+          ]
+        },
+        {
+          "row": 15,
+          "action": "strike",
+          "facing": "SW",
+          "duration_ms": [
+            55,
+            90,
+            60,
+            115
+          ],
+          "loop": false,
+          "mirrored": true,
+          "visible_bounds_xywh": [
+            [
+              23,
+              20,
+              45,
+              58
+            ],
+            [
+              21,
+              19,
+              47,
+              59
+            ],
+            [
+              2,
+              22,
+              67,
+              56
+            ],
+            [
+              24,
+              20,
+              43,
+              58
+            ]
+          ]
+        },
+        {
+          "row": 16,
+          "action": "hurt",
+          "facing": "S",
+          "duration_ms": [
+            55,
+            80,
+            100,
+            110
+          ],
+          "loop": false,
+          "mirrored": false,
+          "visible_bounds_xywh": [
+            [
+              28,
+              18,
+              48,
+              60
+            ],
+            [
+              28,
+              17,
+              48,
+              61
+            ],
+            [
+              27,
+              26,
+              45,
+              52
+            ],
+            [
+              22,
+              17,
+              48,
+              61
+            ]
+          ]
+        },
+        {
+          "row": 17,
+          "action": "hurt",
+          "facing": "SE",
+          "duration_ms": [
+            55,
+            80,
+            100,
+            110
+          ],
+          "loop": false,
+          "mirrored": false,
+          "visible_bounds_xywh": [
+            [
+              27,
+              17,
+              50,
+              61
+            ],
+            [
+              21,
+              16,
+              47,
+              62
+            ],
+            [
+              31,
+              22,
+              45,
+              56
+            ],
+            [
+              31,
+              17,
+              42,
+              61
+            ]
+          ]
+        },
+        {
+          "row": 18,
+          "action": "hurt",
+          "facing": "E",
+          "duration_ms": [
+            55,
+            80,
+            100,
+            110
+          ],
+          "loop": false,
+          "mirrored": false,
+          "visible_bounds_xywh": [
+            [
+              22,
+              19,
+              43,
+              59
+            ],
+            [
+              24,
+              19,
+              39,
+              59
+            ],
+            [
+              28,
+              28,
+              44,
+              50
+            ],
+            [
+              28,
+              17,
+              36,
+              61
+            ]
+          ]
+        },
+        {
+          "row": 19,
+          "action": "hurt",
+          "facing": "NE",
+          "duration_ms": [
+            55,
+            80,
+            100,
+            110
+          ],
+          "loop": false,
+          "mirrored": false,
+          "visible_bounds_xywh": [
+            [
+              15,
+              20,
+              45,
+              58
+            ],
+            [
+              26,
+              21,
+              49,
+              57
+            ],
+            [
+              22,
+              25,
+              41,
+              53
+            ],
+            [
+              23,
+              20,
+              38,
+              58
+            ]
+          ]
+        },
+        {
+          "row": 20,
+          "action": "hurt",
+          "facing": "N",
+          "duration_ms": [
+            55,
+            80,
+            100,
+            110
+          ],
+          "loop": false,
+          "mirrored": false,
+          "visible_bounds_xywh": [
+            [
+              28,
+              20,
+              46,
+              58
+            ],
+            [
+              31,
+              25,
+              45,
+              53
+            ],
+            [
+              28,
+              32,
+              42,
+              46
+            ],
+            [
+              34,
+              22,
+              39,
+              56
+            ]
+          ]
+        },
+        {
+          "row": 21,
+          "action": "hurt",
+          "facing": "NW",
+          "duration_ms": [
+            55,
+            80,
+            100,
+            110
+          ],
+          "loop": false,
+          "mirrored": true,
+          "visible_bounds_xywh": [
+            [
+              37,
+              20,
+              45,
+              58
+            ],
+            [
+              22,
+              21,
+              49,
+              57
+            ],
+            [
+              34,
+              25,
+              41,
+              53
+            ],
+            [
+              36,
+              20,
+              38,
+              58
+            ]
+          ]
+        },
+        {
+          "row": 22,
+          "action": "hurt",
+          "facing": "W",
+          "duration_ms": [
+            55,
+            80,
+            100,
+            110
+          ],
+          "loop": false,
+          "mirrored": true,
+          "visible_bounds_xywh": [
+            [
+              32,
+              19,
+              43,
+              59
+            ],
+            [
+              34,
+              19,
+              39,
+              59
+            ],
+            [
+              25,
+              28,
+              44,
+              50
+            ],
+            [
+              33,
+              17,
+              36,
+              61
+            ]
+          ]
+        },
+        {
+          "row": 23,
+          "action": "hurt",
+          "facing": "SW",
+          "duration_ms": [
+            55,
+            80,
+            100,
+            110
+          ],
+          "loop": false,
+          "mirrored": true,
+          "visible_bounds_xywh": [
+            [
+              20,
+              17,
+              50,
+              61
+            ],
+            [
+              29,
+              16,
+              47,
+              62
+            ],
+            [
+              21,
+              22,
+              45,
+              56
+            ],
+            [
+              24,
+              17,
+              42,
+              61
+            ]
+          ]
+        },
+        {
+          "row": 24,
+          "action": "swim",
+          "facing": "S",
+          "duration_ms": [
+            135,
+            130,
+            135,
+            130
+          ],
+          "loop": true,
+          "mirrored": false,
+          "visible_bounds_xywh": [
+            [
+              26,
+              39,
+              44,
+              37
+            ],
+            [
+              21,
+              41,
+              53,
+              35
+            ],
+            [
+              26,
+              42,
+              43,
+              34
+            ],
+            [
+              25,
+              41,
+              48,
+              35
+            ]
+          ]
+        },
+        {
+          "row": 25,
+          "action": "swim",
+          "facing": "SE",
+          "duration_ms": [
+            135,
+            130,
+            135,
+            130
+          ],
+          "loop": true,
+          "mirrored": false,
+          "visible_bounds_xywh": [
+            [
+              27,
+              41,
+              48,
+              35
+            ],
+            [
+              20,
+              40,
+              55,
+              36
+            ],
+            [
+              26,
+              41,
+              42,
+              35
+            ],
+            [
+              27,
+              42,
+              46,
+              34
+            ]
+          ]
+        },
+        {
+          "row": 26,
+          "action": "swim",
+          "facing": "E",
+          "duration_ms": [
+            135,
+            130,
+            135,
+            130
+          ],
+          "loop": true,
+          "mirrored": false,
+          "visible_bounds_xywh": [
+            [
+              22,
+              41,
+              50,
+              35
+            ],
+            [
+              24,
+              40,
+              44,
+              36
+            ],
+            [
+              27,
+              42,
+              39,
+              34
+            ],
+            [
+              25,
+              41,
+              48,
+              35
+            ]
+          ]
+        },
+        {
+          "row": 27,
+          "action": "swim",
+          "facing": "NE",
+          "duration_ms": [
+            135,
+            130,
+            135,
+            130
+          ],
+          "loop": true,
+          "mirrored": false,
+          "visible_bounds_xywh": [
+            [
+              28,
+              41,
+              39,
+              35
+            ],
+            [
+              26,
+              40,
+              45,
+              36
+            ],
+            [
+              30,
+              41,
+              36,
+              35
+            ],
+            [
+              29,
+              41,
+              41,
+              35
+            ]
+          ]
+        },
+        {
+          "row": 28,
+          "action": "swim",
+          "facing": "N",
+          "duration_ms": [
+            135,
+            130,
+            135,
+            130
+          ],
+          "loop": true,
+          "mirrored": false,
+          "visible_bounds_xywh": [
+            [
+              26,
+              42,
+              41,
+              34
+            ],
+            [
+              24,
+              40,
+              48,
+              36
+            ],
+            [
+              29,
+              41,
+              38,
+              35
+            ],
+            [
+              27,
+              41,
+              42,
+              35
+            ]
+          ]
+        },
+        {
+          "row": 29,
+          "action": "swim",
+          "facing": "NW",
+          "duration_ms": [
+            135,
+            130,
+            135,
+            130
+          ],
+          "loop": true,
+          "mirrored": true,
+          "visible_bounds_xywh": [
+            [
+              30,
+              41,
+              39,
+              35
+            ],
+            [
+              26,
+              40,
+              45,
+              36
+            ],
+            [
+              31,
+              41,
+              36,
+              35
+            ],
+            [
+              27,
+              41,
+              41,
+              35
+            ]
+          ]
+        },
+        {
+          "row": 30,
+          "action": "swim",
+          "facing": "W",
+          "duration_ms": [
+            135,
+            130,
+            135,
+            130
+          ],
+          "loop": true,
+          "mirrored": true,
+          "visible_bounds_xywh": [
+            [
+              25,
+              41,
+              50,
+              35
+            ],
+            [
+              29,
+              40,
+              44,
+              36
+            ],
+            [
+              31,
+              42,
+              39,
+              34
+            ],
+            [
+              24,
+              41,
+              48,
+              35
+            ]
+          ]
+        },
+        {
+          "row": 31,
+          "action": "swim",
+          "facing": "SW",
+          "duration_ms": [
+            135,
+            130,
+            135,
+            130
+          ],
+          "loop": true,
+          "mirrored": true,
+          "visible_bounds_xywh": [
+            [
+              22,
+              41,
+              48,
+              35
+            ],
+            [
+              22,
+              40,
+              55,
+              36
+            ],
+            [
+              29,
+              41,
+              42,
+              35
+            ],
+            [
+              24,
+              42,
+              46,
+              34
+            ]
+          ]
+        },
+        {
+          "row": 32,
+          "action": "item_found",
+          "facing": "S",
+          "duration_ms": [
+            100,
+            130,
+            360,
+            210
+          ],
+          "loop": false,
+          "mirrored": false,
+          "visible_bounds_xywh": [
+            [
+              25,
+              23,
+              45,
+              55
+            ],
+            [
+              26,
+              21,
+              44,
+              57
+            ],
+            [
+              26,
+              20,
+              45,
+              58
+            ],
+            [
+              26,
+              21,
+              44,
+              57
+            ]
+          ]
+        },
+        {
+          "row": 33,
+          "action": "fall",
+          "facing": "S",
+          "duration_ms": [
+            75,
+            90,
+            115,
+            105
+          ],
+          "loop": false,
+          "mirrored": false,
+          "visible_bounds_xywh": [
+            [
+              29,
+              22,
+              35,
+              56
+            ],
+            [
+              27,
+              24,
+              41,
+              54
+            ],
+            [
+              25,
+              22,
+              49,
+              56
+            ],
+            [
+              32,
+              27,
+              48,
+              51
+            ]
+          ]
+        },
+        {
+          "row": 34,
+          "action": "fall",
+          "facing": "SE",
+          "duration_ms": [
+            75,
+            90,
+            115,
+            105
+          ],
+          "loop": false,
+          "mirrored": false,
+          "visible_bounds_xywh": [
+            [
+              30,
+              22,
+              35,
+              56
+            ],
+            [
+              26,
+              24,
+              44,
+              54
+            ],
+            [
+              25,
+              21,
+              46,
+              57
+            ],
+            [
+              30,
+              27,
+              44,
+              51
+            ]
+          ]
+        },
+        {
+          "row": 35,
+          "action": "fall",
+          "facing": "E",
+          "duration_ms": [
+            75,
+            90,
+            115,
+            105
+          ],
+          "loop": false,
+          "mirrored": false,
+          "visible_bounds_xywh": [
+            [
+              32,
+              22,
+              33,
+              56
+            ],
+            [
+              29,
+              24,
+              40,
+              54
+            ],
+            [
+              26,
+              22,
+              40,
+              56
+            ],
+            [
+              31,
+              28,
+              40,
+              50
+            ]
+          ]
+        },
+        {
+          "row": 36,
+          "action": "fall",
+          "facing": "NE",
+          "duration_ms": [
+            75,
+            90,
+            115,
+            105
+          ],
+          "loop": false,
+          "mirrored": false,
+          "visible_bounds_xywh": [
+            [
+              32,
+              23,
+              33,
+              55
+            ],
+            [
+              27,
+              23,
+              41,
+              55
+            ],
+            [
+              25,
+              19,
+              44,
+              59
+            ],
+            [
+              31,
+              27,
+              43,
+              51
+            ]
+          ]
+        },
+        {
+          "row": 37,
+          "action": "fall",
+          "facing": "N",
+          "duration_ms": [
+            75,
+            90,
+            115,
+            105
+          ],
+          "loop": false,
+          "mirrored": false,
+          "visible_bounds_xywh": [
+            [
+              33,
+              23,
+              33,
+              55
+            ],
+            [
+              28,
+              23,
+              43,
+              55
+            ],
+            [
+              25,
+              22,
+              45,
+              56
+            ],
+            [
+              23,
+              30,
+              42,
+              48
+            ]
+          ]
+        },
+        {
+          "row": 38,
+          "action": "fall",
+          "facing": "NW",
+          "duration_ms": [
+            75,
+            90,
+            115,
+            105
+          ],
+          "loop": false,
+          "mirrored": true,
+          "visible_bounds_xywh": [
+            [
+              32,
+              23,
+              33,
+              55
+            ],
+            [
+              29,
+              23,
+              41,
+              55
+            ],
+            [
+              28,
+              19,
+              44,
+              59
+            ],
+            [
+              23,
+              27,
+              43,
+              51
+            ]
+          ]
+        },
+        {
+          "row": 39,
+          "action": "fall",
+          "facing": "W",
+          "duration_ms": [
+            75,
+            90,
+            115,
+            105
+          ],
+          "loop": false,
+          "mirrored": true,
+          "visible_bounds_xywh": [
+            [
+              32,
+              22,
+              33,
+              56
+            ],
+            [
+              28,
+              24,
+              40,
+              54
+            ],
+            [
+              31,
+              22,
+              40,
+              56
+            ],
+            [
+              26,
+              28,
+              40,
+              50
+            ]
+          ]
+        },
+        {
+          "row": 40,
+          "action": "fall",
+          "facing": "SW",
+          "duration_ms": [
+            75,
+            90,
+            115,
+            105
+          ],
+          "loop": false,
+          "mirrored": true,
+          "visible_bounds_xywh": [
+            [
+              32,
+              22,
+              35,
+              56
+            ],
+            [
+              27,
+              24,
+              44,
+              54
+            ],
+            [
+              26,
+              21,
+              46,
+              57
+            ],
+            [
+              23,
+              27,
+              44,
+              51
+            ]
+          ]
+        }
+      ]
+    },
+    "Angela": {
+      "atlas": "Angela-animation.png",
+      "size": [
+        384,
+        3936
+      ],
+      "rows": [
+        {
+          "row": 0,
+          "action": "jump",
+          "facing": "S",
+          "duration_ms": [
+            75,
+            65,
+            95,
+            105
+          ],
+          "loop": false,
+          "mirrored": false,
+          "visible_bounds_xywh": [
+            [
+              24,
+              23,
+              47,
+              55
+            ],
+            [
+              25,
+              14,
+              46,
+              64
+            ],
+            [
+              25,
+              21,
+              49,
+              57
+            ],
+            [
+              25,
+              21,
+              47,
+              57
+            ]
+          ]
+        },
+        {
+          "row": 1,
+          "action": "jump",
+          "facing": "SE",
+          "duration_ms": [
+            75,
+            65,
+            95,
+            105
+          ],
+          "loop": false,
+          "mirrored": false,
+          "visible_bounds_xywh": [
+            [
+              30,
+              25,
+              42,
+              53
+            ],
+            [
+              30,
+              18,
+              42,
+              60
+            ],
+            [
+              28,
+              19,
+              43,
+              59
+            ],
+            [
+              27,
+              23,
+              42,
+              55
+            ]
+          ]
+        },
+        {
+          "row": 2,
+          "action": "jump",
+          "facing": "E",
+          "duration_ms": [
+            75,
+            65,
+            95,
+            105
+          ],
+          "loop": false,
+          "mirrored": false,
+          "visible_bounds_xywh": [
+            [
+              28,
+              26,
+              40,
+              52
+            ],
+            [
+              30,
+              18,
+              37,
+              60
+            ],
+            [
+              29,
+              19,
+              37,
+              59
+            ],
+            [
+              27,
+              23,
+              38,
+              55
+            ]
+          ]
+        },
+        {
+          "row": 3,
+          "action": "jump",
+          "facing": "NE",
+          "duration_ms": [
+            75,
+            65,
+            95,
+            105
+          ],
+          "loop": false,
+          "mirrored": false,
+          "visible_bounds_xywh": [
+            [
+              29,
+              25,
+              38,
+              53
+            ],
+            [
+              29,
+              20,
+              41,
+              58
+            ],
+            [
+              28,
+              21,
+              42,
+              57
+            ],
+            [
+              27,
+              21,
+              41,
+              57
+            ]
+          ]
+        },
+        {
+          "row": 4,
+          "action": "jump",
+          "facing": "N",
+          "duration_ms": [
+            75,
+            65,
+            95,
+            105
+          ],
+          "loop": false,
+          "mirrored": false,
+          "visible_bounds_xywh": [
+            [
+              27,
+              28,
+              41,
+              50
+            ],
+            [
+              24,
+              17,
+              47,
+              61
+            ],
+            [
+              25,
+              16,
+              47,
+              62
+            ],
+            [
+              26,
+              25,
+              45,
+              53
+            ]
+          ]
+        },
+        {
+          "row": 5,
+          "action": "jump",
+          "facing": "NW",
+          "duration_ms": [
+            75,
+            65,
+            95,
+            105
+          ],
+          "loop": false,
+          "mirrored": true,
+          "visible_bounds_xywh": [
+            [
+              30,
+              25,
+              38,
+              53
+            ],
+            [
+              27,
+              20,
+              41,
+              58
+            ],
+            [
+              27,
+              21,
+              42,
+              57
+            ],
+            [
+              29,
+              21,
+              41,
+              57
+            ]
+          ]
+        },
+        {
+          "row": 6,
+          "action": "jump",
+          "facing": "W",
+          "duration_ms": [
+            75,
+            65,
+            95,
+            105
+          ],
+          "loop": false,
+          "mirrored": true,
+          "visible_bounds_xywh": [
+            [
+              29,
+              26,
+              40,
+              52
+            ],
+            [
+              30,
+              18,
+              37,
+              60
+            ],
+            [
+              31,
+              19,
+              37,
+              59
+            ],
+            [
+              32,
+              23,
+              38,
+              55
+            ]
+          ]
+        },
+        {
+          "row": 7,
+          "action": "jump",
+          "facing": "SW",
+          "duration_ms": [
+            75,
+            65,
+            95,
+            105
+          ],
+          "loop": false,
+          "mirrored": true,
+          "visible_bounds_xywh": [
+            [
+              25,
+              25,
+              42,
+              53
+            ],
+            [
+              25,
+              18,
+              42,
+              60
+            ],
+            [
+              26,
+              19,
+              43,
+              59
+            ],
+            [
+              28,
+              23,
+              42,
+              55
+            ]
+          ]
+        },
+        {
+          "row": 8,
+          "action": "strike",
+          "facing": "S",
+          "duration_ms": [
+            55,
+            90,
+            60,
+            115
+          ],
+          "loop": false,
+          "mirrored": false,
+          "visible_bounds_xywh": [
+            [
+              29,
+              13,
+              54,
+              65
+            ],
+            [
+              15,
+              4,
+              49,
+              74
+            ],
+            [
+              1,
+              13,
+              68,
+              65
+            ],
+            [
+              14,
+              12,
+              52,
+              66
+            ]
+          ]
+        },
+        {
+          "row": 9,
+          "action": "strike",
+          "facing": "SE",
+          "duration_ms": [
+            55,
+            90,
+            60,
+            115
+          ],
+          "loop": false,
+          "mirrored": false,
+          "visible_bounds_xywh": [
+            [
+              10,
+              17,
+              57,
+              61
+            ],
+            [
+              22,
+              15,
+              54,
+              63
+            ],
+            [
+              9,
+              18,
+              69,
+              60
+            ],
+            [
+              8,
+              17,
+              58,
+              61
+            ]
+          ]
+        },
+        {
+          "row": 10,
+          "action": "strike",
+          "facing": "E",
+          "duration_ms": [
+            55,
+            90,
+            60,
+            115
+          ],
+          "loop": false,
+          "mirrored": false,
+          "visible_bounds_xywh": [
+            [
+              17,
+              20,
+              53,
+              58
+            ],
+            [
+              21,
+              18,
+              45,
+              60
+            ],
+            [
+              18,
+              20,
+              68,
+              58
+            ],
+            [
+              13,
+              19,
+              56,
+              59
+            ]
+          ]
+        },
+        {
+          "row": 11,
+          "action": "strike",
+          "facing": "NE",
+          "duration_ms": [
+            55,
+            90,
+            60,
+            115
+          ],
+          "loop": false,
+          "mirrored": false,
+          "visible_bounds_xywh": [
+            [
+              23,
+              22,
+              52,
+              56
+            ],
+            [
+              16,
+              15,
+              51,
+              63
+            ],
+            [
+              35,
+              24,
+              60,
+              54
+            ],
+            [
+              25,
+              22,
+              51,
+              56
+            ]
+          ]
+        },
+        {
+          "row": 12,
+          "action": "strike",
+          "facing": "N",
+          "duration_ms": [
+            55,
+            90,
+            60,
+            115
+          ],
+          "loop": false,
+          "mirrored": false,
+          "visible_bounds_xywh": [
+            [
+              35,
+              18,
+              53,
+              60
+            ],
+            [
+              25,
+              15,
+              60,
+              63
+            ],
+            [
+              25,
+              18,
+              70,
+              60
+            ],
+            [
+              16,
+              17,
+              56,
+              61
+            ]
+          ]
+        },
+        {
+          "row": 13,
+          "action": "strike",
+          "facing": "NW",
+          "duration_ms": [
+            55,
+            90,
+            60,
+            115
+          ],
+          "loop": false,
+          "mirrored": true,
+          "visible_bounds_xywh": [
+            [
+              22,
+              22,
+              52,
+              56
+            ],
+            [
+              30,
+              15,
+              51,
+              63
+            ],
+            [
+              2,
+              24,
+              60,
+              54
+            ],
+            [
+              21,
+              22,
+              51,
+              56
+            ]
+          ]
+        },
+        {
+          "row": 14,
+          "action": "strike",
+          "facing": "W",
+          "duration_ms": [
+            55,
+            90,
+            60,
+            115
+          ],
+          "loop": false,
+          "mirrored": true,
+          "visible_bounds_xywh": [
+            [
+              27,
+              20,
+              53,
+              58
+            ],
+            [
+              31,
+              18,
+              45,
+              60
+            ],
+            [
+              11,
+              20,
+              68,
+              58
+            ],
+            [
+              28,
+              19,
+              56,
+              59
+            ]
+          ]
+        },
+        {
+          "row": 15,
+          "action": "strike",
+          "facing": "SW",
+          "duration_ms": [
+            55,
+            90,
+            60,
+            115
+          ],
+          "loop": false,
+          "mirrored": true,
+          "visible_bounds_xywh": [
+            [
+              30,
+              17,
+              57,
+              61
+            ],
+            [
+              21,
+              15,
+              54,
+              63
+            ],
+            [
+              19,
+              18,
+              69,
+              60
+            ],
+            [
+              31,
+              17,
+              58,
+              61
+            ]
+          ]
+        },
+        {
+          "row": 16,
+          "action": "hurt",
+          "facing": "S",
+          "duration_ms": [
+            55,
+            80,
+            100,
+            110
+          ],
+          "loop": false,
+          "mirrored": false,
+          "visible_bounds_xywh": [
+            [
+              13,
+              14,
+              53,
+              64
+            ],
+            [
+              28,
+              18,
+              49,
+              60
+            ],
+            [
+              23,
+              25,
+              46,
+              53
+            ],
+            [
+              28,
+              12,
+              44,
+              66
+            ]
+          ]
+        },
+        {
+          "row": 17,
+          "action": "hurt",
+          "facing": "SE",
+          "duration_ms": [
+            55,
+            80,
+            100,
+            110
+          ],
+          "loop": false,
+          "mirrored": false,
+          "visible_bounds_xywh": [
+            [
+              21,
+              16,
+              51,
+              62
+            ],
+            [
+              22,
+              14,
+              52,
+              64
+            ],
+            [
+              30,
+              19,
+              45,
+              59
+            ],
+            [
+              16,
+              12,
+              44,
+              66
+            ]
+          ]
+        },
+        {
+          "row": 18,
+          "action": "hurt",
+          "facing": "E",
+          "duration_ms": [
+            55,
+            80,
+            100,
+            110
+          ],
+          "loop": false,
+          "mirrored": false,
+          "visible_bounds_xywh": [
+            [
+              16,
+              20,
+              42,
+              58
+            ],
+            [
+              22,
+              23,
+              43,
+              55
+            ],
+            [
+              29,
+              31,
+              41,
+              47
+            ],
+            [
+              29,
+              21,
+              37,
+              57
+            ]
+          ]
+        },
+        {
+          "row": 19,
+          "action": "hurt",
+          "facing": "NE",
+          "duration_ms": [
+            55,
+            80,
+            100,
+            110
+          ],
+          "loop": false,
+          "mirrored": false,
+          "visible_bounds_xywh": [
+            [
+              18,
+              23,
+              43,
+              55
+            ],
+            [
+              25,
+              22,
+              51,
+              56
+            ],
+            [
+              26,
+              22,
+              36,
+              56
+            ],
+            [
+              26,
+              21,
+              38,
+              57
+            ]
+          ]
+        },
+        {
+          "row": 20,
+          "action": "hurt",
+          "facing": "N",
+          "duration_ms": [
+            55,
+            80,
+            100,
+            110
+          ],
+          "loop": false,
+          "mirrored": false,
+          "visible_bounds_xywh": [
+            [
+              8,
+              21,
+              50,
+              57
+            ],
+            [
+              23,
+              23,
+              47,
+              55
+            ],
+            [
+              29,
+              31,
+              39,
+              47
+            ],
+            [
+              22,
+              23,
+              42,
+              55
+            ]
+          ]
+        },
+        {
+          "row": 21,
+          "action": "hurt",
+          "facing": "NW",
+          "duration_ms": [
+            55,
+            80,
+            100,
+            110
+          ],
+          "loop": false,
+          "mirrored": true,
+          "visible_bounds_xywh": [
+            [
+              36,
+              23,
+              43,
+              55
+            ],
+            [
+              21,
+              22,
+              51,
+              56
+            ],
+            [
+              35,
+              22,
+              36,
+              56
+            ],
+            [
+              33,
+              21,
+              38,
+              57
+            ]
+          ]
+        },
+        {
+          "row": 22,
+          "action": "hurt",
+          "facing": "W",
+          "duration_ms": [
+            55,
+            80,
+            100,
+            110
+          ],
+          "loop": false,
+          "mirrored": true,
+          "visible_bounds_xywh": [
+            [
+              39,
+              20,
+              42,
+              58
+            ],
+            [
+              32,
+              23,
+              43,
+              55
+            ],
+            [
+              27,
+              31,
+              41,
+              47
+            ],
+            [
+              31,
+              21,
+              37,
+              57
+            ]
+          ]
+        },
+        {
+          "row": 23,
+          "action": "hurt",
+          "facing": "SW",
+          "duration_ms": [
+            55,
+            80,
+            100,
+            110
+          ],
+          "loop": false,
+          "mirrored": true,
+          "visible_bounds_xywh": [
+            [
+              25,
+              16,
+              51,
+              62
+            ],
+            [
+              23,
+              14,
+              52,
+              64
+            ],
+            [
+              22,
+              19,
+              45,
+              59
+            ],
+            [
+              37,
+              12,
+              44,
+              66
+            ]
+          ]
+        },
+        {
+          "row": 24,
+          "action": "swim",
+          "facing": "S",
+          "duration_ms": [
+            135,
+            130,
+            135,
+            130
+          ],
+          "loop": true,
+          "mirrored": false,
+          "visible_bounds_xywh": [
+            [
+              29,
+              40,
+              37,
+              36
+            ],
+            [
+              33,
+              42,
+              31,
+              34
+            ],
+            [
+              31,
+              40,
+              37,
+              36
+            ],
+            [
+              32,
+              42,
+              31,
+              34
+            ]
+          ]
+        },
+        {
+          "row": 25,
+          "action": "swim",
+          "facing": "SE",
+          "duration_ms": [
+            135,
+            130,
+            135,
+            130
+          ],
+          "loop": true,
+          "mirrored": false,
+          "visible_bounds_xywh": [
+            [
+              28,
+              41,
+              42,
+              35
+            ],
+            [
+              28,
+              40,
+              39,
+              36
+            ],
+            [
+              27,
+              42,
+              46,
+              34
+            ],
+            [
+              29,
+              41,
+              39,
+              35
+            ]
+          ]
+        },
+        {
+          "row": 26,
+          "action": "swim",
+          "facing": "E",
+          "duration_ms": [
+            135,
+            130,
+            135,
+            130
+          ],
+          "loop": true,
+          "mirrored": false,
+          "visible_bounds_xywh": [
+            [
+              30,
+              42,
+              36,
+              34
+            ],
+            [
+              31,
+              40,
+              31,
+              36
+            ],
+            [
+              29,
+              43,
+              36,
+              33
+            ],
+            [
+              31,
+              40,
+              31,
+              36
+            ]
+          ]
+        },
+        {
+          "row": 27,
+          "action": "swim",
+          "facing": "NE",
+          "duration_ms": [
+            135,
+            130,
+            135,
+            130
+          ],
+          "loop": true,
+          "mirrored": false,
+          "visible_bounds_xywh": [
+            [
+              31,
+              41,
+              35,
+              35
+            ],
+            [
+              32,
+              41,
+              32,
+              35
+            ],
+            [
+              30,
+              42,
+              34,
+              34
+            ],
+            [
+              30,
+              41,
+              34,
+              35
+            ]
+          ]
+        },
+        {
+          "row": 28,
+          "action": "swim",
+          "facing": "N",
+          "duration_ms": [
+            135,
+            130,
+            135,
+            130
+          ],
+          "loop": true,
+          "mirrored": false,
+          "visible_bounds_xywh": [
+            [
+              28,
+              41,
+              39,
+              35
+            ],
+            [
+              31,
+              41,
+              35,
+              35
+            ],
+            [
+              29,
+              42,
+              42,
+              34
+            ],
+            [
+              32,
+              41,
+              33,
+              35
+            ]
+          ]
+        },
+        {
+          "row": 29,
+          "action": "swim",
+          "facing": "NW",
+          "duration_ms": [
+            135,
+            130,
+            135,
+            130
+          ],
+          "loop": true,
+          "mirrored": true,
+          "visible_bounds_xywh": [
+            [
+              31,
+              41,
+              35,
+              35
+            ],
+            [
+              33,
+              41,
+              32,
+              35
+            ],
+            [
+              33,
+              42,
+              34,
+              34
+            ],
+            [
+              33,
+              41,
+              34,
+              35
+            ]
+          ]
+        },
+        {
+          "row": 30,
+          "action": "swim",
+          "facing": "W",
+          "duration_ms": [
+            135,
+            130,
+            135,
+            130
+          ],
+          "loop": true,
+          "mirrored": true,
+          "visible_bounds_xywh": [
+            [
+              31,
+              42,
+              36,
+              34
+            ],
+            [
+              35,
+              40,
+              31,
+              36
+            ],
+            [
+              32,
+              43,
+              36,
+              33
+            ],
+            [
+              35,
+              40,
+              31,
+              36
+            ]
+          ]
+        },
+        {
+          "row": 31,
+          "action": "swim",
+          "facing": "SW",
+          "duration_ms": [
+            135,
+            130,
+            135,
+            130
+          ],
+          "loop": true,
+          "mirrored": true,
+          "visible_bounds_xywh": [
+            [
+              27,
+              41,
+              42,
+              35
+            ],
+            [
+              30,
+              40,
+              39,
+              36
+            ],
+            [
+              24,
+              42,
+              46,
+              34
+            ],
+            [
+              29,
+              41,
+              39,
+              35
+            ]
+          ]
+        },
+        {
+          "row": 32,
+          "action": "item_found",
+          "facing": "S",
+          "duration_ms": [
+            100,
+            130,
+            360,
+            210
+          ],
+          "loop": false,
+          "mirrored": false,
+          "visible_bounds_xywh": [
+            [
+              25,
+              12,
+              45,
+              66
+            ],
+            [
+              26,
+              13,
+              44,
+              65
+            ],
+            [
+              25,
+              12,
+              44,
+              66
+            ],
+            [
+              24,
+              12,
+              46,
+              66
+            ]
+          ]
+        },
+        {
+          "row": 33,
+          "action": "fall",
+          "facing": "S",
+          "duration_ms": [
+            75,
+            90,
+            115,
+            105
+          ],
+          "loop": false,
+          "mirrored": false,
+          "visible_bounds_xywh": [
+            [
+              26,
+              21,
+              37,
+              57
+            ],
+            [
+              25,
+              21,
+              43,
+              57
+            ],
+            [
+              26,
+              18,
+              40,
+              60
+            ],
+            [
+              20,
+              21,
+              39,
+              57
+            ]
+          ]
+        },
+        {
+          "row": 34,
+          "action": "fall",
+          "facing": "SE",
+          "duration_ms": [
+            75,
+            90,
+            115,
+            105
+          ],
+          "loop": false,
+          "mirrored": false,
+          "visible_bounds_xywh": [
+            [
+              26,
+              21,
+              37,
+              57
+            ],
+            [
+              26,
+              21,
+              44,
+              57
+            ],
+            [
+              26,
+              16,
+              40,
+              62
+            ],
+            [
+              18,
+              24,
+              41,
+              54
+            ]
+          ]
+        },
+        {
+          "row": 35,
+          "action": "fall",
+          "facing": "E",
+          "duration_ms": [
+            75,
+            90,
+            115,
+            105
+          ],
+          "loop": false,
+          "mirrored": false,
+          "visible_bounds_xywh": [
+            [
+              27,
+              21,
+              34,
+              57
+            ],
+            [
+              26,
+              21,
+              38,
+              57
+            ],
+            [
+              26,
+              15,
+              38,
+              63
+            ],
+            [
+              20,
+              23,
+              42,
+              55
+            ]
+          ]
+        },
+        {
+          "row": 36,
+          "action": "fall",
+          "facing": "NE",
+          "duration_ms": [
+            75,
+            90,
+            115,
+            105
+          ],
+          "loop": false,
+          "mirrored": false,
+          "visible_bounds_xywh": [
+            [
+              31,
+              22,
+              34,
+              56
+            ],
+            [
+              28,
+              20,
+              40,
+              58
+            ],
+            [
+              25,
+              14,
+              42,
+              64
+            ],
+            [
+              28,
+              22,
+              42,
+              56
+            ]
+          ]
+        },
+        {
+          "row": 37,
+          "action": "fall",
+          "facing": "N",
+          "duration_ms": [
+            75,
+            90,
+            115,
+            105
+          ],
+          "loop": false,
+          "mirrored": false,
+          "visible_bounds_xywh": [
+            [
+              25,
+              22,
+              44,
+              56
+            ],
+            [
+              24,
+              20,
+              45,
+              58
+            ],
+            [
+              24,
+              19,
+              45,
+              59
+            ],
+            [
+              25,
+              23,
+              45,
+              55
+            ]
+          ]
+        },
+        {
+          "row": 38,
+          "action": "fall",
+          "facing": "NW",
+          "duration_ms": [
+            75,
+            90,
+            115,
+            105
+          ],
+          "loop": false,
+          "mirrored": true,
+          "visible_bounds_xywh": [
+            [
+              32,
+              22,
+              34,
+              56
+            ],
+            [
+              29,
+              20,
+              40,
+              58
+            ],
+            [
+              30,
+              14,
+              42,
+              64
+            ],
+            [
+              27,
+              22,
+              42,
+              56
+            ]
+          ]
+        },
+        {
+          "row": 39,
+          "action": "fall",
+          "facing": "W",
+          "duration_ms": [
+            75,
+            90,
+            115,
+            105
+          ],
+          "loop": false,
+          "mirrored": true,
+          "visible_bounds_xywh": [
+            [
+              36,
+              21,
+              34,
+              57
+            ],
+            [
+              33,
+              21,
+              38,
+              57
+            ],
+            [
+              33,
+              15,
+              38,
+              63
+            ],
+            [
+              35,
+              23,
+              42,
+              55
+            ]
+          ]
+        },
+        {
+          "row": 40,
+          "action": "fall",
+          "facing": "SW",
+          "duration_ms": [
+            75,
+            90,
+            115,
+            105
+          ],
+          "loop": false,
+          "mirrored": true,
+          "visible_bounds_xywh": [
+            [
+              34,
+              21,
+              37,
+              57
+            ],
+            [
+              27,
+              21,
+              44,
+              57
+            ],
+            [
+              31,
+              16,
+              40,
+              62
+            ],
+            [
+              38,
+              24,
+              41,
+              54
+            ]
+          ]
+        }
+      ]
+    }
+  },
+  "notes": [
+    "The action atlas uses larger transparent cells to fit weapons; keep the visual scale used for the 64px walking sprites.",
+    "Leave ground position and gameplay collision/hit timing unchanged. Jump height and item overlay are separate game draws.",
+    "The discovery animation intentionally turns south; display the actual key item separately.",
+    "West-facing motion is mirrored from the corresponding east-facing source. Timing values are review suggestions, not gameplay changes.",
+    "Fall (rows 33\u201340) is distinct from the jump and does not loop. Select when downward velocity begins or stepping off a ledge; the engine supplies downward displacement and any pit fade. The pixels and row indices of rows 0\u201332 are unchanged."
+  ]
+}

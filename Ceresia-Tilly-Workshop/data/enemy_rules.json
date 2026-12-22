@@ -1,0 +1,21 @@
+{
+  "_notes": [
+    "The enemy rules from PR 5's bestiary-progression.md that go with bestiary.csv. Draft numbers.",
+    "Nothing in the game uses these yet. Read them with scripts/bestiary.gd."
+  ],
+  "hostility": {
+    "H0": "Never targets. Fully passive.",
+    "H1": "After that enemy is hit. No automatic pack aggro by default.",
+    "H2": "In sight range with clear line of sight. Chase ends outside the encounter area.",
+    "H3": "On encounter-zone entry, after loading or the intro finishes. No hits on the loading frame."
+  },
+  "regular_enemies": { "hp": [3, 12], "damage": [1, 4] },
+  "palettes": ["original", "red", "cobalt"],
+  "palette_alternate": "white",
+  "boss_hp_by_milestone": [
+    { "from": 1, "to": 2, "hp": 40 },
+    { "from": 3, "to": 4, "hp": 50 },
+    { "from": 5, "to": 6, "hp": 65 },
+    { "from": 7, "to": 8, "hp": 75 }
+  ]
+}

@@ -1,0 +1,54 @@
+{
+  "_notes": [
+    "Everything Tilly sells or crafts. Change a number, save, and start the game again.",
+    "EVERY gold price here is a PLACEHOLDER. PR 5 leaves them open.",
+    "gold_step: how much more an amulet costs than the last one bought. Heart and magic count separately, and found ones do not count.",
+    "line: what Tilly says. effect: what the upgrade does.",
+    "charged_strikes_too: true gives charged strikes and the slam the same weapon bonus (Jared, December 21, 2026). false is regular strikes only, as PR 5 first said.",
+    "test_supplies: what the crate in this test room gives. It is not part of the design."
+  ],
+  "charged_strikes_too": true,
+  "test_supplies": { "gold": 100 },
+  "slots": [
+    {
+      "id": "bomb", "kind": "tool", "tool": 0, "name": "Popstone Bomb", "gold": 25,
+      "line": "More room for Popstones? I can make that happen!",
+      "effect": "Carry 5 instead of 3, and pick up a lit one to throw it."
+    },
+    {
+      "id": "latchline", "kind": "tool", "tool": 1, "name": "Latchline", "gold": 30,
+      "line": "Longer line, stronger spool. Mind your fingers!",
+      "effect": "Reaches twice as far and pulls stunned enemies to you."
+    },
+    {
+      "id": "springheels", "kind": "tool", "tool": 2, "name": "Springheels", "gold": 30,
+      "line": "New springs! These ones even go around corners.",
+      "effect": "Steer while you dash, and jump higher."
+    },
+    {
+      "id": "lantern", "kind": "tool", "tool": 3, "name": "Mothlight Lantern", "gold": 25,
+      "line": "A brighter light, and a moth who knows the way.",
+      "effect": "Light reaches farther, and a moth leads you to secrets."
+    },
+    {
+      "id": "heart", "kind": "amulet", "amulet": "heart", "name": "Heart Amulet", "gold": 40, "gold_step": 20,
+      "line": "Good for the heart! They aren't getting any cheaper, though.",
+      "effect": "One more health slot."
+    },
+    {
+      "id": "magic", "kind": "amulet", "amulet": "magic", "name": "Magic Amulet", "gold": 40, "gold_step": 20,
+      "line": "It hums when it's happy! Finding one is free, you know.",
+      "effect": "One more magic slot."
+    },
+    {
+      "id": "sword", "kind": "weapon", "who": "dani", "name": "Dani's Sword",
+      "line": "A sharper edge for Dani? Stand back!",
+      "tiers": [ { "gold": 30 }, { "gold": 60 } ]
+    },
+    {
+      "id": "hammer", "kind": "weapon", "who": "angela", "name": "Angela's Hammer",
+      "line": "A hammer for a hammer! I love this job.",
+      "tiers": [ { "gold": 30 }, { "gold": 60 } ]
+    }
+  ]
+}
