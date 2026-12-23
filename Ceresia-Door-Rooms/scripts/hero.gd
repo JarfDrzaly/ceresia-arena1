@@ -29,6 +29,8 @@ var moving := false         # walked since the last tick, for the pictures
 var found_t := 0.0          # holding up something just found
 var found_kind := ""
 
+var carry := ""           # picture only: "", "lift", "hold", "set_down" or "throw". See carry_sprites.gd
+var carry_t := 0.0
 var action := ""          # "", "swing", "heavy" or "cast"
 var action_t := 0.0
 var already_hit: Array = []
@@ -94,6 +96,7 @@ func clear_ground() -> void:
 
 func cancel() -> void:
 	action = ""
+	carry = ""
 	charging = false
 	charge_t = 0.0
 	heavy_ready = false

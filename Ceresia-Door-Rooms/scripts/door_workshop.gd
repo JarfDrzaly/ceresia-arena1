@@ -11,7 +11,7 @@ var mat: Node2D
 
 func _init() -> void:
 	super()
-	build = "Door Rooms 1"
+	build = "Door Rooms 5"
 	hero_home = Vector2(DOOR_X, 285)
 
 

@@ -4,6 +4,9 @@ extends "res://scripts/foundry_checks.gd"
 ## With --door-shots instead (and without --headless), it saves pictures to user://shots.
 
 
+const Carry = preload("res://scripts/carry_sprites.gd")
+
+var heard := 0
 static var running := false   # so coming back from the workshop doesn't start them again
 
 
@@ -15,7 +18,7 @@ func _ready() -> void:
 		get_tree().quit()
 		return
 	var parts := {"map": _map, "fight": _fight, "defeat": _defeat, "hands": _hands, "plate": _hidden_plate,
-		"weigh": _weigh, "heavy": _heavy, "drops": _drops, "route": _route, "workshop": _workshop}
+		"weigh": _weigh, "heavy": _heavy, "drops": _drops, "look": _look, "route": _route, "workshop": _workshop}
 	var wanted := parts.keys()
 	for a in OS.get_cmdline_user_args():
 		if a.begins_with("--part="):
@@ -65,13 +68,26 @@ func beat_all() -> void:
 	await frames(20)
 
 
+## How many jingles since the last time this was asked.
+func jingles() -> int:
+	var all: int = arena.sfx.played.get("solved", 0)
+	var fresh := all - heard
+	heard = all
+	return fresh
+
+
+## The stone in room 4.
+func last_stone() -> Node2D:
+	return prop("stone", spot(19.5, 17.5))
+
+
 func _map() -> void:
 	var l: Node2D = arena.level
 	check("Map loads at 41 by 20 tiles with no problems", l.grid == Vector2i(41, 20) and l.problems.is_empty(), [l.grid, l.problems])
 	check("Four rooms and five doors", l.rooms.size() == 4 and l.gates.size() == 5)
 	check("The first door starts open and the four others shut", gate(0) and not gate(1) and not gate(2) and not gate(3) and not gate(4))
 	check("Five slime spots, two plates to weigh and one hidden", l.foe_spots.size() == 5 and l.plates.map(func(p): return p.kind).count("weigh") == 2 and l.plates.map(func(p): return p.kind).count("step") == 1)
-	check("Things to lift", l.props.map(func(p): return p[0]).count("pot") == 6 and prop("stone") != null and prop("heavy") != null, l.props.size())
+	check("Things to lift", l.props.map(func(p): return p[0]).count("pot") == 6 and l.props.map(func(p): return p[0]).count("stone") == 2, l.props.size())
 
 
 func _fight() -> void:
@@ -92,8 +108,10 @@ func _fight() -> void:
 	check("A shut door is solid", h.position.x > col(7), h.position / arena.level.tile)
 	arena.slimes[0].take_hit(99, Vector2.ZERO)
 	await frames(20)
-	check("One left keeps the doors shut", not gate(0) and not gate(1))
-	await beat_all()
+	check("One left keeps the doors shut, with no jingle", not gate(0) and not gate(1) and jingles() == 0)
+	arena.slimes[0].take_hit(99, Vector2.ZERO)
+	check("The jingle plays when the last one is beaten", await until(func(): return gate(1), 1.0) and jingles() == 1)
+	await frames(20)
 	check("Beating them all opens both doors", gate(0) and gate(1))
 	h.position = spot(4, 5)
 	await frames(5)
@@ -148,7 +166,7 @@ func _hands() -> void:
 		await tap("use_tool")
 		check("%s: no tools with full hands" % who, not arena.tool_display.running())
 		await tap("attack")
-		await frames(12)
+		await frames(20)
 		check("%s: standing still sets it down in front" % who, arena.carried == null and pot.state == "rest" and pot.position.distance_to(h.position) < 20.0 and h.action == "", pot.position.distance_to(h.position))
 		await tap("attack")
 		check("%s: and it can be lifted again" % who, arena.carried == pot)
@@ -183,6 +201,69 @@ func _hands() -> void:
 	check("X strikes the enemy instead", h.action == "swing" and arena.carried == null)
 
 
+## The carrying pictures: which one shows, that hands and object meet, and that nothing waits for them.
+func _look() -> void:
+	for who in ["dani", "angela"]:
+		await at_tile(30, 5)
+		if who == "angela":
+			arena.swap_hero()
+		var pot := prop("pot", spot(28.5, 2.5))
+		var h := await beside(pot)
+		await tap("attack")
+		check("%s: lifting shows the lift" % who, Sprites.pose(h)[0] == "lift", Sprites.pose(h))
+		await frames(30)
+		check("%s: then stands holding it" % who, Sprites.pose(h)[0] == "carry_idle", Sprites.pose(h))
+		var worst := 0.0
+		for i in 8:
+			h.facing = Vector2.from_angle(i * PI / 4.0)
+			await frames(12)
+			var hands: Vector2 = Carry.grip(who, Sprites.pose(h))
+			var bottom := Vector2(pot.position.x - h.position.x, pot.position.y - pot.high - h.position.y)
+			worst = maxf(worst, hands.distance_to(bottom))
+		check("%s: it rests in the hands in all eight directions" % who, worst < 0.6, worst)
+		h.facing = Vector2.RIGHT
+		h.position = spot(26, 5)
+		var seen := {}
+		var sway := []
+		Input.action_press("move_right")
+		await frames(10)
+		for i in 50:
+			var p: Array = Sprites.pose(h)
+			seen[p[0]] = true
+			sway.append(pot.position.x - h.position.x)
+			await frames(1)
+		check("%s: walking shows the carry walk, and the pot stays steady" % who, seen.keys() == ["carry_walk"] and sway.max() - sway.min() < 1.5, [seen.keys(), sway.max() - sway.min()])
+		Input.action_press("jump")
+		await frames(2)
+		check("%s: a jump starts at once and shows the carry jump" % who, h.z > 0.0 and Sprites.pose(h)[0] == "carry_jump")
+		Input.action_release("jump")
+		await until(func(): return h.z <= 0.0, 2.0)
+		await tap("attack")
+		check("%s: throwing shows the throw" % who, Sprites.pose(h)[0] == "throw" and pot.state == "air", Sprites.pose(h))
+		let_go()
+		await frames(30)
+		check("%s: and then it is over" % who, h.carry == "" and Sprites.pose(h)[0] in ["idle", "walk"])
+
+		pot = prop("pot", spot(33.5, 2.5))
+		h = await beside(pot)
+		await tap("attack")
+		Input.action_press("jump")
+		await frames(2)
+		check("%s: a jump cuts the lift short" % who, h.z > 0.0 and Sprites.pose(h)[0] == "carry_jump")
+		let_go()
+		await until(func(): return h.z <= 0.0, 2.0)
+		await frames(5)
+		await tap("attack")
+		check("%s: setting down shows it" % who, Sprites.pose(h)[0] == "set_down", Sprites.pose(h))
+		Input.action_press("jump")
+		await frames(2)
+		check("%s: a jump cuts that short too" % who, h.z > 0.0 and Sprites.pose(h)[0] == "jump")
+		let_go()
+		await until(func(): return h.z <= 0.0, 2.0)
+		await frames(10)
+		check("%s: and the pot is still set down" % who, pot.state == "rest" and pot.high == 0.0)
+
+
 func _hidden_plate() -> void:
 	var h := await at_tile(35, 3)
 	var l: Node2D = arena.level
@@ -196,7 +277,7 @@ func _hidden_plate() -> void:
 	await frames(3)
 	check("Lifting the pot shows the plate", not plate.hidden and not gate(2))
 	await _walk_to(plate.at, 2.0)
-	check("Stepping on it opens the door", gate(2))
+	check("Stepping on it opens the door, with the jingle", gate(2) and jingles() == 1)
 	await _walk_to(plate.at - Vector2(48, 0), 2.0)
 	check("The door stays open afterwards", gate(2))
 
@@ -206,10 +287,12 @@ func _weigh() -> void:
 	var l: Node2D = arena.level
 	var plate: RefCounted = l.plates.filter(func(p): return p.at.x > col(24) and p.kind == "weigh")[0]
 	await _walk_to(plate.at, 3.0)
-	check("Standing on the plate opens the door", gate(3))
+	check("Standing on the plate opens the door, with the jingle", gate(3) and jingles() == 1)
 	await _walk_to(plate.at + Vector2(0, 48), 3.0)
 	await frames(30)
 	check("Stepping off shuts it, and the partner does not count", not gate(3))
+	await _walk_to(plate.at, 3.0)
+	check("Opening it again has no second jingle", gate(3) and jingles() == 0)
 
 	for who in ["dani", "angela"]:
 		await at_tile(38, 13)
@@ -230,7 +313,7 @@ func _weigh() -> void:
 		await _walk_to(plate.at + Vector2(19, 0), 4.0)
 		h.facing = Vector2.LEFT
 		await tap("attack")
-		await frames(12)
+		await frames(20)
 		check("%s: the stone settles on the plate and the door opens" % who, stone.position == plate.at and gate(3), [stone.position, plate.at])
 		await _walk_to(spot(26, 15), 3.0)
 		await frames(20)
@@ -259,33 +342,68 @@ func _weigh() -> void:
 	await frames(40)
 	check("A stone thrown at the pit lands past it or comes home", stone.state == "rest" and not l.is_pit(stone.position), stone.position / l.tile)
 
+	for from in [33.5, 38.5]:
+		h = await at_tile(30, 15)
+		stone = prop("stone")
+		var dir := 1.0 if from < 35.0 else -1.0
+		h.position = spot(from, 13.5)
+		h.facing = Vector2(dir, 0)
+		stone.position = h.position + h.facing * 18.0
+		await frames(3)
+		await tap("attack")
+		await frames(25)
+		_aim(h.facing)
+		await frames(2)
+		await tap("attack")
+		let_go()
+		await frames(40)
+		var across: bool = stone.position.x > col(37) if dir > 0.0 else stone.position.x < col(35)
+		check("From the middle of the tile by the pit, a throw clears it (%s)" % ("east" if dir > 0.0 else "west"), across and stone.position != stone.home and h.fall_t <= 0.0 and not l.is_pit(h.position), [stone.position / l.tile, h.position / l.tile])
+
 
 func _heavy() -> void:
+	print("      Jingles from the section 3 checks: %d" % jingles())
+	var plate: RefCounted = arena.level.plates.filter(func(p): return p.at.x < col(23) and p.kind == "weigh")[0]
+	for who in ["dani", "angela"]:
+		for first in ["stone", "slimes"]:
+			await at_tile(12, 14)
+			if who == "angela":
+				arena.swap_hero()
+			await frames(5)
+			check("Room 4 brings three slimes", arena.slimes.size() == 3, arena.slimes.size())
+			for s in arena.slimes:
+				s.ai_off = true
+			if first == "slimes":
+				await beat_all()
+				check("Beating them is not enough, and there is no jingle", not gate(4) and jingles() == 0)
+			var h := await beside(last_stone())
+			var stone := last_stone()
+			await tap("attack")
+			check("%s can lift the stone, %s first" % [who, first], h.who == who and arena.carried == stone)
+			h.position = plate.at + Vector2(18, 0)
+			h.facing = Vector2.LEFT
+			await frames(2)
+			await tap("attack")
+			await frames(20)
+			check("It settles on the plate", stone.position == plate.at)
+			if first == "stone":
+				check("The plate is not enough while slimes are left, and there is no jingle", arena.slimes.size() == 3 and not gate(4) and jingles() == 0)
+				await beat_all()
+			check("%s: %s first opens the way to the workshop, with the jingle" % [who, first], gate(4) and jingles() == 1)
+
+	# No room uses a heavy stone now, but maps still can.
 	await at_tile(12, 14)
-	await frames(5)
-	check("Room 4 brings three slimes", arena.slimes.size() == 3, arena.slimes.size())
 	await beat_all()
-	check("Beating them is not enough", not gate(4))
-	var big := prop("heavy")
+	var big := last_stone()
+	big.kind = "heavy"
 	var h := await beside(big)
-	check("Dani sees that it is too heavy", arena.lift_target == big and not arena.can_lift(big))
+	check("A heavy stone is too heavy for Dani", arena.lift_target == big and not arena.can_lift(big))
 	await tap("attack")
 	check("Dani can't lift it, and doesn't strike it", arena.carried == null and h.action == "")
-	F.put("heavy_angela", 0.0)
-	check("The slider lets anyone lift it", arena.can_lift(big))
-	F.put("heavy_angela", 1.0)
 	await tap("swap")
 	h = await beside(big)
 	await tap("attack")
 	check("Angela can", h.who == "angela" and arena.carried == big)
-	var plate: RefCounted = arena.level.plates.filter(func(p): return p.at.x < col(23) and p.kind == "weigh")[0]
-	h.position = plate.at + Vector2(18, 0)
-	h.facing = Vector2.LEFT
-	await frames(2)
-	await tap("attack")
-	await frames(12)
-	check("Slimes beaten and the plate down: the way to the workshop opens", big.position == plate.at and gate(4))
-
 
 func _drops() -> void:
 	var h := await at_tile(27, 15)
@@ -361,13 +479,11 @@ func _route() -> void:
 		ok = ok and await _walk_to(spot(38.5, 13.5), 3.0) and await _jump_at(37.0, Vector2(33.5, 13.5)) and await _walk_to(spot(28.5, 13.5) + Vector2(19, 0), 4.0)
 		hero().facing = Vector2.LEFT
 		await tap("attack")
-		await frames(12)
+		await frames(20)
 		ok = ok and await _walk_to(spot(29.5, 15), 3.0) and await _walk_to(spot(20, 15), 5.0)
 		check("%s gets through room 3" % lead, ok and arena.slimes.size() == 3, hero().position / l.tile)
 		await beat_all()
-		if hero().who != "angela":
-			await tap("swap")
-		var big := prop("heavy")
+		var big := last_stone()
 		ok = await _walk_to(big.position + Vector2(0, -20), 4.0)
 		hero().facing = Vector2.DOWN
 		await frames(2)
@@ -375,8 +491,8 @@ func _route() -> void:
 		ok = ok and arena.carried == big and await _walk_to(spot(18, 15), 4.0) and await _walk_to(spot(13, 15), 4.0) and await _walk_to(spot(11.5, 12.5) + Vector2(0, 19), 4.0)
 		hero().facing = Vector2.UP
 		await tap("attack")
-		await frames(12)
-		check("%s: the heavy stone is on the plate" % lead, gate(4), [ok, big.state, big.position / l.tile, hero().position / l.tile, arena.slimes.size()])
+		await frames(20)
+		check("%s: the stone is on the plate" % lead, gate(4), [ok, big.state, big.position / l.tile, hero().position / l.tile, arena.slimes.size()])
 		ok = ok and await _walk_to(spot(8, 15), 4.0) and await _walk_to(spot(3.5, 15), 4.0) and await _walk_to(spot(3.5, 11.6), 4.0)
 		check("%s reaches the workshop door" % lead, ok and hero().hp == hero().max_hp, hero().position / l.tile)
 		let_go()
@@ -386,7 +502,7 @@ func _route() -> void:
 func _workshop() -> void:
 	await at_tile(14, 14)
 	await beat_all()
-	var big := prop("heavy")
+	var big := last_stone()
 	big.position = arena.level.plates.filter(func(p): return p.at.x < col(23) and p.kind == "weigh")[0].at
 	await frames(3)
 	var broken := prop("pot")
@@ -440,8 +556,68 @@ func _scene_is(label: String) -> bool:
 	return now != null and now.name == label
 
 
+## A picture around the lead, cut from the screen.
+func _cut() -> Image:
+	await RenderingServer.frame_post_draw
+	var all := get_viewport().get_texture().get_image()
+	var k := all.get_width() / 480.0
+	var at: Vector2 = (arena.get_viewport().get_canvas_transform() * hero().position) + Vector2(0, -22)
+	return all.get_region(Rect2i(Vector2i((at - Vector2(30, 35)) * k), Vector2i(Vector2(60, 70) * k)))
+
+
+## One sheet for each hero: a row for each thing they do, a column for each facing.
+func _carry_sheets() -> void:
+	for who in ["dani", "angela"]:
+		var rows: Array = []
+		for what in ["lift1", "lift2", "stand", "step1", "step2", "jump", "down", "throw"]:
+			var line: Array = []
+			for i in 8:
+				await at_tile(30, 15)
+				if who == "angela":
+					arena.swap_hero()
+				var h := hero()
+				var thing := prop("stone")
+				h.position = spot(30, 15.5)
+				h.facing = Vector2.from_angle(PI / 2.0 - i * PI / 4.0)
+				thing.position = h.position + h.facing * 18.0
+				arena.partner().modulate.a = 0.0
+				await frames(3)
+				arena._lift(h, thing)
+				if what == "lift1":
+					await frames(7)
+				elif what == "lift2":
+					await frames(12)
+				else:
+					await frames(30)
+				if what.begins_with("step"):
+					_aim(h.facing)
+					await until(func(): return Sprites.pose(h)[0] == "carry_walk" and Sprites.pose(h)[2] == (0 if what == "step1" else 2) and h.position.distance_to(spot(30, 15.5)) > 12.0, 2.0)
+				elif what == "jump":
+					Input.action_press("jump")
+					await frames(12)
+				elif what == "down":
+					await tap("attack")
+					await frames(6)
+				elif what == "throw":
+					_aim(h.facing)
+					await frames(3)
+					await tap("attack")
+				arena.partner().visible = false
+				line.append(await _cut())
+				arena.partner().visible = true
+				let_go()
+			rows.append(line)
+		var cell: Vector2i = rows[0][0].get_size()
+		var sheet := Image.create(cell.x * 8, cell.y * rows.size(), false, rows[0][0].get_format())
+		for y in rows.size():
+			for x in 8:
+				sheet.blit_rect(rows[y][x], Rect2i(Vector2i.ZERO, cell), Vector2i(x * cell.x, y * cell.y))
+		sheet.save_png("user://shots/carry_%s.png" % who)
+
+
 func _take_shots() -> void:
 	DirAccess.make_dir_recursive_absolute("user://shots")
+	await _carry_sheets()
 	await at_tile(4, 4)
 	await frames(40)
 	await snap("d1_start")
@@ -466,15 +642,13 @@ func _take_shots() -> void:
 	await snap("d6_weighed")
 	h = await at_tile(14, 14)
 	await beat_all()
-	h = await beside(prop("heavy"))
+	h = await beside(last_stone())
 	await frames(60)
-	await snap("d7_too_heavy")
-	await tap("swap")
-	h = await beside(prop("heavy"))
+	await snap("d7_last_stone")
 	await tap("attack")
 	Input.action_press("move_left")
 	await frames(20)
-	await snap("d8_angela_carries")
+	await snap("d8_carries")
 	let_go()
 	await at_tile(3, 13)
 	await frames(60)

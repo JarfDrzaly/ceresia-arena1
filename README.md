@@ -3,7 +3,7 @@
 A small combat test for Ceresia, an original top-down action game. Made with Godot 4.8.
 All art and sound here is placeholder, drawn or generated in code.
 
-**Newest: [PLAYTEST_NOTES.md](PLAYTEST_NOTES.md)** covers the December 21 builds. Start with the painted [beach demo](Ceresia-Beach-Cove/), the current focus for how Ceresia should look. The next need is a carrying animation.
+**Newest: [PLAYTEST_NOTES.md](PLAYTEST_NOTES.md)** covers the newest builds, including Door Rooms 5. Start with the painted [beach demo](Ceresia-Beach-Cove/), the current focus for how Ceresia should look.
 
 See [BUILD_NOTES.md](BUILD_NOTES.md) for what changed in each build and what is still open.
 

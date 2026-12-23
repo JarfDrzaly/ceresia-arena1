@@ -3,6 +3,7 @@ extends RefCounted
 ## Display only. Timing, reach and hits stay in tuning.gd and hero.gd.
 
 const T = preload("res://scripts/tuning.gd")
+const Carry = preload("res://scripts/carry_sprites.gd")
 
 const SHEETS := {
 	"dani": {
@@ -65,6 +66,9 @@ static func pose(h: Node2D) -> Array:
 		return ["strike", row, 2 if t < w["startup"] + w["active"] + w["recover"] * 0.3 else 3]
 	if h.swimming:
 		return ["swim", row, posmod(int(h.swim_t / SWIM_FRAME), 4)]
+	var carrying := Carry.pose(h, row)
+	if not carrying.is_empty():
+		return carrying
 	if h.z > 0.0:
 		var rise: float = h.vz / T.JUMP_VELOCITY
 		return ["jump", row, 0 if rise > 0.75 else 1 if rise > 0.0 else 2 if rise > -0.7 else 3]
@@ -77,6 +81,9 @@ static func pose(h: Node2D) -> Array:
 
 ## Draws the hero with feet on `at`, in the canvas item's current transform.
 static func draw(c: CanvasItem, who: String, p: Array, at := Vector2.ZERO, sunk := 0.0) -> void:
+	if Carry.ROWS.has(p[0]):
+		Carry.draw(c, who, p, at)
+		return
 	var small: bool = p[0] == "walk" or p[0] == "idle"
 	var tex: Texture2D = SHEETS[who][p[0] if small else "action"]
 	var cell := WALK_CELL if small else ACTION_CELL

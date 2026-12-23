@@ -25,7 +25,13 @@ const SOUNDS := {
 	"talk": [880.0, 820.0, 0.03, 0.0, 0.1],
 }
 
+# Short tunes, made up for this game. name: [volume, [[pitch, seconds], ...]]
+const TUNES := {
+	"solved": [0.24, [[440.0, 0.09], [554.4, 0.09], [659.3, 0.09], [554.4, 0.09], [740.0, 0.14], [987.8, 0.4]]],
+}
+
 var players := {}
+var played := {}                 # how often each has played, for the checks
 
 
 func _ready() -> void:
@@ -34,10 +40,26 @@ func _ready() -> void:
 		p.stream = _make(SOUNDS[key])
 		add_child(p)
 		players[key] = p
+	for key in TUNES:
+		var p := AudioStreamPlayer.new()
+		p.stream = _tune(TUNES[key])
+		add_child(p)
+		players[key] = p
 
 
 func play(key: String) -> void:
 	players[key].play()
+	played[key] = played.get(key, 0) + 1
+
+
+## The notes one after another, joined into one sound.
+func _tune(t: Array) -> AudioStreamWAV:
+	var data := PackedByteArray()
+	for note in t[1]:
+		data.append_array(_make([note[0], note[0], note[1], 0.0, t[0]]).data)
+	var wav := _make([440.0, 440.0, 0.01, 0.0, 0.0])
+	wav.data = data
+	return wav
 
 
 func _make(s: Array) -> AudioStreamWAV:

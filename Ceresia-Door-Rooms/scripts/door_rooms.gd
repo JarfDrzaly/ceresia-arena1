@@ -6,6 +6,7 @@ extends "res://scripts/foundry.gd"
 const DoorLevel = preload("res://scripts/door_level.gd")
 const DoorTools = preload("res://scripts/door_tools.gd")
 const Prop = preload("res://scripts/door_prop.gd")
+const Carry = preload("res://scripts/carry_sprites.gd")
 const DoorChecks = preload("res://scripts/door_checks.gd")
 const Party = preload("res://scripts/party.gd")
 
@@ -38,7 +39,7 @@ var bought := {"heart": 0, "magic": 0}
 
 func _init() -> void:
 	super()
-	build = "Door Rooms 1"
+	build = "Door Rooms 5"
 
 
 func _ready() -> void:
@@ -119,7 +120,8 @@ func _start_rooms() -> void:
 func _tick_world(dt: float) -> void:
 	_hands()
 	super._tick_world(dt)
-	_keep_hold()
+	_carry_look(dt)
+	_keep_hold(dt)
 	for p in props:
 		p.tick(dt)
 	_plates()
@@ -133,7 +135,7 @@ func _tick_world(dt: float) -> void:
 
 func _visit_tilly() -> void:
 	Party.keep(self)
-	Party.kept["rooms"] = level.rooms.map(func(r): return [r.cleared, r.stepped])
+	Party.kept["rooms"] = level.rooms.map(func(r): return [r.cleared, r.stepped, r.chimed])
 	Party.kept["props"] = props.map(func(p): return [p.position, p.state])
 	Party.go(self, "res://door_workshop.tscn")
 
@@ -146,6 +148,7 @@ func _come_back() -> void:
 	for i in level.rooms.size():
 		level.rooms[i].cleared = Party.kept["rooms"][i][0]
 		level.rooms[i].stepped = Party.kept["rooms"][i][1]
+		level.rooms[i].chimed = Party.kept["rooms"][i][2]
 	for p in level.plates:
 		p.down = p.kind == "step" and level.room_at(p.at).stepped
 	for i in props.size():
@@ -230,6 +233,8 @@ func _lift(h: Node2D, p: Node2D) -> void:
 	carried = p
 	lift_target = null
 	h.heavy_ready = false
+	h.carry = "lift"
+	h.carry_t = 0.0
 	p.hold(h)
 	sfx.play("swap")
 
@@ -240,7 +245,10 @@ func _use_carried(h: Node2D) -> void:
 	var p := carried
 	if moving or h.z > 0.0:
 		carried = null
-		p.let_go(h.position, _throw_goal(h.position, h.facing, p), F.n("throw_time"), true)
+		p.let_go(Vector2(p.position.x, h.position.y), _throw_goal(h.position, h.facing, p), F.n("throw_time"), true)
+		# It leaves the hands at once, so the picture starts at the release.
+		h.carry = "throw"
+		h.carry_t = Carry.starts("throw", 2)
 		sfx.play("swing")
 		return
 	var spot := _put_spot(h, [0.0, PI / 4.0, -PI / 4.0], p)
@@ -249,7 +257,9 @@ func _use_carried(h: Node2D) -> void:
 		tool_display.report("No room to put it down here.")
 		return
 	carried = null
-	p.let_go(h.position + h.facing * 4.0, spot, 0.1, false)
+	p.let_go(Vector2(p.position.x, h.position.y), spot, Carry.starts("set_down", 3), false, true)
+	h.carry = "set_down"
+	h.carry_t = 0.0
 
 
 ## As far as it flies before a wall, a shut door or something else in the way.
@@ -306,21 +316,43 @@ func free_spot(q: Vector2, p: Node2D) -> Vector2:
 	return p.home
 
 
+## Moves the carrying pictures along. They give way to jumping, walking off and striking,
+## and nothing in the game waits for them.
+func _carry_look(dt: float) -> void:
+	partner().carry = ""
+	var h := lead()
+	h.carry_t += dt
+	if carried:
+		if h.carry != "lift" or h.z > 0.0 or h.carry_t >= Carry.length("lift"):
+			h.carry = "hold"
+		elif h.moving:
+			# Lifting on the move skips the crouch, so the feet don't slide.
+			h.carry_t = maxf(h.carry_t, Carry.starts("lift", 2))
+		return
+	if h.carry == "":
+		return
+	var over: bool = h.carry == "hold" or h.carry == "lift" or h.carry_t >= Carry.length(h.carry)
+	var walked_off: bool = h.moving and (h.carry == "set_down" or h.carry_t >= Carry.starts("throw", 3))
+	if over or walked_off or h.z > 0.0 or h.action != "" or h.hurt_t > 0.0:
+		h.carry = ""
+
+
 ## Being hit knocks it out of the hands, and it may not leave its room.
-func _keep_hold() -> void:
+func _keep_hold(dt: float) -> void:
 	if not carried:
 		return
 	var h := lead()
 	if h.hurt_t > 0.0 or h.down_t > 0.0 or h.swimming:
 		_drop(h.position, h)
 		return
-	carried.follow(h)
+	carried.follow(h, dt)
 	if h.fall_t <= 0.0 and level.room_at(h.position) != carried.room:
 		tool_display.report("It went back to where it was.")
 		_send_home()
 
 
 func _drop(at: Vector2, h: Node2D) -> void:
+	h.carry = ""
 	var p := carried
 	carried = null
 	var spot := _put_spot(h, [0.0, PI / 4.0, -PI / 4.0, PI / 2.0, -PI / 2.0, PI], p) if h.z <= 0.0 else Vector2.INF
@@ -328,6 +360,7 @@ func _drop(at: Vector2, h: Node2D) -> void:
 
 
 func _send_home() -> void:
+	lead().carry = ""
 	var p := carried
 	carried = null
 	p.go_home()
@@ -433,6 +466,14 @@ func _should_open(g: RefCounted) -> bool:
 
 
 func _gates() -> void:
+	# The jingle plays once for each room, when what the player did there opens its door.
+	var jingle := false
+	for r in level.rooms:
+		if not r.chimed and not r.fighting and r.solved():
+			r.chimed = true
+			jingle = true
+	if jingle:
+		sfx.play("solved")
 	for g in level.gates.values():
 		var want := _should_open(g)
 		if want == g.open:
@@ -441,7 +482,8 @@ func _gates() -> void:
 		if not want and level.gate_gap(g, lead().position) < lead().RADIUS + 1.0:
 			continue
 		level.set_gate(g, want)
-		sfx.play("upgrade" if want else "slam")
+		if not (want and jingle):
+			sfx.play("upgrade" if want else "slam")
 		shake = maxf(shake, 2.0)
 
 

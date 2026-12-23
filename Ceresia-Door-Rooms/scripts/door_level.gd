@@ -28,6 +28,7 @@ class Room extends RefCounted:
 	var cleared := false
 	var stepped := false
 	var weighed := false
+	var chimed := false           # the jingle has played for its door
 
 	func solved() -> bool:
 		for r in rules:
@@ -41,6 +42,7 @@ class Room extends RefCounted:
 		cleared = false
 		stepped = false
 		weighed = false
+		chimed = false
 
 
 class Gate extends RefCounted:

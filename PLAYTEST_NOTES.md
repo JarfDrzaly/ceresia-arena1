@@ -1,11 +1,11 @@
-# Playtest notes: December 21, 2026
+# Playtest notes: updated December 22, 2026
 
-Jared tested tonight's builds and said they feel good. **The beach demo's look is the focus**, and the next need is a **carrying animation**, which ChatGPT will make.
+Jared tested these builds and approved Door Rooms 5. **The beach demo's look is the focus.** The carrying animation these notes used to ask for is done: ChatGPT drew it, and it's in Door Rooms.
 
 | Build | What it is | Start it with |
 |---|---|---|
 | **[Beach Cove 2](Ceresia-Beach-Cove/)** | **The visual focus.** One painted room | `Play Beach Cove.bat` |
-| [Door Rooms 1](Ceresia-Door-Rooms/) | Newest combined build: door puzzles, carrying and Tilly's workshop | `Play Door Rooms.bat` |
+| [Door Rooms 5](Ceresia-Door-Rooms/) | Newest combined build: door puzzles, carrying and Tilly's workshop | `Play Door Rooms.bat` |
 | [Tilly's Workshop 3](Ceresia-Tilly-Workshop/) | The shop by itself. The same shop is in Door Rooms | `Play Tilly Workshop.bat` |
 
 Each folder is its own Godot 4.8 project. You can also open its `project.godot` and press F5.
@@ -30,38 +30,21 @@ What makes it work:
 
 The cove art is original placeholder art, not final. [BEACH_COVE_NOTES.md](Ceresia-Beach-Cove/BEACH_COVE_NOTES.md) covers the layers and how to swap in hand-painted pictures.
 
-## Needed: a carrying animation
+## Carrying animation: done
 
-![Door Rooms](Ceresia-Door-Rooms/door-rooms-preview.png)
+![Dani and Angela carrying a stone in all eight directions](docs/carrying-in-game.png)
 
-Dani and Angela can lift, carry, throw and set down pots and stones. There is no art for it yet, so the object floats over the normal walking sprites, as in the top right picture. Only Angela can lift the heavy stone.
+- ChatGPT's sheets cover lifting, holding, walking, jumping, setting down and throwing, in eight directions. The redone throws are in too: both heroes toward the screen, and Angela away from it.
+- The walk frames shifted sideways between steps, so the game lines them up. The tables are in `scripts/carry_sprites.gd`.
+- The sheets are in `Ceresia-Door-Rooms/art/characters/actions/carry/`. To swap in newer ones, follow "Carrying pictures" in [DOOR_ROOMS_NOTES.md](Ceresia-Door-Rooms/DOOR_ROOMS_NOTES.md).
 
-**Poses to draw, for both heroes:**
+## New since Door Rooms 1
 
-1. Lift: reach down and raise the object overhead
-2. Hold: stand still with both arms up
-3. Carry: walk with both arms up
-4. Throw
-5. Set down
+- **Throws** go 4 tiles, up from 3.
+- **Section 4's stone** can be lifted by either hero. It can go on the plate during the fight or after it. No room uses the heavy, Angela-only stone now.
+- **A jingle** plays when the player opens a door, once per room.
 
-If that is too much at once, start with Hold and Carry. They are on screen the longest.
-
-**To fit the game's current sprites:**
-
-| | |
-|---|---|
-| Match | The approved sprites in `Ceresia-Door-Rooms/art/characters/`: same size, colors and outline |
-| Frame size | 96 x 96, feet at (48, 78), as in `actions/Dani-animation.png`. This leaves room for raised arms. The walking sheet uses 64 x 64, feet at (32, 60) |
-| Sheet | 4 frames across, one row per facing, in this order: S, SE, E, NE, N, NW, W, SW |
-| Hands | The bottom of the object now sits about 46 sprite pixels above the feet. The game can move it to fit the art |
-| Leave out | The pot or stone (the game draws it), the weapon and any shadow |
-| File | PNG with a transparent background, one per hero |
-
-Frame counts and timings are suggestions, not final. The sprites are drawn in game at two thirds size with no smoothing.
-
-**Where it plugs in:** `scripts/hero_sprites.gd` picks the picture (`pose()` and `ROWS`), `scripts/door_rooms.gd` knows when something is carried (`carried`), and `HEAD` in `scripts/door_prop.gd` sets how high it is held.
-
-## Progress in the other builds
+## Progress so far
 
 - **Doors:** open by defeating every enemy, finding a hidden plate, weighing a plate down, or both together. The picture on a shut door shows what it waits for.
 - **Carrying:** X lifts. X then throws while moving, or sets down while standing still.
@@ -77,4 +60,4 @@ Frame counts and timings are suggestions, not final. The sprites are drawn in ga
 
 ## Checks
 
-Automatic checks on these copies, in Godot 4.8: Beach Cove 33 of 33, Door Rooms 85 of 85, Tilly's Workshop 56 of 56. They don't judge looks, fights or controller feel.
+Automatic checks on these copies, in Godot 4.8: Beach Cove 33 of 33, Door Rooms 127 of 127, Tilly's Workshop 56 of 56. They don't judge looks, fights or controller feel.

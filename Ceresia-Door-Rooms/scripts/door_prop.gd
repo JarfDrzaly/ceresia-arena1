@@ -6,7 +6,10 @@ const F = preload("res://scripts/foundry_tuning.gd")
 const T = preload("res://scripts/tuning.gd")
 const DARK := Color("1d1a2b")
 const RADIUS := 7.0
-const HEAD := 31.0               # how high over the feet it is carried
+const Sprites = preload("res://scripts/hero_sprites.gd")
+const Carry = preload("res://scripts/carry_sprites.gd")
+const HEAD := 36.0               # over the feet, if no carrying picture is showing
+const HAND_SPEED := 320.0        # how fast it catches up with the hands
 
 var arena: Node2D
 var kind := "pot"
@@ -22,6 +25,9 @@ var start_high := 0.0
 var thrown := false              # false when it was only dropped or set down
 var struck := false
 var bob := 0.0
+var in_hand := Vector2.ZERO      # from the hero's feet to its bottom
+var lifted_from := Vector2.ZERO
+var lowered := false             # set down by hand, so it follows the arms down
 
 
 func heavy() -> bool:
@@ -35,17 +41,29 @@ func weighs() -> bool:
 
 func hold(h: Node2D) -> void:
 	state = "held"
-	follow(h)
+	lifted_from = position
+	in_hand = position - h.position
+	follow(h, 0.0)
 
 
-## Drawn just in front of the hero, over their head.
-func follow(h: Node2D) -> void:
-	position = h.position + Vector2(0, 0.5)
-	high = HEAD + h.z
+## Goes where the hands are in the picture showing now.
+func follow(h: Node2D, dt: float) -> void:
+	var p := Sprites.pose(h)
+	var want := Vector2(0, -HEAD)
+	if Carry.ROWS.has(p[0]):
+		want = Carry.grip(h.who, p)
+		if want == Vector2.INF:
+			want = lifted_from - h.position
+	in_hand = in_hand.move_toward(want, HAND_SPEED * dt)
+	# Over the head it is in front. Held low while facing away, the hero hides part of it.
+	var layer := -0.5 if h.facing.y < -0.1 and in_hand.y > -24.0 else 0.5
+	position = h.position + Vector2(in_hand.x, layer)
+	high = h.z - in_hand.y + layer
 
 
 ## Leaves the hands toward `goal`. `real_throw` can hurt enemies and break a pot.
-func let_go(start: Vector2, goal: Vector2, time: float, real_throw: bool) -> void:
+func let_go(start: Vector2, goal: Vector2, time: float, real_throw: bool, by_hand := false) -> void:
+	lowered = by_hand
 	state = "air"
 	from = start
 	to = goal
@@ -72,7 +90,7 @@ func tick(dt: float) -> void:
 	air_t += dt
 	var k := clampf(air_t / air_time, 0.0, 1.0)
 	position = from.lerp(to, k)
-	high = start_high * (1.0 - k * k)
+	high = start_high * (1.0 - (smoothstep(0.0, 1.0, k) if lowered else k * k))
 	if thrown and not struck:
 		for s in arena.slimes.duplicate():
 			if s.position.distance_to(position) < RADIUS + T.SLIME_RADIUS + 2.0:
