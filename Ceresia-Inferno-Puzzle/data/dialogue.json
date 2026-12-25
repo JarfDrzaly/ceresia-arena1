@@ -1,0 +1,52 @@
+{
+  "_notes": [
+    "All talk in the Inferno puzzle lives in this file. Every line and both searchers' names are placeholders.",
+    "Same format as the other builds: speaker (name tag), portrait (id, or null), text.",
+    "Portrait ids without a picture in art/portraits show a colored square with a letter."
+  ],
+  "portraits": {
+    "D": {"letter": "D", "color": "#e8a83a"},
+    "S1": {"letter": "1", "color": "#b5523f"},
+    "S2": {"letter": "2", "color": "#3f7fb5"}
+  },
+  "conversations": {
+    "intro_1": {
+      "lines": [
+        {"speaker": "Searcher 1", "portrait": "S1", "text": "I found the fire tablet, so I keep the fire tablet."},
+        {"speaker": "Searcher 2", "portrait": "S2", "text": "You tripped on it. I was the one who read it!"},
+        {"speaker": "Dani", "portrait": "D_surprised", "text": "Um, could I have a look at it?"},
+        {"speaker": "Searcher 1", "portrait": "S1", "text": "Beat me at blocks and it's yours. First to 100 points!"}
+      ]
+    },
+    "win_1": {
+      "lines": [
+        {"speaker": "Searcher 2", "portrait": "S2", "text": "Ha! I told you the bomb goes in the middle."},
+        {"speaker": "Searcher 1", "portrait": "S1", "text": "You did not! Fine, take the tablet. A deal is a deal."},
+        {"speaker": "Dani", "portrait": "D_happy", "text": "It's getting warm. I think I can use this!"}
+      ]
+    },
+    "lose_1": {
+      "lines": [
+        {"speaker": "Searcher 1", "portrait": "S1", "text": "The tablet stays with me. Want to go again?"}
+      ]
+    },
+    "intro_2": {
+      "lines": [
+        {"speaker": "Searcher 2", "portrait": "S2", "text": "My turn to pick the rules. Last until 300 points, and it only gets faster."},
+        {"speaker": "Searcher 1", "portrait": "S1", "text": "I'll be throwing junk the whole time!"},
+        {"speaker": "Dani", "portrait": "D_determined", "text": "Bring it on."}
+      ]
+    },
+    "win_2": {
+      "lines": [
+        {"speaker": "Searcher 1", "portrait": "S1", "text": "Nobody lasts that long. Nobody!"},
+        {"speaker": "Searcher 2", "portrait": "S2", "text": "Somebody just did. Here, we found this shiny thing too."}
+      ]
+    },
+    "lose_2": {
+      "lines": [
+        {"speaker": "Searcher 2", "portrait": "S2", "text": "So close! Well, sort of close. Again?"}
+      ]
+    }
+  }
+}

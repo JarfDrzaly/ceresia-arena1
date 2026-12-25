@@ -1,0 +1,39 @@
+{
+  "_notes": [
+    "All talk in the mini-game. Every line and both searchers' names are placeholders.",
+    "portraits: id -> placeholder letter and color. A real picture at res://art/portraits/<id>.png replaces it automatically."
+  ],
+  "portraits": {
+    "A": {"letter": "A", "color": "#c9302c"},
+    "S1": {"letter": "S", "color": "#3f8f8a"},
+    "S2": {"letter": "S", "color": "#8a5fae"}
+  },
+  "conversations": {
+    "race_intro": {"lines": [
+      {"speaker": "Searcher", "portrait": "S1", "text": "The frost trick is mine to teach. I found the boards first."},
+      {"speaker": "Other searcher", "portrait": "S2", "text": "You tripped over them. I found them."},
+      {"speaker": "Angela", "portrait": "A_determined", "text": "How about this: I race one of you, and the winner is right."},
+      {"speaker": "Searcher", "portrait": "S1", "text": "Deal! Tilt your board and roll every orb into a hole. Go easy, they skip right over if they're too fast."}
+    ]},
+    "race_won": {"lines": [
+      {"speaker": "Searcher", "portrait": "S1", "text": "You cracked the whole board! That's the frost trick. That's it exactly!"},
+      {"speaker": "Other searcher", "portrait": "S2", "text": "See? She learned it faster than you did."}
+    ]},
+    "race_lost": {"lines": [
+      {"speaker": "Searcher", "portrait": "S1", "text": "Ha! All mine are in. Want another go?"}
+    ]},
+    "race_eased": {"lines": [
+      {"speaker": "Searcher", "portrait": "S1", "text": "Phew, my arms are getting tired. Want another go?"}
+    ]},
+    "clock_intro": {"lines": [
+      {"speaker": "Other searcher", "portrait": "S2", "text": "Back again? Then try my two boards. No rival this time, only one clock for both."},
+      {"speaker": "Angela", "portrait": "A_happy", "text": "Two boards? Fine. Start counting."}
+    ]},
+    "clock_won": {"lines": [
+      {"speaker": "Other searcher", "portrait": "S2", "text": "With time to spare! All right, a deal's a deal. This is yours."}
+    ]},
+    "clock_lost": {"lines": [
+      {"speaker": "Other searcher", "portrait": "S2", "text": "Time! So close. The board's still cold if you want another go."}
+    ]}
+  }
+}
