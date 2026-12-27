@@ -1,9 +1,12 @@
-# Playtest notes: updated December 24, 2026
+# Playtest notes: updated December 27, 2026
 
-Jared tested and approved these builds. **The beach demo's look is the focus.** New this time: three mini-games. The next need is **names and portraits for the two searchers**, the rivals in two of them. [Jump to what's needed](#needed-names-and-portraits-for-the-two-searchers).
+New this time: the **[Fire Dungeon](Ceresia-Fire-Dungeon/)**, with all nine rooms, its boss, and the Fayrock roads and the Ice Dungeon inside. Jared has played rooms 1 to 5. Rooms 6 to 9 and the boss wait for a playtest. The next need is **sprites for it**. [Jump to what's needed](#needed-sprites-for-the-dungeons).
+
+Jared tested and approved the other builds. The beach demo's look is still the visual focus.
 
 | Build | What it is | Start it with |
 |---|---|---|
+| **[Fire Dungeon 2](Ceresia-Fire-Dungeon/)** | **Newest.** The Fayrock roads, the Ice Dungeon and the Fire Dungeon in one level | `Play Fire Dungeon.bat` |
 | **[Beach Cove 2](Ceresia-Beach-Cove/)** | **The visual focus.** One painted room | `Play Beach Cove.bat` |
 | [Door Rooms 5](Ceresia-Door-Rooms/) | The combined build: door puzzles, carrying and Tilly's workshop | `Play Door Rooms.bat` |
 | [Tilly's Workshop 3](Ceresia-Tilly-Workshop/) | The shop by itself. The same shop is in Door Rooms | `Play Tilly Workshop.bat` |
@@ -12,6 +15,28 @@ Jared tested and approved these builds. **The beach demo's look is the focus.** 
 | [Inferno Puzzle 1](Ceresia-Inferno-Puzzle/) | Mini-game: Dani's matching blocks | `Play Inferno Puzzle.bat` |
 
 Each folder is its own Godot 4.8 project. You can also open its `project.godot` and press F5.
+
+## The Fire Dungeon
+
+| The fuses | The Kilnback |
+|---|---|
+| ![Fuse Room](Ceresia-Fire-Dungeon/pictures/fuse-room.png) | ![Kilnback](Ceresia-Fire-Dungeon/pictures/kiln-pit-kilnback.png) |
+| **The Fire Lizard's charge** | **The secret room** |
+| ![Fire Lizard](Ceresia-Fire-Dungeon/pictures/fire-lizard-charge.png) | ![Ash Cache](Ceresia-Fire-Dungeon/pictures/ash-cache.png) |
+
+The enemies, the boss, the rooms and the objects are placeholder drawings. [FIRE_DUNGEON_NOTES.md](Ceresia-Fire-Dungeon/FIRE_DUNGEON_NOTES.md) explains the rooms, the enemies and the choices Claude made. View / F1 has a "Start at" slider that jumps to any room.
+
+## Needed: sprites for the dungeons
+
+Jared has the full checklist with sizes and frames. In short, in this order:
+
+1. **Fire Dungeon enemies:** Cinder Newt and its red version, Kilnback, Fire Lizard
+2. **Fire Dungeon objects:** Fire crystal, vent, raft, brazier, fuses, doors, bomb blast
+3. **Ice Dungeon enemies:** Rime Hopper, Frost Shell, Nunes
+4. **Ice Dungeon objects:** Ice crystal, amulets, ice block, floe, icicle, Flame Arrow
+5. **Fayrock roads:** crow, Pyra and Rime standing, Mallow walking
+
+Original designs only. A still picture of each enemy first is enough for Jared to approve the look.
 
 ## The beach demo
 
@@ -33,24 +58,9 @@ What makes it work:
 
 The cove art is original placeholder art, not final. [BEACH_COVE_NOTES.md](Ceresia-Beach-Cove/BEACH_COVE_NOTES.md) covers the layers and how to swap in hand-painted pictures.
 
-## Needed: names and portraits for the two searchers
+## The two searchers: done
 
-Two searchers bicker over who found what, and the heroes settle it by beating them at a game. They are the same pair in Shatter Shot and Inferno Puzzle. Right now they are colored squares called "Searcher". Their names, faces and lines are all placeholders.
-
-| | First searcher (`S1`) | Second searcher (`S2`) |
-|---|---|---|
-| Role now | The rival in both races. Boasts, and claims every find | Corrects the first one, and sets the second challenge in both games |
-| Sample line | "I found the fire tablet, so I keep the fire tablet." | "You tripped on it. I was the one who read it!" |
-
-**What to make:**
-
-1. A name for each searcher
-2. A portrait for each, as `S1.png` and `S2.png`
-3. If possible, the same moods the heroes have: `S1_happy`, `S1_determined`, `S1_surprised` and `S1_worried`, and the same for `S2`
-
-**To fit the game:** 64 x 64 PNG, transparent background, head and shoulders, in the same style as [Dani's](Ceresia-Inferno-Puzzle/art/portraits/D.png) and [Angela's](Ceresia-Shatter-Shot/art/portraits/A.png) portraits. The placeholder square colors don't mean anything, and they differ between the two games.
-
-**Where they go:** put `S1.png` and `S2.png` in `art/portraits/` in both games, and they replace the squares. Names and lines are in each game's `data/dialogue.json`. The first searcher's name is also on the score display: line 58 of `scripts/hud_layer.gd` in Shatter Shot, and line 550 of `scripts/inferno_puzzle.gd` in Inferno Puzzle. Mood pictures also need their names set on the lines there.
+They are Pyra and Rime. Their names and portraits, with moods, are in the Fire Dungeon build. The older mini-game folders below still show the colored squares.
 
 ## The three mini-games
 
@@ -90,15 +100,15 @@ Each game's own notes list its controls, and which details are Claude's guesses:
 - **Carrying:** X lifts. X then throws while moving, or sets down while standing still.
 - **Tilly:** she moves, talks and reacts to purchases. Finding an amulet asks whether Dani or Angela gets it.
 - **Weapon upgrades:** +1 and +2 also raise charged strikes.
-- **Enemies:** all 33 from PR 5 are in as data only. The slime is still the only one built.
+- **Enemies:** all 33 from PR 5 are in as data. Built and playable so far: slime, crow, Rime Hopper, Frost Shell, Cinder Newt, Kilnback, and the bosses Nunes and the Fire Lizard.
 
 ## Still open
 
 - Should Tilly sell amulets, or should they only be found? She sells them for now.
 - All shop prices are placeholders, in `data/shop.json`.
 - Tiles, pots, stones, doors and everything drawn in the mini-games except Dani's and Angela's portraits and Angela's standing sprite are placeholder art.
-- The mini-games are separate for now. They aren't joined to the other builds yet.
+- Shatter Shot and Inferno are also inside the Fire Dungeon build, as Rime's and Pyra's challenges. The Carriage Ride is still separate.
 
 ## Checks
 
-Automatic checks on these copies, in Godot 4.8: Beach Cove 33 of 33, Door Rooms 127 of 127, Tilly's Workshop 56 of 56, Shatter Shot 53 of 53, Inferno Puzzle 48 of 48, and Carriage Ride with no failures. They don't judge looks, fights or controller feel.
+Automatic checks on these copies, in Godot 4.8: Beach Cove 33 of 33, Door Rooms 127 of 127, Tilly's Workshop 56 of 56, Shatter Shot 53 of 53, Inferno Puzzle 48 of 48, and Carriage Ride with no failures. The Fire Dungeon build: 243 for the Fire Dungeon and all of them for the Ice Dungeon and the roads. They don't judge looks, fights or controller feel.
