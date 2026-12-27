@@ -1,0 +1,58 @@
+{
+  "cell": [
+    32,
+    32
+  ],
+  "atlas": "tilly-tools-atlas.png",
+  "sampling": "nearest",
+  "pivot": [
+    16,
+    16
+  ],
+  "items": {
+    "popstone-bomb": {
+      "file": "popstone-bomb.png",
+      "column": 0,
+      "row": 0,
+      "visible_bounds": [
+        2,
+        2,
+        27,
+        28
+      ]
+    },
+    "latchline": {
+      "file": "latchline.png",
+      "column": 1,
+      "row": 0,
+      "visible_bounds": [
+        2,
+        6,
+        28,
+        20
+      ]
+    },
+    "springheels": {
+      "file": "springheels.png",
+      "column": 0,
+      "row": 1,
+      "visible_bounds": [
+        2,
+        4,
+        28,
+        23
+      ]
+    },
+    "mothlight-lantern": {
+      "file": "mothlight-lantern.png",
+      "column": 1,
+      "row": 1,
+      "visible_bounds": [
+        7,
+        2,
+        17,
+        28
+      ]
+    }
+  }
+}

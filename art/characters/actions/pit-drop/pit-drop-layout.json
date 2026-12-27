@@ -1,0 +1,144 @@
+{
+  "action": "pit_drop",
+  "trigger": "enter_pit",
+  "cell": [
+    96,
+    96
+  ],
+  "atlas_size": [
+    768,
+    96
+  ],
+  "anchor_xy": [
+    48,
+    48
+  ],
+  "anchor_space": "center of pit, not the standard foot pivot",
+  "sampling": "nearest",
+  "loop": false,
+  "facing": "shared after entering from any direction",
+  "duration_ms": [
+    80,
+    100,
+    80,
+    80,
+    80,
+    70,
+    90,
+    80
+  ],
+  "characters": {
+    "dani": {
+      "atlas": "Dani-animation-pit-drop.png",
+      "visible_bounds_xywh": [
+        [
+          30,
+          20,
+          35,
+          56
+        ],
+        [
+          30,
+          20,
+          38,
+          54
+        ],
+        [
+          29,
+          27,
+          35,
+          35
+        ],
+        [
+          33,
+          34,
+          30,
+          25
+        ],
+        [
+          37,
+          40,
+          21,
+          15
+        ],
+        [
+          43,
+          45,
+          10,
+          7
+        ],
+        [
+          42,
+          42,
+          12,
+          12
+        ],
+        [
+          46,
+          46,
+          4,
+          4
+        ]
+      ]
+    },
+    "angela": {
+      "atlas": "Angela-animation-pit-drop.png",
+      "visible_bounds_xywh": [
+        [
+          29,
+          19,
+          37,
+          57
+        ],
+        [
+          29,
+          19,
+          36,
+          54
+        ],
+        [
+          28,
+          28,
+          37,
+          36
+        ],
+        [
+          33,
+          33,
+          32,
+          25
+        ],
+        [
+          36,
+          41,
+          23,
+          14
+        ],
+        [
+          43,
+          45,
+          9,
+          7
+        ],
+        [
+          42,
+          42,
+          12,
+          12
+        ],
+        [
+          46,
+          46,
+          4,
+          4
+        ]
+      ]
+    }
+  },
+  "notes": [
+    "Move toward the pit center during the first two frames, then hold the center.",
+    "The shrinking and rotation are baked into the sprite; do not scale or spin it again.",
+    "The last two frames are a glint. Hide the sprite after the clip. Respawn, damage, and input lock are game logic.",
+    "The old eight-direction fall in the main action atlas is reserved for future use. Do not bind it to pit entry."
+  ]
+}

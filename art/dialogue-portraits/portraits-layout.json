@@ -1,0 +1,13 @@
+{
+  "cell_px": [64,64],
+  "atlas_px": [320,128],
+  "sprite_format": "RGBA PNG, transparent",
+  "review_slot_px": [58,58],
+  "filter": "nearest",
+  "columns": ["neutral","happy","surprised","worried","determined"],
+  "rows": [
+    {"character":"Dani Lyon","ids":["D","D_happy","D_surprised","D_worried","D_determined"]},
+    {"character":"Angela","ids":["A","A_happy","A_surprised","A_worried","A_determined"]}
+  ],
+  "source": "Jared-approved Ceresia Dialogue Expressions study (art retained, cropped and resized)"
+}
