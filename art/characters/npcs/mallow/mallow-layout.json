@@ -1,0 +1,123 @@
+{
+  "cell": [
+    64,
+    64
+  ],
+  "sheet": [
+    256,
+    128
+  ],
+  "pivot": [
+    32,
+    60
+  ],
+  "frames": [
+    {
+      "direction": "S",
+      "cell": [
+        0,
+        0
+      ],
+      "visible_bounds": [
+        18,
+        9,
+        47,
+        60
+      ]
+    },
+    {
+      "direction": "SE",
+      "cell": [
+        1,
+        0
+      ],
+      "visible_bounds": [
+        15,
+        7,
+        42,
+        60
+      ]
+    },
+    {
+      "direction": "E",
+      "cell": [
+        2,
+        0
+      ],
+      "visible_bounds": [
+        18,
+        6,
+        43,
+        60
+      ]
+    },
+    {
+      "direction": "NE",
+      "cell": [
+        3,
+        0
+      ],
+      "visible_bounds": [
+        17,
+        7,
+        43,
+        60
+      ]
+    },
+    {
+      "direction": "N",
+      "cell": [
+        0,
+        1
+      ],
+      "visible_bounds": [
+        18,
+        8,
+        46,
+        60
+      ]
+    },
+    {
+      "direction": "NW",
+      "cell": [
+        1,
+        1
+      ],
+      "visible_bounds": [
+        20,
+        7,
+        46,
+        60
+      ]
+    },
+    {
+      "direction": "W",
+      "cell": [
+        2,
+        1
+      ],
+      "visible_bounds": [
+        20,
+        6,
+        46,
+        60
+      ]
+    },
+    {
+      "direction": "SW",
+      "cell": [
+        3,
+        1
+      ],
+      "visible_bounds": [
+        22,
+        7,
+        48,
+        60
+      ]
+    }
+  ],
+  "animation": "idle only, one frame per facing; no walk cycle",
+  "sampling": "nearest",
+  "portrait": "mallow-portrait.png (64x64); master also supplied"
+}
