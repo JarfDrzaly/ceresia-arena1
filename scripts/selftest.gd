@@ -242,7 +242,98 @@ func _run_checks() -> void:
 	check("Pause works", arena.paused, true)
 	await hold("pause", 0.05)
 	check("Unpause works", arena.paused, false)
+	await _dialogue_checks()
 	print("Finished with %d failure(s)." % failures)
+
+
+## Presses A the way a real A press does: it is jump, talk and next line at once.
+func press_a() -> void:
+	await frames(1)
+	for a in ["jump", "talk", "advance"]:
+		Input.action_press(a)
+	await frames(3)
+	for a in ["jump", "talk", "advance"]:
+		Input.action_release(a)
+	await frames(1)
+
+
+func npc(id: String) -> Node2D:
+	for n in arena.npcs:
+		if n.id == id:
+			return n
+	return null
+
+
+## Stands the lead next to an NPC, with a live slime somewhere else.
+func stand_by(id: String, who := "dani") -> Node2D:
+	arena.reset()
+	if who == "angela":
+		arena.swap_hero()
+	var n := npc(id)
+	arena.lead().position = n.position + Vector2(20, 0)
+	await frames(3)
+	return n
+
+
+func _dialogue_checks() -> void:
+	var d: Control = arena.dialogue
+	check("Two NPCs from dialogue.json", [npc("pnpc") != null, npc("rnpc") != null], [true, true])
+	arena.reset()
+	for id in ["pnpc", "rnpc"]:
+		check("%s is away from the slime" % id, npc(id).position.distance_to(arena.slimes[0].position) > T.SLIME_NOTICE * 2.0, true)
+	var want := {
+		"pnpc_test": [["PNPC", "P", "this is a test."], ["Dani", "D", "test you say?"], ["Angela", "A", "what are you talking about"]],
+		"rnpc_test": [["RNPC", "", "I don't have a portrait."], ["Dani", "D", "good because you're not an key character."],
+			["Angela", "A", "that's odd coming from you especially Dani."]],
+	}
+
+	await stand_by("rnpc", "dani")
+	arena.lead().position = npc("rnpc").position + Vector2(80, 0)
+	await frames(2)
+	check("No A prompt when far away", arena.talk_target, null)
+	await press_a()
+	check("A still jumps when nobody is near", arena.lead().z > 0.0 or arena.lead().vz != 0.0, true)
+	await frames(60)
+
+	for id in ["pnpc", "rnpc"]:
+		var n: Node2D = await stand_by(id)
+		check("%s: A prompt when close" % id, arena.talk_target == n, true)
+		await press_a()
+		check("%s: A opens the box" % id, d.active, true)
+		check("%s: talking doesn't jump" % id, arena.lead().z, 0.0)
+		check("%s: text types out" % id, d.typing(), true)
+		var got := []
+		for i in want[n.conversation].size():
+			if d.typing():
+				await press_a()
+				check("%s line %d: A shows the whole line" % [id, i + 1], d.typing(), false)
+			got.append([d.speaker(), d.portrait_id(), d.full_text()])
+			if i == 0:
+				var s: Node2D = arena.slimes[0]
+				var spot: Vector2 = s.position
+				var hp: int = arena.lead().hp
+				await frames(90)
+				check("%s: world holds still while talking" % id, [s.position, arena.lead().hp], [spot, hp])
+			await press_a()
+		check("%s: lines, speakers and portraits" % id, got, want[n.conversation])
+		check("%s: box closes after the last line" % id, d.active, false)
+		await frames(10)
+		check("%s: closing doesn't jump" % id, arena.lead().z, 0.0)
+
+	check("Same lines with Angela in front", d.lines_for("pnpc_test", "angela"), d.lines_for("pnpc_test", "dani"))
+	await stand_by("pnpc")
+	await press_a()
+	await press_a()
+	# Enter is both pause and next line. In the box it only moves the text on.
+	await frames(1)
+	Input.action_press("advance")
+	Input.action_press("pause")
+	await frames(3)
+	Input.action_release("advance")
+	Input.action_release("pause")
+	await frames(3)
+	check("Enter in the box moves on without pausing", [d.index, arena.paused], [1, false])
+	d.close()
 
 
 func snap(file: String) -> void:
@@ -283,6 +374,21 @@ func _take_shots() -> void:
 	s.state_t = T.SLIME_TELL
 	await frames(20)
 	await snap("05_slime_warning")
+	await stand_by("pnpc")
+	await frames(40)
+	await snap("07_talk_prompt")
+	await press_a()
+	await frames(40)
+	await snap("08_dialogue_portrait")
+	await stand_by("rnpc")
+	await frames(40)
+	await press_a()
+	await frames(60)
+	await snap("09_dialogue_no_portrait")
+	await press_a()
+	await frames(60)
+	await snap("10_dialogue_dani_line")
+	arena.dialogue.close()
 	arena.paused = true
 	await frames(3)
 	await snap("06_pause")

@@ -1,8 +1,80 @@
-# Arena1 build notes
+# Arena build notes
 
 ## Where it stands
 
-Jared played build 2 on December 16, 2026 and called it "much better". The wider scope is the next conversation.
+Arena2 (December 18, 2026) adds talking: a dialogue box, portraits and two test NPCs. Everything from Arena1 build 2 is unchanged. Waiting on Jared's playtest.
+
+## Arena2 (December 18, 2026)
+
+Made from Jared's task doc for 12-18-26. Started from Arena1 build 2, which was the latest version saved on the PC (no later changes were on disk).
+
+What's new:
+
+- A dialogue box along the bottom of the screen, with a name tag and text that types out.
+- A portrait square to the left of the box, shown only when the line has a portrait. For now these are placeholders: a colored square with the speaker's first letter (P, D, A).
+- Two NPCs on the left side of the arena, away from the slime. Walk up to one and an "A" bubble appears over their head.
+  - PNPC (blue) has a portrait.
+  - RNPC (teal) has no portrait. Dani's and Angela's replies still show theirs.
+- While the box is open, the world holds still: the slime, effects and magic refill all wait.
+
+Automatic checks: 79 of 79 passed (Arena1's 50, plus 29 for talking).
+
+### Controls added
+
+| Xbox | Keyboard | Action |
+|---|---|---|
+| A, when the "A" bubble shows | Space or E | Talk (A jumps as usual when nobody is near) |
+| A, in the box | Enter, Space or E | Show the whole line at once, then go to the next line |
+
+Enter normally opens the pause menu. While the box is open it only moves the text on.
+
+### How to add talking (for Arena2.5)
+
+All talk lives in `data/dialogue.json`. Nothing in the scripts needs to change to add a person, a conversation or a portrait.
+
+**Add a portrait.** Add an entry under `"portraits"`, for example `"T": {"letter": "T", "color": "#e07a9a"}`. That is the placeholder. To use a real picture, save it as `art/portraits/T.png` (the file name is the portrait id). It replaces the placeholder automatically, no code change. Square pictures work best, they are drawn at 58 by 58 pixels on the 480 by 270 screen.
+
+**Add an NPC.** Add an entry under `"npcs"`:
+
+```json
+{"id": "tilly", "name": "Tilly", "at": [560, 80], "color": "#e07a9a", "hair": "#6b3fa0", "talk": "tilly_hello"}
+```
+
+`at` is the spot in the arena in pixels. The arena is 640 by 384, the slime starts at 420, 210 and notices you from 130 pixels away, so keep NPCs well clear of it. NPCs are solid, so leave room to walk around them.
+
+**Add a conversation.** Add an entry under `"conversations"` with the same name as the NPC's `talk`:
+
+```json
+"tilly_hello": {
+  "lines": [
+    {"speaker": "Tilly", "portrait": "T", "text": "Hi I'll have a place that you will stop by later."}
+  ],
+  "by_lead": {}
+}
+```
+
+Each line has `speaker` (the name tag), `portrait` (an id from `"portraits"`, or `null` for none) and `text`. Long text wraps by itself. Keep a line to about two rows; there is no scrolling yet.
+
+**Lines that depend on who is in front.** Put a full set of lines under `by_lead` with the key `"dani"` or `"angela"`. When that hero is in front, those lines are used. Otherwise `lines` is used. Both test conversations leave `by_lead` empty for now, so they are the same for both heroes.
+
+**Where the code is,** if something needs to change:
+
+| File | What it does |
+|---|---|
+| `data/dialogue.json` | Every NPC, conversation and placeholder portrait |
+| `scripts/dialogue.gd` | The box: layout, typing, name tag, portrait slot, next-line arrow |
+| `scripts/portraits.gd` | Finds a portrait picture by id |
+| `scripts/npc.gd` | NPC placeholder look and the "A" bubble |
+| `scripts/arena.gd` | Who you can talk to (`_find_talk_target`) and starting a talk (`start_talk`) |
+| `scripts/tuning.gd` | `TALK_RANGE` (how close to stand) and `TEXT_SPEED` (letters per second) |
+
+Items for Arena2.5 (Popstone Bombs, Latchline, Springheels, Mothlight Lantern and their upgrades) are not started here. The upgrade pedestals in `scripts/pickup.gd` and `take_upgrade` in `scripts/arena.gd` are the closest pattern to follow.
+
+### Open for Jared
+
+- Is the box size and text speed right? Both are easy to change.
+- Should the hero need to face the NPC to talk, or is standing close enough (as now)?
+- Earlier standing sprite options were reviewed separately. The current prototype comparison is available with F2; final art and size remain open.
 
 ## Build 2 (December 16, 2026)
 
@@ -75,3 +147,92 @@ From parts of the first 90 minutes of Jared's Saturn gameplay video. Used for fe
 - Should Dani's charged attack send out a short flying crescent? Suggested, not answered yet.
 - Sprite sizes, animation timings and the enemy roster are not locked.
 - The automatic checks don't cover a physical Xbox controller.
+
+## Arena2.5 review copy (December 18, 2026)
+Built from the actual Arena2 files delivered by Jared. The original PNPC and RNPC
+positions, dialogue lines, and portrait choices are unchanged. Tilly and the four
+item pairs were added. The separate practice floor is reachable via F2 / left-stick
+click; it is not the future loading-zone prototype.
+
+Verification on Godot 4.8: 79 original Arena2 checks, 11 hub/Tilly checks and 13
+practice-floor checks passed. Controller actions were simulated, not tested on a
+physical controller. GitHub main is unchanged.
+
+## Arena2.5 control and live-tool revision
+Walk into a stand to equip a tool in Arena2; R / RT activates it there. Left-stick
+click is no longer used. X / J now talks or advances near NPCs, otherwise strikes.
+Backspace / View resets. All 121 automated checks passed (79 original, 11 hub/Tilly,
+13 workshop, 18 live-tool and native-input checks). No physical controller test.
+
+## Arena2.5 item-feel playtest revision
+Popstone Bombs now stay where placed until the visible fuse expires. Upgraded
+bombs retain expanded storage and may be picked up and thrown with the same fuse.
+Springheels plant briefly and accelerate across the ground; the uphill charge is
+still longer, and the upgraded jump is on the normal jump button instead of
+launching during the dash. Latchline's upgraded enemy stun and the Mothlight
+Lantern behavior are unchanged. F2 shows only the standing comparison, so no
+older tool behavior is exposed in a separate playable room.
+
+Godot 4.8: 79 original Arena2 checks, 11 hub/Tilly checks, and 26 live-input checks
+passed. Movement feel and physical Xbox controls are for playtest.
+
+## Arena2.5 straight run and visible-chain revision
+Springheels now run continuously along the starting direction while R / RT is held.
+Both versions have identical run tuning, including uphill; plus adds only the
+independent A / Space jump perk. Latchline now fires a visible traveling hook at
+the stone rings and reels the hero along the extended chain. The base line stuns
+enemies in place for 1.5 seconds; plus pulls and stuns for about three seconds.
+Bombs and Mothlight Lantern were not retuned in this pass.
+
+Godot 4.8 verification: 79 original, 11 hub/Tilly, and 32 live-tool checks
+passed. Playback feel and physical Xbox input await hands-on playtesting.
+
+## Arena2.5 reach, steering and running-jump revision
+Made from Jared's notes in claude-arena2-5-handoff.md. Waiting on his playtest.
+
+- Latchline reach: base 54 to 64 pixels, plus 90 to 102. Cast, reel, stun and pull
+  are unchanged. The values are `HOOK_REACH` and `HOOK_REACH_PLUS` in `tool_display.gd`.
+- Springheels steer in 8 directions while R / RT is held, at full speed. With no
+  direction held, the run keeps its heading.
+- Springheels Plus jumps during the run on A / Space and keeps its speed. Releasing
+  R / RT in mid-air carries through and stops on landing. The jump does not clear the
+  Latchline gap. Base has no running jump.
+- The pause menu now says X talks, not A.
+
+Bombs, Mothlight Lantern, NPCs, dialogue and art are unchanged.
+
+Godot 4.8 verification: 79 original, 11 hub/Tilly, and 50 live-tool checks passed.
+Feel and physical Xbox input await hands-on playtesting.
+
+## Arena2.5 playtest pass 2
+From Jared's playtest. The window title now reads "Arena2.5, playtest pass 2", to
+tell this copy from the older ones. This replaces the reach and steering above.
+
+- Latchline reach: base 170 pixels (a left rock to the middle), plus 340 (rock to
+  rock). Long casts and reels speed up as they go. Rocks and people stop the chain.
+- Springheels steer in the same 8 directions as walking, but curve into the turn: a
+  quarter turn takes 0.25 seconds (`RUN_TURN` in `tool_display.gd`). Brushing a
+  wall slides along it, and running into one still stops the run.
+
+Godot 4.8 verification: 79 original, 11 hub/Tilly, and 56 live-tool checks passed.
+Controller input was simulated. Feel awaits hands-on playtesting.
+
+## Arena2.5 playtest pass 3
+Jared asked for Springheels inspired by the dash boots in A Link to the Past.
+
+- Holding R / RT runs on the spot for 0.3 seconds, kicking up dust. The stick aims.
+- Then the dash starts, with the pass 2 steering. Plus still jumps mid-dash.
+- Dashing into something solid bounces the hero back and ends the run.
+- "Arena2.5 pass 3" shows near the bottom right of the screen and in the window title.
+- Latchline reach is unchanged from pass 2, which matches Jared's marked screenshot.
+
+The values are `RUN_WINDUP`, `RUN_TURN` and `RUN_BONK` in `tool_display.gd`.
+
+Godot 4.8 verification: 79 original, 11 hub/Tilly, and 59 live-tool checks passed.
+Controller input was simulated. Feel awaits hands-on playtesting.
+
+`Play Arena2.5.bat` now imports the pictures on first run. Before, the F2 comparison failed to load on a fresh copy.
+
+## Arena2.5 playtest pass 4
+From Jared's playtest of pass 3: base Springheels dash straight and can jump, with no
+steering. Plus keeps steering and its higher jump. He approved everything else.

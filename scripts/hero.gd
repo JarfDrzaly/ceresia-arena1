@@ -127,13 +127,19 @@ func tick_lead(dt: float) -> void:
 		position = arena.collide(position + vel * dt, RADIUS)
 		return
 
+	if arena.tool_display.hooking():
+		attack_buffer = 0.0
+		spell_buffer = 0.0
+		jump_buffer = 0.0
+		vel = Vector2.ZERO
+		return
 	var dir := Input.get_vector("move_left", "move_right", "move_up", "move_down", 0.3)
 	if dir != Vector2.ZERO:
 		dir = Vector2.from_angle(snappedf(dir.angle(), PI / 4.0))
 	_move(dir, dt)
 	if jump_buffer > 0.0 and z == 0.0 and action == "":
 		jump_buffer = 0.0
-		vz = T.JUMP_VELOCITY
+		vz = T.JUMP_VELOCITY + arena.tool_display.jump_bonus()
 		z = 0.01
 		arena.sfx.play("jump")
 	_weapon(dt)
@@ -141,6 +147,9 @@ func tick_lead(dt: float) -> void:
 
 
 func _move(dir: Vector2, dt: float) -> void:
+	if arena.tool_display.step_run(self,dt):
+		run_t = 0.0
+		return
 	if dir != Vector2.ZERO:
 		run_t += dt
 		# Letting go of a diagonal rarely happens on both axes at once, so hold it briefly.
@@ -165,7 +174,8 @@ func _move(dir: Vector2, dt: float) -> void:
 		vel = dir * move_toward(vel.length(), speed, T.ACCEL * dt)
 	else:
 		vel = vel.move_toward(Vector2.ZERO, T.FRICTION * dt)
-	position = arena.collide(position + vel * dt, RADIUS)
+	var step: Vector2 = arena.collide(position + vel * dt, RADIUS)
+	position = arena.tool_display.allow_step(position, step, z > 0.0)
 	walk_t = walk_t + vel.length() * dt / 60.0 if vel.length() > 5.0 else 0.0
 
 

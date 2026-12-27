@@ -11,7 +11,12 @@ const Hud = preload("res://scripts/hud.gd")
 const Ground = preload("res://scripts/ground.gd")
 const Sfx = preload("res://scripts/sfx.gd")
 const SelfTest = preload("res://scripts/selftest.gd")
+const Dialogue = preload("res://scripts/dialogue.gd")
+const Npc = preload("res://scripts/npc.gd")
+const ToolDisplay = preload("res://scripts/tool_display.gd")
+const LiveChecks = preload("res://scripts/live_tool_checks.gd")
 
+const BUILD := "Arena2.5 pass 4"   # shown on screen and in the window title
 const SIZE := Vector2(640, 384)
 const WALL := 18.0
 const ROCKS := [Vector3(150, 130, 14), Vector3(490, 130, 14), Vector3(150, 290, 14), Vector3(490, 290, 14)]
@@ -23,6 +28,8 @@ var lead_i := 0
 var slimes: Array = []
 var effects: Array = []
 var pickups: Array = []
+var npcs: Array = []
+var talk_target: Node2D = null   # the NPC the lead can talk to right now
 var rank := 1
 var paused := false
 var show_damage := true
@@ -38,12 +45,18 @@ var world: Node2D
 var fx_layer: Node2D
 var cam: Camera2D
 var hud: Control
+var dialogue: Control
+var tool_display: Node2D
 var sfx: Node
 
 
 func _ready() -> void:
 	_setup_input()
+	get_window().title = "Ceresia - " + BUILD
 	add_child(Ground.new())
+	tool_display = ToolDisplay.new()
+	tool_display.arena = self
+	add_child(tool_display)
 	world = Node2D.new()
 	world.y_sort_enabled = true
 	add_child(world)
@@ -65,7 +78,16 @@ func _ready() -> void:
 	hud = Hud.new()
 	hud.arena = self
 	layer.add_child(hud)
+	dialogue = Dialogue.new()
+	dialogue.sfx = sfx
+	layer.add_child(dialogue)
 
+	for info in dialogue.data.get("npcs", []):
+		var n: Node2D = Npc.new()
+		n.arena = self
+		n.setup(info)
+		world.add_child(n)
+		npcs.append(n)
 	for who in ["dani", "angela"]:
 		var h: Node2D = Hero.new()
 		h.arena = self
@@ -82,6 +104,10 @@ func _ready() -> void:
 	reset()
 
 	var args := OS.get_cmdline_user_args()
+	if args.has("--live-tools-selftest"):
+		var live := LiveChecks.new()
+		live.arena = self
+		add_child(live)
 	if args.has("--selftest") or args.has("--shots"):
 		var t: Node = SelfTest.new()
 		t.arena = self
@@ -112,6 +138,9 @@ func reset() -> void:
 	respawn_t = 0.0
 	defeat_t = 0.0
 	cam_nudge = Vector2.ZERO
+	dialogue.close()
+	tool_display.reset()
+	talk_target = null
 	heroes[0].restart(HERO_HOME)
 	heroes[1].restart(HERO_HOME + Vector2(-26, 0))
 	for p in pickups:
@@ -155,6 +184,11 @@ func collide(p: Vector2, r: float) -> Vector2:
 		var gap: float = rock.z + r
 		if away.length() < gap:
 			p = c + (away.normalized() if away.length() > 0.01 else Vector2.DOWN) * gap
+	for n in npcs:
+		var away: Vector2 = p - n.position
+		var gap: float = Npc.RADIUS + r
+		if away.length() < gap:
+			p = n.position + (away.normalized() if away.length() > 0.01 else Vector2.DOWN) * gap
 	return p.clamp(Vector2(WALL + r, WALL + r), SIZE - Vector2(WALL + r, WALL + r))
 
 
@@ -230,6 +264,11 @@ func upgrade_maxed(kind: String) -> bool:
 
 
 func _physics_process(dt: float) -> void:
+	# While someone is talking the world holds still and only the box runs.
+	if dialogue.active:
+		dialogue.step(dt)
+		hud.queue_redraw()
+		return
 	if Input.is_action_just_pressed("pause"):
 		paused = not paused
 	elif paused:
@@ -245,6 +284,14 @@ func _physics_process(dt: float) -> void:
 		hud.queue_redraw()
 		return
 
+	# Near someone, X talks instead of striking.
+	talk_target = _find_talk_target()
+	if talk_target and Input.is_action_just_pressed("talk"):
+		start_talk(talk_target)
+		hud.queue_redraw()
+		return
+	if Input.is_action_just_pressed("use_tool") and hitstop <= 0 and defeat_t <= 0 and lead().action == "" and lead().hurt_t <= 0:
+		tool_display.activate()
 	lead().poll()
 	if hitstop > 0.0:
 		hitstop -= dt
@@ -259,7 +306,7 @@ func _physics_process(dt: float) -> void:
 
 
 func _tick_world(dt: float) -> void:
-	if Input.is_action_just_pressed("swap"):
+	if Input.is_action_just_pressed("swap") and not tool_display.hooking() and not tool_display.running():
 		swap_hero()
 	lead().tick_lead(dt)
 	partner().tick_partner(dt)
@@ -272,12 +319,39 @@ func _tick_world(dt: float) -> void:
 			e.queue_free()
 	for p in pickups:
 		p.tick(dt)
+	for n in npcs:
+		n.tick(dt)
+	tool_display.tick(dt)
 	star_t = maxf(0.0, star_t - dt)
 	if slimes.is_empty():
 		respawn_t -= dt
 		if respawn_t <= 0.0:
 			spawn_slime(SLIME_HOME)
 			add_fx("puff", SLIME_HOME, {"tint": Color(0.6, 0.9, 1)})
+
+
+## The closest NPC in reach, when the lead is free to talk.
+func _find_talk_target() -> Node2D:
+	var h := lead()
+	if tool_display.hooking() or tool_display.running() or hitstop > 0.0 or defeat_t > 0.0 or h.z > 0.0 or h.action != "" or h.hurt_t > 0.0 or h.down_t > 0.0:
+		return null
+	var best: Node2D = null
+	var best_d := T.TALK_RANGE
+	for n in npcs:
+		var d: float = n.position.distance_to(h.position)
+		if d <= best_d:
+			best = n
+			best_d = d
+	return best
+
+
+func start_talk(n: Node2D) -> void:
+	var h := lead()
+	h.cancel()
+	partner().cancel()
+	h.facing = Vector2.from_angle(snappedf((n.position - h.position).angle(), PI / 4.0))
+	if dialogue.open(n.conversation, h.who):
+		sfx.play("tick")
 
 
 func _tick_camera(dt: float) -> void:
@@ -306,14 +380,18 @@ func _setup_input() -> void:
 	_bind("look_up", [], [], JOY_AXIS_RIGHT_Y, -1.0)
 	_bind("look_down", [], [], JOY_AXIS_RIGHT_Y, 1.0)
 	_bind("look_reset", [KEY_C], [JOY_BUTTON_RIGHT_STICK])
-	_bind("attack", [KEY_J], [JOY_BUTTON_X])
+	_bind("attack", [KEY_J, KEY_X], [JOY_BUTTON_X])
 	_bind("spell", [KEY_K], [JOY_BUTTON_B])
 	_bind("jump", [KEY_SPACE], [JOY_BUTTON_A])
 	_bind("swap", [KEY_L, KEY_TAB], [JOY_BUTTON_Y])
 	_bind("spell_prev", [KEY_Q], [JOY_BUTTON_LEFT_SHOULDER])
 	_bind("spell_next", [KEY_E], [JOY_BUTTON_RIGHT_SHOULDER])
 	_bind("pause", [KEY_ESCAPE, KEY_ENTER], [JOY_BUTTON_START])
-	_bind("restart", [KEY_R], [JOY_BUTTON_BACK])
+	_bind("restart", [KEY_BACKSPACE], [JOY_BUTTON_BACK])
+	_bind("use_tool", [KEY_R], [], JOY_AXIS_TRIGGER_RIGHT, 1.0)
+	# X strikes away from NPCs and talks/advances when close. A only jumps outside dialogue.
+	_bind("talk", [KEY_X, KEY_J], [JOY_BUTTON_X])
+	_bind("advance", [KEY_X, KEY_J, KEY_ENTER, KEY_KP_ENTER, KEY_SPACE, KEY_E], [JOY_BUTTON_X, JOY_BUTTON_A])
 
 
 func _bind(action: String, keys: Array, buttons: Array, axis := -1, axis_value := 0.0) -> void:

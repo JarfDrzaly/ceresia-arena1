@@ -1,0 +1,53 @@
+extends Node
+## Placeholder beeps, made in code so there are no sound files to license.
+
+const RATE := 22050
+# name: [start pitch, end pitch, seconds, noise amount, volume]
+const SOUNDS := {
+	"swing": [700.0, 300.0, 0.09, 0.7, 0.25],
+	"slam": [140.0, 45.0, 0.28, 0.5, 0.6],
+	"hit": [420.0, 160.0, 0.1, 0.35, 0.4],
+	"hurt": [330.0, 110.0, 0.2, 0.2, 0.4],
+	"jump": [260.0, 520.0, 0.11, 0.0, 0.2],
+	"swap": [520.0, 880.0, 0.12, 0.0, 0.25],
+	"tick": [660.0, 660.0, 0.04, 0.0, 0.2],
+	"ready": [900.0, 1200.0, 0.1, 0.0, 0.25],
+	"deny": [180.0, 140.0, 0.12, 0.0, 0.3],
+	"fire": [240.0, 90.0, 0.35, 0.8, 0.35],
+	"ice": [1400.0, 600.0, 0.35, 0.25, 0.25],
+	"splat": [300.0, 60.0, 0.3, 0.6, 0.4],
+	"upgrade": [440.0, 1320.0, 0.5, 0.0, 0.3],
+	"talk": [880.0, 820.0, 0.03, 0.0, 0.1],
+}
+
+var players := {}
+
+
+func _ready() -> void:
+	for key in SOUNDS:
+		var p := AudioStreamPlayer.new()
+		p.stream = _make(SOUNDS[key])
+		add_child(p)
+		players[key] = p
+
+
+func play(key: String) -> void:
+	players[key].play()
+
+
+func _make(s: Array) -> AudioStreamWAV:
+	var count := int(RATE * s[2])
+	var data := PackedByteArray()
+	data.resize(count * 2)
+	var phase := 0.0
+	for i in count:
+		var k := i / float(count)
+		phase += lerpf(s[0], s[1], k) / RATE
+		var tone := 1.0 if fmod(phase, 1.0) < 0.5 else -1.0
+		var v: float = lerpf(tone, randf_range(-1.0, 1.0), s[3]) * (1.0 - k) * s[4]
+		data.encode_s16(i * 2, int(v * 20000.0))
+	var wav := AudioStreamWAV.new()
+	wav.format = AudioStreamWAV.FORMAT_16_BITS
+	wav.mix_rate = RATE
+	wav.data = data
+	return wav
