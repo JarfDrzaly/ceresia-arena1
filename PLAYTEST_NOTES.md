@@ -1,6 +1,6 @@
 # Playtest notes: updated December 27, 2026
 
-New this time: the **[Fire Dungeon](Ceresia-Fire-Dungeon/)**, with all nine rooms, its boss, and the Fayrock roads and the Ice Dungeon inside. Jared has played rooms 1 to 5. Rooms 6 to 9 and the boss wait for a playtest. The next need is **sprites for it**. [Jump to what's needed](#needed-sprites-for-the-dungeons).
+New this time: the **[Fire Dungeon](Ceresia-Fire-Dungeon/)**, with all nine rooms, its boss, and the Fayrock roads and the Ice Dungeon inside. Jared has played it and liked the boss fight and the Kilnback fight. The next need is **sprites for it**. [Jump to what's needed](#needed-sprites-for-the-dungeons).
 
 Jared tested and approved the other builds. The beach demo's look is still the visual focus.
 
@@ -26,6 +26,12 @@ Each folder is its own Godot 4.8 project. You can also open its `project.godot` 
 
 The enemies, the boss, the rooms and the objects are placeholder drawings. [FIRE_DUNGEON_NOTES.md](Ceresia-Fire-Dungeon/FIRE_DUNGEON_NOTES.md) explains the rooms, the enemies and the choices Claude made. View / F1 has a "Start at" slider that jumps to any room.
 
+**Changes Jared asked for, not in this build yet:**
+
+- Bombs won't come back by themselves. The player will find them by breaking bushes and pots.
+- The lava in the secret room will stay after the Heart Amulet is taken, so the way back has to be crossed too.
+- The Fire Lizard fight may get pictures of Nunes placing magic on the lizard and making it grow.
+
 ## Needed: sprites for the dungeons
 
 Jared has the full checklist with sizes and frames. In short, in this order:
@@ -35,6 +41,7 @@ Jared has the full checklist with sizes and frames. In short, in this order:
 3. **Ice Dungeon enemies:** Rime Hopper, Frost Shell, Nunes
 4. **Ice Dungeon objects:** Ice crystal, amulets, ice block, floe, icicle, Flame Arrow
 5. **Fayrock roads:** crow, Pyra and Rime standing, Mallow walking
+6. **New from the playtest:** bushes and pots that break, and the pictures of Nunes and the Fire Lizard
 
 Original designs only. A still picture of each enemy first is enough for Jared to approve the look.
 

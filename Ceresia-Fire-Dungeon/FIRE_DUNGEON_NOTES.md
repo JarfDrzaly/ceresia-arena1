@@ -1,6 +1,6 @@
 # Fire Dungeon notes
 
-A test for Ceresia. Version 2, December 27, 2026: all nine rooms and the Fire Lizard, from the plan Jared approved that day. Jared has played rooms 1 to 5. Rooms 6 to 9 and the boss are new and wait for a playtest.
+A test for Ceresia. Version 2, December 27, 2026: all nine rooms and the Fire Lizard, from the plan Jared approved that day. Jared has played it. The changes Jared asked for are in `PLAYTEST_NOTES.md` at the top of the repository.
 The heroes, the Popstone Bombs picture, the jingle and the songs are real. Everything else is placeholder drawing.
 
 Start it with `Play Fire Dungeon.bat`. The first start takes a little longer. The corner of the screen says "Fire Dungeon 2".
