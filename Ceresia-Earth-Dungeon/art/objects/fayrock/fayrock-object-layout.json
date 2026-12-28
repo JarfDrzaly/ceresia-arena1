@@ -1,0 +1,439 @@
+{
+  "tile_px": 36,
+  "game_scale": 0.6666666666666666,
+  "atlasses": {
+    "moving-platform": {
+      "file": "moving-platform.png",
+      "cell_px": [
+        96,
+        96
+      ],
+      "atlas_px": [
+        96,
+        96
+      ],
+      "columns": 1,
+      "rows": 1,
+      "pivot_px": [
+        48,
+        40
+      ],
+      "frame_count": 1,
+      "states": {
+        "still": [
+          0
+        ]
+      },
+      "frames": [
+        {
+          "index": 0,
+          "column": 0,
+          "row": 0,
+          "alpha_bounds_xywh": [
+            12,
+            10,
+            72,
+            68
+          ]
+        }
+      ],
+      "landing_rect_relative_to_pivot": [
+        -36,
+        -30,
+        72,
+        60
+      ],
+      "note": "direction arrow remains game-drawn. Lower 8 pixels are stone side, not landing surface."
+    },
+    "steam-vent": {
+      "file": "steam-vent.png",
+      "cell_px": [
+        160,
+        144
+      ],
+      "atlas_px": [
+        640,
+        288
+      ],
+      "columns": 4,
+      "rows": 2,
+      "pivot_px": [
+        80,
+        112
+      ],
+      "frame_count": 7,
+      "states": {
+        "calm": [
+          0
+        ],
+        "puff": [
+          1,
+          2
+        ],
+        "blow": [
+          3,
+          4,
+          5,
+          6
+        ]
+      },
+      "frames": [
+        {
+          "index": 0,
+          "column": 0,
+          "row": 0,
+          "alpha_bounds_xywh": [
+            8,
+            85,
+            144,
+            54
+          ]
+        },
+        {
+          "index": 1,
+          "column": 1,
+          "row": 0,
+          "alpha_bounds_xywh": [
+            8,
+            81,
+            144,
+            58
+          ]
+        },
+        {
+          "index": 2,
+          "column": 2,
+          "row": 0,
+          "alpha_bounds_xywh": [
+            8,
+            72,
+            144,
+            67
+          ]
+        },
+        {
+          "index": 3,
+          "column": 3,
+          "row": 0,
+          "alpha_bounds_xywh": [
+            8,
+            48,
+            144,
+            91
+          ]
+        },
+        {
+          "index": 4,
+          "column": 0,
+          "row": 1,
+          "alpha_bounds_xywh": [
+            8,
+            37,
+            144,
+            102
+          ]
+        },
+        {
+          "index": 5,
+          "column": 1,
+          "row": 1,
+          "alpha_bounds_xywh": [
+            8,
+            40,
+            144,
+            99
+          ]
+        },
+        {
+          "index": 6,
+          "column": 2,
+          "row": 1,
+          "alpha_bounds_xywh": [
+            8,
+            46,
+            144,
+            93
+          ]
+        }
+      ],
+      "landing_rect_relative_to_pivot": [
+        -72,
+        -27,
+        144,
+        54
+      ],
+      "note": "same 4-tile base every frame, steam visually overlays only; the game owns warning and push timing."
+    },
+    "flower-pink-small": {
+      "file": "flower-pink-small.png",
+      "cell_px": [
+        96,
+        96
+      ],
+      "atlas_px": [
+        192,
+        96
+      ],
+      "columns": 2,
+      "rows": 1,
+      "pivot_px": [
+        48,
+        40
+      ],
+      "frame_count": 2,
+      "states": {
+        "open": [
+          0
+        ],
+        "shut": [
+          1
+        ]
+      },
+      "frames": [
+        {
+          "index": 0,
+          "column": 0,
+          "row": 0,
+          "alpha_bounds_xywh": [
+            17,
+            21,
+            63,
+            49
+          ]
+        },
+        {
+          "index": 1,
+          "column": 1,
+          "row": 0,
+          "alpha_bounds_xywh": [
+            32,
+            21,
+            32,
+            45
+          ]
+        }
+      ],
+      "drawn_landing_diameter_px": 63,
+      "note": "Pollen/bud center pivot, not bottom of stem. The circle used by holds() stays unchanged; closed state is not walkable.",
+      "kind": "pink"
+    },
+    "flower-pink-medium": {
+      "file": "flower-pink-medium.png",
+      "cell_px": [
+        112,
+        112
+      ],
+      "atlas_px": [
+        224,
+        112
+      ],
+      "columns": 2,
+      "rows": 1,
+      "pivot_px": [
+        56,
+        48
+      ],
+      "frame_count": 2,
+      "states": {
+        "open": [
+          0
+        ],
+        "shut": [
+          1
+        ]
+      },
+      "frames": [
+        {
+          "index": 0,
+          "column": 0,
+          "row": 0,
+          "alpha_bounds_xywh": [
+            13,
+            23,
+            87,
+            67
+          ]
+        },
+        {
+          "index": 1,
+          "column": 1,
+          "row": 0,
+          "alpha_bounds_xywh": [
+            34,
+            21,
+            45,
+            64
+          ]
+        }
+      ],
+      "drawn_landing_diameter_px": 87,
+      "note": "Pollen/bud center pivot, not bottom of stem. The circle used by holds() stays unchanged; closed state is not walkable.",
+      "kind": "pink"
+    },
+    "flower-yellow-small": {
+      "file": "flower-yellow-small.png",
+      "cell_px": [
+        96,
+        96
+      ],
+      "atlas_px": [
+        192,
+        96
+      ],
+      "columns": 2,
+      "rows": 1,
+      "pivot_px": [
+        48,
+        40
+      ],
+      "frame_count": 2,
+      "states": {
+        "open": [
+          0
+        ],
+        "shut": [
+          1
+        ]
+      },
+      "frames": [
+        {
+          "index": 0,
+          "column": 0,
+          "row": 0,
+          "alpha_bounds_xywh": [
+            17,
+            21,
+            63,
+            49
+          ]
+        },
+        {
+          "index": 1,
+          "column": 1,
+          "row": 0,
+          "alpha_bounds_xywh": [
+            32,
+            21,
+            32,
+            46
+          ]
+        }
+      ],
+      "drawn_landing_diameter_px": 63,
+      "note": "Pollen/bud center pivot, not bottom of stem. The circle used by holds() stays unchanged; closed state is not walkable.",
+      "kind": "yellow"
+    },
+    "flower-purple-big": {
+      "file": "flower-purple-big.png",
+      "cell_px": [
+        144,
+        144
+      ],
+      "atlas_px": [
+        144,
+        144
+      ],
+      "columns": 1,
+      "rows": 1,
+      "pivot_px": [
+        72,
+        60
+      ],
+      "frame_count": 1,
+      "states": {
+        "open": [
+          0
+        ]
+      },
+      "frames": [
+        {
+          "index": 0,
+          "column": 0,
+          "row": 0,
+          "alpha_bounds_xywh": [
+            12,
+            25,
+            120,
+            93
+          ]
+        }
+      ],
+      "drawn_landing_diameter_px": 120,
+      "note": "Pollen/bud center pivot, not bottom of stem. The circle used by holds() stays unchanged; closed state is not walkable.",
+      "kind": "purple"
+    },
+    "crown-piece": {
+      "file": "crown-piece.png",
+      "cell_px": [
+        24,
+        24
+      ],
+      "atlas_px": [
+        96,
+        24
+      ],
+      "columns": 4,
+      "rows": 1,
+      "pivot_px": [
+        12,
+        12
+      ],
+      "frame_count": 4,
+      "states": {
+        "glint": [
+          0,
+          1,
+          2,
+          3
+        ]
+      },
+      "frames": [
+        {
+          "index": 0,
+          "column": 0,
+          "row": 0,
+          "alpha_bounds_xywh": [
+            2,
+            0,
+            21,
+            23
+          ]
+        },
+        {
+          "index": 1,
+          "column": 1,
+          "row": 0,
+          "alpha_bounds_xywh": [
+            2,
+            0,
+            21,
+            23
+          ]
+        },
+        {
+          "index": 2,
+          "column": 2,
+          "row": 0,
+          "alpha_bounds_xywh": [
+            2,
+            0,
+            21,
+            23
+          ]
+        },
+        {
+          "index": 3,
+          "column": 3,
+          "row": 0,
+          "alpha_bounds_xywh": [
+            2,
+            0,
+            21,
+            23
+          ]
+        }
+      ],
+      "note": "Floating bob and surrounding collection glow still game-drawn. Native 24x24 each."
+    }
+  }
+}
