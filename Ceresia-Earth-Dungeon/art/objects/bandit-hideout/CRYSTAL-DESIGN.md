@@ -1,9 +1,24 @@
-# Aurora Crystal — connected artifact design
+# Ceresia connected crystal family — canonical visual reference
 
-Jared approved the multicolor direction and supplied the definitive geometry on December 28, 2026.
+Jared's December 28, 2026 direction: the intact Aurora Crystal and all eight elemental versions share the elongated, double-pointed connected facet geometry. **No gold balls or rounded vertex hardware**; narrow silver-blue facet seams and angular tips only. Multicolor Aurora = all eight elements displayed together. The story prop is **7–8 inches (approximately 18–20 cm) tip to tip**, handheld, never a large floor-standing crystal in cutscene art. The detailed glass facets use the same geometry; no unsupported claim that the 2D pieces physically interlock in 3D.
 
-- Physical story size: **7–8 inches (18–20 cm) tip-to-tip**, roughly a man's fist/hand-sized. A character can hold it in one hand. This is the scale to use in all cutscene illustrations.
-- Shape: elongated double-pointed, faceted diamond/bipyramid form, angular equator. Thin silver-blue connecting seams and small round gold vertex joints as drawn in Jared’s reference.
-- Color: distinct elemental-colored facets on the single complete Aurora Crystal. Do not replace it with a loose cluster or giant rock. As future elemental shard designs are made, preserve compatible joining facets/seam geometry; exact disassembly/assembly is still to be specified.
-- World atlas keeps the old 64×96 fixed cell/pivot, with 18-pixel visible height for legibility at the chibi gameplay scale. Detail atlas is only for reward and inventory display; the transparent large reference is for illustration, and is not a world sprite.
-- The existing cage remains separate and the same size; use visual suspension offset if needed. No game code, hit areas, or timing changed.
+Palette sampled from the most frequent solid-color interior pixels in Jared's supplied eight-element diagram:
+
+| Element | Base RGB hex |
+|---|---|
+| Earth | #3E8948 |
+| Fire | #E33C44 |
+| Nature | #E4A675 |
+| Aqua | #073CFC |
+| Ice | #2CE8F4 |
+| Windom | #950AA1 |
+| Light | #FEE861 |
+| Dark | #252B43 |
+
+Each element plus Aurora has a four-shimmer-frame world atlas, a larger four-frame detail atlas and a separate transparent illustration reference. Every atlas has the existing 64×96 cell, 256×96 sheet, (32,92) base pivot, four columns and 2/3 gameplay scale / nearest-neighbor sampling. World visible bounds are ~9×18–19px native (around 12–13px gameplay at 2/3 scale for pickup readability); detail art is ~34×70 native and for enlarged reward/menu display only. The larger illustrations are for scene artists, not world textures. Pixel-exact bounds and palette/state information are in `crystal-family-layout.json`.
+
+Suggested integration: replace older trial shapes for Earth, Fire and Ice with their respective new world atlas **when** using this layout and pivot. Older object packs have different cell/pivots; don't substitute new sheets while retaining old frame slicing. All old files are retained unchanged in the base project. The Aurora version also supersedes the corresponding atlas in PR #23, including its oversized earlier versions. Preserve game timing, collision, inventory, boss drops and progression; this is art only.
+
+Optional completion display: `aurora-assembly-base.png` (neutral outline/face template, 64×96) and `aurora-assembly-overlays.png` (512×96, eight 64×96 individually color-filled face overlays in palette order above). Composite the available elements on the common base for any collected subset. The demo progression preview uses sample counts, not a required collection order. This is entirely optional presentation art; it does not implement gameplay or prescribe shard acquisition order.
+
+Prospective art handoff based on Earth Dungeon 2.3. No code, gameplay state or level layout changed. No in-game verification claimed.

@@ -794,7 +794,6 @@
       ],
       "columns": 4,
       "rows": 1,
-      "gutter": 0,
       "pivot": [
         32,
         92
@@ -808,13 +807,13 @@
           "state": "shimmer_0",
           "visible_bounds": [
             27,
-            73,
-            37,
+            72,
+            36,
             91
           ],
           "visible_size": [
-            10,
-            18
+            9,
+            19
           ]
         },
         {
@@ -824,11 +823,11 @@
           "visible_bounds": [
             27,
             73,
-            37,
+            36,
             91
           ],
           "visible_size": [
-            10,
+            9,
             18
           ]
         },
@@ -838,13 +837,13 @@
           "state": "shimmer_2",
           "visible_bounds": [
             27,
-            73,
-            37,
+            72,
+            36,
             91
           ],
           "visible_size": [
-            10,
-            18
+            9,
+            19
           ]
         },
         {
@@ -854,20 +853,21 @@
           "visible_bounds": [
             27,
             73,
-            37,
+            36,
             91
           ],
           "visible_size": [
-            10,
+            9,
             18
           ]
         }
       ],
+      "gutter": 0,
       "nominal_story_length_inches": [
         7,
         8
       ],
-      "usage": "small world sprite; original cell and base pivot retained; 12px tall at 2/3 scale for game legibility; for caged display a visual lift around (-8,-25) native px can center the crystal behind unchanged cage."
+      "usage": "small world sprite, old fixed cell/pivot; 18\u201319px visible. For cage display, visual offset around (-8,-25) native pixels separates gem from center bar; no gameplay change."
     },
     "iron-cage": {
       "sheet": [
@@ -983,7 +983,6 @@
       ],
       "columns": 4,
       "rows": 1,
-      "gutter": 0,
       "pivot": [
         32,
         92
@@ -996,14 +995,14 @@
           "col": 0,
           "state": "shimmer_0",
           "visible_bounds": [
-            13,
-            20,
-            50,
-            92
+            15,
+            21,
+            49,
+            91
           ],
           "visible_size": [
-            37,
-            72
+            34,
+            70
           ]
         },
         {
@@ -1011,14 +1010,14 @@
           "col": 1,
           "state": "shimmer_1",
           "visible_bounds": [
-            14,
-            20,
-            50,
-            92
+            15,
+            21,
+            49,
+            91
           ],
           "visible_size": [
-            36,
-            72
+            34,
+            70
           ]
         },
         {
@@ -1026,14 +1025,14 @@
           "col": 2,
           "state": "shimmer_2",
           "visible_bounds": [
-            13,
-            20,
-            50,
-            92
+            15,
+            21,
+            49,
+            91
           ],
           "visible_size": [
-            37,
-            72
+            34,
+            70
           ]
         },
         {
@@ -1041,19 +1040,20 @@
           "col": 3,
           "state": "shimmer_3",
           "visible_bounds": [
-            14,
-            20,
-            50,
-            92
+            15,
+            21,
+            49,
+            91
           ],
           "visible_size": [
-            36,
-            72
+            34,
+            70
           ]
         }
       ],
-      "usage": "large reward/menu only; never world-scale or caged world sprite."
+      "gutter": 0,
+      "usage": "larger reward/menu only; never world scale or caged world sprite."
     }
   },
-  "crystal_design_note": "Elongated double-pointed multifacet artifact with thin silver-blue seams and gold vertex joints. Joined elemental color panels; keep matching geometry when planning future connected shards. In cutscenes physical length 7\u20138 inches tip to tip, held in one hand (not a room-sized crystal)."
+  "crystal_design_note": "Joined eight-color double-pointed faceted artifact, thin silver-blue seams, NO spheres or rounded hardware. Canon length 7\u20138 inches (~18\u201320cm) tip-to-tip, held in one hand in story art. Eight element chart palette: {'earth': '#3e8948', 'fire': '#e33c44', 'nature': '#e4a675', 'aqua': '#073cfc', 'ice': '#2ce8f4', 'windom': '#950aa1', 'light': '#fee861', 'dark': '#252b43'}; see connected crystal family handoff for individual versions and optional overlay masks."
 }
