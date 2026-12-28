@@ -1,0 +1,500 @@
+{
+  "enemy": "Nunes",
+  "cell": [
+    96,
+    96
+  ],
+  "sheet": [
+    384,
+    768
+  ],
+  "pivot": [
+    48,
+    78
+  ],
+  "pivot_type": "foot / hover body baseline; place relative to enemy ground position, then apply engine sway or vertical hover separately",
+  "sampling": "nearest",
+  "alpha": "binary transparent / opaque, no shadow, warning line, particles, icicle or dizzy stars baked in",
+  "facing": "Right-facing action set; use horizontal mirror for left. Standalone S/E/N neutral facings; no vertical-facing action sets. All mirror copies reuse these exact frames.",
+  "state_frames_row_col": {
+    "appear": [
+      [
+        0,
+        0
+      ],
+      [
+        0,
+        1
+      ],
+      [
+        0,
+        2
+      ]
+    ],
+    "hover": [
+      [
+        1,
+        0
+      ],
+      [
+        1,
+        1
+      ],
+      [
+        1,
+        2
+      ],
+      [
+        1,
+        3
+      ]
+    ],
+    "raise_icicle": [
+      [
+        2,
+        0
+      ],
+      [
+        2,
+        1
+      ]
+    ],
+    "throw": [
+      [
+        3,
+        0
+      ],
+      [
+        3,
+        1
+      ]
+    ],
+    "aim_dash": [
+      [
+        4,
+        0
+      ],
+      [
+        4,
+        1
+      ]
+    ],
+    "dash": [
+      [
+        5,
+        0
+      ],
+      [
+        5,
+        1
+      ]
+    ],
+    "dizzy": [
+      [
+        6,
+        0
+      ],
+      [
+        6,
+        1
+      ],
+      [
+        6,
+        2
+      ],
+      [
+        6,
+        3
+      ]
+    ],
+    "flee": [
+      [
+        7,
+        0
+      ],
+      [
+        7,
+        1
+      ],
+      [
+        7,
+        2
+      ]
+    ]
+  },
+  "frames": [
+    {
+      "state": "appear",
+      "row": 0,
+      "col": 0,
+      "bounds": [
+        30,
+        32,
+        66,
+        78
+      ]
+    },
+    {
+      "state": "appear",
+      "row": 0,
+      "col": 1,
+      "bounds": [
+        30,
+        27,
+        67,
+        78
+      ]
+    },
+    {
+      "state": "appear",
+      "row": 0,
+      "col": 2,
+      "bounds": [
+        28,
+        21,
+        66,
+        78
+      ]
+    },
+    {
+      "state": "hover",
+      "row": 1,
+      "col": 0,
+      "bounds": [
+        28,
+        23,
+        64,
+        78
+      ]
+    },
+    {
+      "state": "hover",
+      "row": 1,
+      "col": 1,
+      "bounds": [
+        30,
+        25,
+        66,
+        78
+      ]
+    },
+    {
+      "state": "hover",
+      "row": 1,
+      "col": 2,
+      "bounds": [
+        28,
+        26,
+        65,
+        78
+      ]
+    },
+    {
+      "state": "hover",
+      "row": 1,
+      "col": 3,
+      "bounds": [
+        28,
+        23,
+        65,
+        78
+      ]
+    },
+    {
+      "state": "raise_icicle",
+      "row": 2,
+      "col": 0,
+      "bounds": [
+        26,
+        23,
+        66,
+        78
+      ]
+    },
+    {
+      "state": "raise_icicle",
+      "row": 2,
+      "col": 1,
+      "bounds": [
+        28,
+        23,
+        68,
+        78
+      ]
+    },
+    {
+      "state": "throw",
+      "row": 3,
+      "col": 0,
+      "bounds": [
+        28,
+        23,
+        72,
+        78
+      ]
+    },
+    {
+      "state": "throw",
+      "row": 3,
+      "col": 1,
+      "bounds": [
+        26,
+        23,
+        69,
+        78
+      ]
+    },
+    {
+      "state": "aim_dash",
+      "row": 4,
+      "col": 0,
+      "bounds": [
+        34,
+        24,
+        82,
+        78
+      ]
+    },
+    {
+      "state": "aim_dash",
+      "row": 4,
+      "col": 1,
+      "bounds": [
+        32,
+        29,
+        85,
+        78
+      ]
+    },
+    {
+      "state": "dash",
+      "row": 5,
+      "col": 0,
+      "bounds": [
+        28,
+        30,
+        86,
+        78
+      ]
+    },
+    {
+      "state": "dash",
+      "row": 5,
+      "col": 1,
+      "bounds": [
+        32,
+        31,
+        89,
+        78
+      ]
+    },
+    {
+      "state": "dizzy",
+      "row": 6,
+      "col": 0,
+      "bounds": [
+        28,
+        21,
+        68,
+        78
+      ]
+    },
+    {
+      "state": "dizzy",
+      "row": 6,
+      "col": 1,
+      "bounds": [
+        34,
+        24,
+        79,
+        78
+      ]
+    },
+    {
+      "state": "dizzy",
+      "row": 6,
+      "col": 2,
+      "bounds": [
+        30,
+        22,
+        71,
+        78
+      ]
+    },
+    {
+      "state": "dizzy",
+      "row": 6,
+      "col": 3,
+      "bounds": [
+        32,
+        22,
+        71,
+        78
+      ]
+    },
+    {
+      "state": "flee",
+      "row": 7,
+      "col": 0,
+      "bounds": [
+        30,
+        23,
+        76,
+        78
+      ]
+    },
+    {
+      "state": "flee",
+      "row": 7,
+      "col": 1,
+      "bounds": [
+        28,
+        22,
+        75,
+        78
+      ]
+    },
+    {
+      "state": "flee",
+      "row": 7,
+      "col": 2,
+      "bounds": [
+        30,
+        23,
+        79,
+        78
+      ]
+    }
+  ],
+  "idle_atlas": {
+    "file": "nunes-facings.png",
+    "sheet": [
+      288,
+      96
+    ],
+    "cell": [
+      96,
+      96
+    ],
+    "pivot": [
+      48,
+      78
+    ],
+    "frames": [
+      {
+        "direction": "S",
+        "row": 0,
+        "col": 0,
+        "bounds": [
+          28,
+          21,
+          66,
+          78
+        ]
+      },
+      {
+        "direction": "E",
+        "row": 0,
+        "col": 1,
+        "bounds": [
+          28,
+          23,
+          64,
+          78
+        ]
+      },
+      {
+        "direction": "N",
+        "row": 0,
+        "col": 2,
+        "bounds": [
+          30,
+          23,
+          69,
+          78
+        ]
+      }
+    ]
+  },
+  "portraits": {
+    "file": "nunes-portraits.png",
+    "sheet": [
+      128,
+      128
+    ],
+    "cell": [
+      64,
+      64
+    ],
+    "frames": [
+      {
+        "expression": "calm",
+        "row": 0,
+        "col": 0,
+        "bounds": [
+          7,
+          1,
+          56,
+          63
+        ],
+        "file": "portraits/nunes-calm.png"
+      },
+      {
+        "expression": "smug",
+        "row": 0,
+        "col": 1,
+        "bounds": [
+          7,
+          1,
+          56,
+          63
+        ],
+        "file": "portraits/nunes-smug.png"
+      },
+      {
+        "expression": "angry",
+        "row": 1,
+        "col": 0,
+        "bounds": [
+          6,
+          1,
+          57,
+          63
+        ],
+        "file": "portraits/nunes-angry.png"
+      },
+      {
+        "expression": "surprised",
+        "row": 1,
+        "col": 1,
+        "bounds": [
+          6,
+          1,
+          58,
+          63
+        ],
+        "file": "portraits/nunes-surprised.png"
+      }
+    ]
+  },
+  "engine_state_map": {
+    "appear": "appear",
+    "split": "hover",
+    "ring": "hover",
+    "tell_throw": "raise_icicle; play throw at launch event then return to hover",
+    "tell_dash": "aim_dash (only active dasher); others hover",
+    "dash": "dash (active dasher only); others hover",
+    "dizzy": "dizzy",
+    "flee": "flee"
+  },
+  "suggested_frame_ms": {
+    "hover": 130,
+    "dash": 90,
+    "dizzy": 130,
+    "flee": 100,
+    "appear": "fit to existing appear timer",
+    "raise_icicle": "fit to existing tell timer",
+    "throw": "at emission",
+    "aim_dash": "fit to existing warn timer"
+  }
+}

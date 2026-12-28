@@ -1,12 +1,13 @@
-# Playtest notes: updated December 27, 2026
+# Playtest notes: updated December 28, 2026
 
-New this time: the **[Fire Dungeon](Ceresia-Fire-Dungeon/)**, with all nine rooms, its boss, and the Fayrock roads and the Ice Dungeon inside. Jared has played it and liked the boss fight and the Kilnback fight. The next need is **sprites for it**. [Jump to what's needed](#needed-sprites-for-the-dungeons).
+New this time: the **[Earth Dungeon](Ceresia-Earth-Dungeon/)**, with all nine rooms and its boss, the Giant Tree. It is the newest build of the whole game, with the Fayrock roads and the Ice and Fire Dungeons inside. Jared has played it and is happy with it. The next need is **its sprites**. Put them into this build: [EARTH_SPRITES.md](Ceresia-Earth-Dungeon/EARTH_SPRITES.md) says where each one goes.
 
 Jared tested and approved the other builds. The beach demo's look is still the visual focus.
 
 | Build | What it is | Start it with |
 |---|---|---|
-| **[Fire Dungeon 2](Ceresia-Fire-Dungeon/)** | **Newest.** The Fayrock roads, the Ice Dungeon and the Fire Dungeon in one level | `Play Fire Dungeon.bat` |
+| **[Earth Dungeon 2.3](Ceresia-Earth-Dungeon/)** | **Newest, work from this one.** The Earth Dungeon, plus the roads and the Ice and Fire Dungeons with an extra floor each | `Play Earth Dungeon.bat` |
+| [Fire Dungeon 2](Ceresia-Fire-Dungeon/) | Older. The Fayrock roads, the Ice Dungeon and the Fire Dungeon in one level | `Play Fire Dungeon.bat` |
 | **[Beach Cove 2](Ceresia-Beach-Cove/)** | **The visual focus.** One painted room | `Play Beach Cove.bat` |
 | [Door Rooms 5](Ceresia-Door-Rooms/) | The combined build: door puzzles, carrying and Tilly's workshop | `Play Door Rooms.bat` |
 | [Tilly's Workshop 3](Ceresia-Tilly-Workshop/) | The shop by itself. The same shop is in Door Rooms | `Play Tilly Workshop.bat` |
@@ -16,7 +17,19 @@ Jared tested and approved the other builds. The beach demo's look is still the v
 
 Each folder is its own Godot 4.8 project. You can also open its `project.godot` and press F5.
 
+## The Earth Dungeon
+
+| The doorway to the Heart Amulet | The beetle that guards it |
+|---|---|
+| ![Canopy](Ceresia-Earth-Dungeon/pictures/canopy-doorway.png) | ![Heartwood](Ceresia-Earth-Dungeon/pictures/heartwood-beetle.png) |
+| **The Giant Tree's roots strike** | **The 3-second opening** |
+| ![Roots striking](Ceresia-Earth-Dungeon/pictures/giant-tree-strike.png) | ![Red root open](Ceresia-Earth-Dungeon/pictures/giant-tree-opening.png) |
+
+All of it is placeholder drawing, except the Rose's Thorn picture. [EARTH_DUNGEON_NOTES.md](Ceresia-Earth-Dungeon/EARTH_DUNGEON_NOTES.md) explains the rooms and the "Start at" slider.
+
 ## The Fire Dungeon
+
+These pictures are from Fire Dungeon 2. The Earth Dungeon build has the newer version, with ChatGPT's sprites and an extra floor.
 
 | The fuses | The Kilnback |
 |---|---|
@@ -24,24 +37,20 @@ Each folder is its own Godot 4.8 project. You can also open its `project.godot` 
 | **The Fire Lizard's charge** | **The secret room** |
 | ![Fire Lizard](Ceresia-Fire-Dungeon/pictures/fire-lizard-charge.png) | ![Ash Cache](Ceresia-Fire-Dungeon/pictures/ash-cache.png) |
 
-The enemies, the boss, the rooms and the objects are placeholder drawings. [FIRE_DUNGEON_NOTES.md](Ceresia-Fire-Dungeon/FIRE_DUNGEON_NOTES.md) explains the rooms, the enemies and the choices Claude made. View / F1 has a "Start at" slider that jumps to any room.
+[FIRE_DUNGEON_NOTES.md](Ceresia-Fire-Dungeon/FIRE_DUNGEON_NOTES.md) explains the rooms, the enemies and the choices Claude made. View / F1 has a "Start at" slider that jumps to any room.
 
-**Changes Jared asked for, not in this build yet:**
-
-- Bombs won't come back by themselves. The player will find them by breaking bushes and pots.
-- The lava in the secret room will stay after the Heart Amulet is taken, so the way back has to be crossed too.
-- The Fire Lizard fight may get pictures of Nunes placing magic on the lizard and making it grow.
+**Changes Jared asked for:** bombs now come from breaking pots, and the lava in the secret room stays. Both are in the Earth Dungeon build. Pictures of Nunes making the Fire Lizard grow are still only an idea.
 
 ## Needed: sprites for the dungeons
 
-Jared has the full checklist with sizes and frames. In short, in this order:
+Jared has the full checklist with sizes and frames. In short:
 
-1. **Fire Dungeon enemies:** Cinder Newt and its red version, Kilnback, Fire Lizard
-2. **Fire Dungeon objects:** Fire crystal, vent, raft, brazier, fuses, doors, bomb blast
-3. **Ice Dungeon enemies:** Rime Hopper, Frost Shell, Nunes
-4. **Ice Dungeon objects:** Ice crystal, amulets, ice block, floe, icicle, Flame Arrow
-5. **Fayrock roads:** crow, Pyra and Rime standing, Mallow walking
-6. **New from the playtest:** bushes and pots that break, and the pictures of Nunes and the Fire Lizard
+1. **Earth Dungeon enemies:** Moss Slime, Sporecap, Barkback Beetle, Giant Tree and its roots
+2. **Earth Dungeon objects:** Earth crystal, falling leaf, leaf raft, root knots, flower buds, rose bush, stumps, root arches, the entrance
+3. **Fayrock roads:** crow, Pyra and Rime standing, Mallow walking
+4. **Small things in every dungeon:** bushes and pots that break
+
+The Fire and Ice Dungeon enemies and objects from ChatGPT are already in the Earth Dungeon build.
 
 Original designs only. A still picture of each enemy first is enough for Jared to approve the look.
 
@@ -107,7 +116,7 @@ Each game's own notes list its controls, and which details are Claude's guesses:
 - **Carrying:** X lifts. X then throws while moving, or sets down while standing still.
 - **Tilly:** she moves, talks and reacts to purchases. Finding an amulet asks whether Dani or Angela gets it.
 - **Weapon upgrades:** +1 and +2 also raise charged strikes.
-- **Enemies:** all 33 from PR 5 are in as data. Built and playable so far: slime, crow, Rime Hopper, Frost Shell, Cinder Newt, Kilnback, and the bosses Nunes and the Fire Lizard.
+- **Enemies:** all 33 from PR 5 are in as data. Built and playable so far: slime, crow, Rime Hopper, Frost Shell, Great Frost Shell, Cinder Newt, Ember Moth, Kilnback, Moss Slime, Sporecap, Barkback Beetle, and the bosses Nunes, the Fire Lizard and the Giant Tree.
 
 ## Still open
 
@@ -118,4 +127,4 @@ Each game's own notes list its controls, and which details are Claude's guesses:
 
 ## Checks
 
-Automatic checks on these copies, in Godot 4.8: Beach Cove 33 of 33, Door Rooms 127 of 127, Tilly's Workshop 56 of 56, Shatter Shot 53 of 53, Inferno Puzzle 48 of 48, and Carriage Ride with no failures. The Fire Dungeon build: 243 for the Fire Dungeon and all of them for the Ice Dungeon and the roads. They don't judge looks, fights or controller feel.
+Automatic checks on these copies, in Godot 4.8: Beach Cove 33 of 33, Door Rooms 127 of 127, Tilly's Workshop 56 of 56, Shatter Shot 53 of 53, Inferno Puzzle 48 of 48, and Carriage Ride with no failures. The Fire Dungeon build: 243 for the Fire Dungeon and all of them for the Ice Dungeon and the roads. The Earth Dungeon build passes its own checks and those of the Fire and Ice Dungeons and the roads. They don't judge looks, fights or controller feel.

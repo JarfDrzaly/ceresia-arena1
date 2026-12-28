@@ -1,0 +1,834 @@
+{
+  "_notes": [
+    "All talk in the game lives in this file.",
+    "portraits: id -> placeholder letter and color. A real picture at res://art/portraits/<id>.png replaces the placeholder automatically.",
+    "npcs: who stands in the arena, where, what colors, and which conversation they start.",
+    "conversations: 'lines' is what everyone hears. 'by_lead' can hold other lines for when 'dani' or 'angela' is in front; if it has none for the lead, 'lines' is used.",
+    "Each line: speaker (name tag), portrait (an id from portraits, or null for no portrait), text."
+  ],
+  "portraits": {
+    "P": {
+      "letter": "P",
+      "color": "#5b6ee1"
+    },
+    "D": {
+      "letter": "D",
+      "color": "#e8a83a"
+    },
+    "A": {
+      "letter": "A",
+      "color": "#c9302c"
+    },
+    "T": {
+      "letter": "T",
+      "color": "#e07a9a"
+    },
+    "M": {
+      "letter": "M",
+      "color": "#8a9470"
+    },
+    "S1": {
+      "letter": "P",
+      "color": "#c0643c"
+    },
+    "S2": {
+      "letter": "R",
+      "color": "#5fa8c8"
+    }
+  },
+  "npcs": [
+    {
+      "id": "pnpc",
+      "name": "PNPC",
+      "at": [
+        96,
+        170
+      ],
+      "color": "#5b6ee1",
+      "hair": "#4a3426",
+      "talk": "pnpc_test"
+    },
+    {
+      "id": "rnpc",
+      "name": "RNPC",
+      "at": [
+        96,
+        252
+      ],
+      "color": "#2bb59a",
+      "hair": "#8d92a8",
+      "talk": "rnpc_test"
+    },
+    {
+      "id": "tilly",
+      "name": "Tilly",
+      "at": [
+        560,
+        80
+      ],
+      "color": "#e07a9a",
+      "hair": "#6b3fa0",
+      "talk": "tilly_hello"
+    }
+  ],
+  "conversations": {
+    "pnpc_test": {
+      "lines": [
+        {
+          "speaker": "PNPC",
+          "portrait": "P",
+          "text": "this is a test."
+        },
+        {
+          "speaker": "Dani",
+          "portrait": "D",
+          "text": "test you say?"
+        },
+        {
+          "speaker": "Angela",
+          "portrait": "A",
+          "text": "what are you talking about"
+        }
+      ],
+      "by_lead": {}
+    },
+    "rnpc_test": {
+      "lines": [
+        {
+          "speaker": "RNPC",
+          "portrait": null,
+          "text": "I don't have a portrait."
+        },
+        {
+          "speaker": "Dani",
+          "portrait": "D",
+          "text": "good because you're not an key character."
+        },
+        {
+          "speaker": "Angela",
+          "portrait": "A",
+          "text": "that's odd coming from you especially Dani."
+        }
+      ],
+      "by_lead": {}
+    },
+    "tilly_hello": {
+      "lines": [
+        {
+          "speaker": "Tilly",
+          "portrait": "T",
+          "text": "Hi I’ll have a place that you will stop by later."
+        }
+      ],
+      "by_lead": {}
+    },
+    "mallow_task": {
+      "lines": [
+        {
+          "speaker": "Mallow",
+          "portrait": "M",
+          "text": "So you two are the ones asking about the crystals. I'm Mallow, elder of the war hall."
+        },
+        {
+          "speaker": "Mallow",
+          "portrait": "M",
+          "text": "There are two dungeons past the flowers. Ice lies under the white peak, and Fire under the red cliffs."
+        },
+        {
+          "speaker": "Dani",
+          "portrait": "D_determined",
+          "text": "Fire and Ice. Which one do we do first?"
+        },
+        {
+          "speaker": "Mallow",
+          "portrait": "M",
+          "text": "Whichever you like. Both doors are blocked, but Pyra and Rime at the fork know the way in. If they stop arguing."
+        },
+        {
+          "speaker": "Mallow",
+          "portrait": "M",
+          "text": "The road splits there. The Fire side is short. The Ice side has flowers, platforms and crows."
+        },
+        {
+          "speaker": "Mallow",
+          "portrait": "M",
+          "text": "A crow circles you, then calls. Its shadow shows the way it will swoop. Step aside, jump it, or hit it."
+        }
+      ]
+    },
+    "mallow_again": {
+      "lines": [
+        {
+          "speaker": "Mallow",
+          "portrait": "M",
+          "text": "Fire and Ice, in any order. Cross the flowers west of here, and look for Pyra and Rime at the fork."
+        }
+      ]
+    },
+    "road_neighbor": {
+      "lines": [
+        {
+          "speaker": "Townsperson",
+          "portrait": null,
+          "text": "Fayrock is right across the gap, but the bridge is tied up on the other side. The flower road goes around."
+        },
+        {
+          "speaker": "Townsperson",
+          "portrait": null,
+          "text": "The big flowers never close, so you can rest on them."
+        }
+      ]
+    },
+    "bridge_neighbor": {
+      "lines": [
+        {
+          "speaker": "Townsperson",
+          "portrait": null,
+          "text": "You came by the flowers? Then the bridge is yours to use now."
+        }
+      ]
+    },
+    "town_neighbor": {
+      "lines": [
+        {
+          "speaker": "Townsperson",
+          "portrait": null,
+          "text": "Welcome to Fayrock! It's quiet here, and we like it that way. The inn has the softest beds in the valley."
+        },
+        {
+          "speaker": "Townsperson",
+          "portrait": null,
+          "text": "Old Mallow is by the war hall. He has been waiting for someone brave."
+        }
+      ]
+    },
+    "road_sign": {
+      "lines": [
+        {
+          "speaker": "Sign",
+          "portrait": null,
+          "text": "Fayrock, by the flower road. Pink flowers close on a beat. Platforms wait at each end, so take your time."
+        }
+      ]
+    },
+    "flower_sign": {
+      "lines": [
+        {
+          "speaker": "Sign",
+          "portrait": null,
+          "text": "Pink flowers open and close on a beat. When one trembles, it is about to curl up."
+        },
+        {
+          "speaker": "Sign",
+          "portrait": null,
+          "text": "Yellow flowers wait for you. Land on one and it curls up a second later, so keep moving."
+        }
+      ]
+    },
+    "valley_sign": {
+      "lines": [
+        {
+          "speaker": "Sign",
+          "portrait": null,
+          "text": "Valley Fork is up ahead. Mirror Lake is to the south."
+        }
+      ]
+    },
+    "fork_sign": {
+      "lines": [
+        {
+          "speaker": "Sign",
+          "portrait": null,
+          "text": "East, then north: the Ice Dungeon. A hard road."
+        },
+        {
+          "speaker": "Sign",
+          "portrait": null,
+          "text": "South: the camp, then the Fire Dungeon. A short road. Mind the steam."
+        }
+      ]
+    },
+    "frost_sign": {
+      "lines": [
+        {
+          "speaker": "Sign",
+          "portrait": null,
+          "text": "Frost Hollow. The Ice Dungeon is to the west, behind a wall of ice. Only Inferno melts it."
+        }
+      ]
+    },
+    "gate_sign": {
+      "lines": [
+        {
+          "speaker": "Sign",
+          "portrait": null,
+          "text": "Snow gate. Pull the lever to clear the way south. It's the easy road back to the fork."
+        }
+      ]
+    },
+    "camp_sign": {
+      "lines": [
+        {
+          "speaker": "Sign",
+          "portrait": null,
+          "text": "Ember Rise is to the south. A wall of flame blocks the Fire Dungeon. Only Shatter Shot breaks it."
+        },
+        {
+          "speaker": "Sign",
+          "portrait": null,
+          "text": "Snow gate to the north, cleared from the other side."
+        }
+      ]
+    },
+    "ember_sign": {
+      "lines": [
+        {
+          "speaker": "Sign",
+          "portrait": null,
+          "text": "The Fire Dungeon is up the slope, behind a wall of flame."
+        }
+      ]
+    },
+    "ice_sign": {
+      "lines": [
+        {
+          "speaker": "Sign",
+          "portrait": null,
+          "text": "Frozen Gate. The moat is freezing, so don't stand in it for long. The north door is sealed by magic. The way on is west."
+        }
+      ]
+    },
+    "fire_sign": {
+      "lines": [
+        {
+          "speaker": "Sign",
+          "portrait": null,
+          "text": "Ember Gate. The lava burns, so jump it. Some walls here are thinner than they look. The way on is east."
+        }
+      ]
+    },
+    "fork_scene": {
+      "lines": [
+        {
+          "speaker": "Pyra",
+          "portrait": "S1_determined",
+          "text": "Ice first. I melt it, we go home."
+        },
+        {
+          "speaker": "Rime",
+          "portrait": "S2",
+          "text": "Fire first. I put it out, we go home."
+        },
+        {
+          "speaker": "Pyra",
+          "portrait": "S1_surprised",
+          "text": "You couldn't put out a candle!"
+        },
+        {
+          "speaker": "Rime",
+          "portrait": "S2_happy",
+          "text": "I put out your hair last week."
+        },
+        {
+          "speaker": "Dani",
+          "portrait": "D_surprised",
+          "text": "Um, excuse us. We're just passing by."
+        },
+        {
+          "speaker": "Pyra",
+          "portrait": "S1_happy",
+          "text": "Perfect timing! Which one's first? Ice, right?"
+        },
+        {
+          "speaker": "Rime",
+          "portrait": "S2_determined",
+          "text": "Think carefully. It's Fire."
+        },
+        {
+          "speaker": "Angela",
+          "portrait": "A_determined",
+          "text": "Neither. I have never heard a sillier argument."
+        },
+        {
+          "speaker": "Pyra",
+          "portrait": "S1_determined",
+          "text": "Silly?! That's it. You with the sword! You're playing me at Inferno!"
+        },
+        {
+          "speaker": "Rime",
+          "portrait": "S2_determined",
+          "text": "And the princess plays me at Shatter Shot. Unless she's scared."
+        },
+        {
+          "speaker": "Angela",
+          "portrait": "A_surprised",
+          "text": "Scared? Of you?"
+        },
+        {
+          "speaker": "Dani",
+          "portrait": "D_worried",
+          "text": "How did this become our fight?"
+        }
+      ]
+    },
+    "pyra_dare": {
+      "lines": [
+        {
+          "speaker": "Pyra",
+          "portrait": "S1_determined",
+          "text": "Beat me and I'll teach you Inferno. It melts anything, even the wall of ice at the Ice Dungeon."
+        },
+        {
+          "speaker": "Pyra",
+          "portrait": "S1_happy",
+          "text": "Touch three or more of the same shape to clear them. First to 100 points wins!"
+        }
+      ]
+    },
+    "rime_dare": {
+      "lines": [
+        {
+          "speaker": "Rime",
+          "portrait": "S2_determined",
+          "text": "Beat me and I'll teach you Shatter Shot. It cracks anything, even the wall of flame at the Fire Dungeon."
+        },
+        {
+          "speaker": "Rime",
+          "portrait": "S2",
+          "text": "Tilt the board and roll every orb into a hole. Too fast and they skip right over. Best of three."
+        }
+      ]
+    },
+    "pyra_teases": {
+      "lines": [
+        {
+          "speaker": "Pyra",
+          "portrait": "S1_happy",
+          "text": "Ha! I win! Rime, did you see that?"
+        },
+        {
+          "speaker": "Rime",
+          "portrait": "S2",
+          "text": "I saw. You've told me four times."
+        },
+        {
+          "speaker": "Pyra",
+          "portrait": "S1_determined",
+          "text": "Go again?"
+        }
+      ]
+    },
+    "rime_teases": {
+      "lines": [
+        {
+          "speaker": "Rime",
+          "portrait": "S2_happy",
+          "text": "All mine are in. Were yours stuck?"
+        },
+        {
+          "speaker": "Angela",
+          "portrait": "A_worried",
+          "text": "The board was crooked."
+        },
+        {
+          "speaker": "Rime",
+          "portrait": "S2",
+          "text": "It's the same board. Go again?"
+        }
+      ]
+    },
+    "pyra_eases": {
+      "lines": [
+        {
+          "speaker": "Pyra",
+          "portrait": "S1_happy",
+          "text": "I win again! Phew, my arms are getting tired."
+        },
+        {
+          "speaker": "Pyra",
+          "portrait": "S1",
+          "text": "One more? I might even go easy on you."
+        }
+      ]
+    },
+    "rime_eases": {
+      "lines": [
+        {
+          "speaker": "Rime",
+          "portrait": "S2_happy",
+          "text": "In they go again. My wrists are getting stiff, though."
+        },
+        {
+          "speaker": "Rime",
+          "portrait": "S2",
+          "text": "One more? I'll try to stay awake."
+        }
+      ]
+    },
+    "pyra_learned": {
+      "lines": [
+        {
+          "speaker": "",
+          "portrait": null,
+          "text": "Dani learned Inferno! It melts walls of ice. Press B to cast it."
+        }
+      ]
+    },
+    "rime_learned": {
+      "lines": [
+        {
+          "speaker": "",
+          "portrait": null,
+          "text": "Angela learned Shatter Shot! It breaks walls of flame. Press B to cast it."
+        }
+      ]
+    },
+    "pyra_beaten_first": {
+      "lines": [
+        {
+          "speaker": "Pyra",
+          "portrait": "S1_worried",
+          "text": "Fine. I wasn't trying."
+        },
+        {
+          "speaker": "Rime",
+          "portrait": "S2_happy",
+          "text": "She was trying so hard."
+        },
+        {
+          "speaker": "Pyra",
+          "portrait": "S1_determined",
+          "text": "I was NOT! Go on, take the Ice Dungeon. See if I care."
+        }
+      ]
+    },
+    "rime_beaten_first": {
+      "lines": [
+        {
+          "speaker": "Rime",
+          "portrait": "S2_worried",
+          "text": "Fine. I wasn't trying."
+        },
+        {
+          "speaker": "Pyra",
+          "portrait": "S1_happy",
+          "text": "He was trying so hard."
+        },
+        {
+          "speaker": "Rime",
+          "portrait": "S2_determined",
+          "text": "I was not. Go on, take the Fire Dungeon. See if I care."
+        }
+      ]
+    },
+    "pyra_beaten_second": {
+      "lines": [
+        {
+          "speaker": "Pyra",
+          "portrait": "S1_worried",
+          "text": "Fine. I wasn't trying."
+        },
+        {
+          "speaker": "Rime",
+          "portrait": "S2_happy",
+          "text": "Funny. That's what I said."
+        },
+        {
+          "speaker": "Pyra",
+          "portrait": "S1_determined",
+          "text": "Well, I meant it! Go on, take the Ice Dungeon. See if I care."
+        }
+      ]
+    },
+    "rime_beaten_second": {
+      "lines": [
+        {
+          "speaker": "Rime",
+          "portrait": "S2_worried",
+          "text": "Fine. I wasn't trying."
+        },
+        {
+          "speaker": "Pyra",
+          "portrait": "S1_happy",
+          "text": "Funny. That's what I said."
+        },
+        {
+          "speaker": "Rime",
+          "portrait": "S2_determined",
+          "text": "I meant it, though. Go on, take the Fire Dungeon. See if I care."
+        }
+      ]
+    },
+    "pyra_after": {
+      "lines": [
+        {
+          "speaker": "Pyra",
+          "portrait": "S1_determined",
+          "text": "Still here? The wall of ice won't melt itself. And I wasn't trying."
+        }
+      ]
+    },
+    "rime_after": {
+      "lines": [
+        {
+          "speaker": "Rime",
+          "portrait": "S2",
+          "text": "The wall of flame is south, past our camp. I wasn't trying, by the way."
+        }
+      ]
+    },
+    "wager_scene": {
+      "lines": [
+        {
+          "speaker": "Rime",
+          "portrait": "S2",
+          "text": "Both dungeons. So it didn't matter which one came first."
+        },
+        {
+          "speaker": "Pyra",
+          "portrait": "S1_determined",
+          "text": "It mattered to ME!"
+        },
+        {
+          "speaker": "Dani",
+          "portrait": "D_happy",
+          "text": "You could always call it a tie?"
+        },
+        {
+          "speaker": "Pyra",
+          "portrait": "S1_happy",
+          "text": "Or a rematch! We found a crown piece each. Your crystals against our crown pieces."
+        },
+        {
+          "speaker": "Angela",
+          "portrait": "A_surprised",
+          "text": "You want to bet for the crystals?"
+        },
+        {
+          "speaker": "Rime",
+          "portrait": "S2_happy",
+          "text": "Unless you're scared."
+        }
+      ]
+    },
+    "pyra_wager": {
+      "lines": [
+        {
+          "speaker": "Pyra",
+          "portrait": "S1_determined",
+          "text": "My rules this time. Last until 300 points. It only gets faster, and I'll be throwing junk the whole time!"
+        }
+      ]
+    },
+    "rime_wager": {
+      "lines": [
+        {
+          "speaker": "Rime",
+          "portrait": "S2_determined",
+          "text": "No race this time. Two boards, and 45 seconds for both of them."
+        }
+      ]
+    },
+    "pyra_gloats": {
+      "lines": [
+        {
+          "speaker": "Pyra",
+          "portrait": "S1_happy",
+          "text": "Ha! I win! I win! Keep your crystal. I want to win it again."
+        },
+        {
+          "speaker": "Pyra",
+          "portrait": "S1_determined",
+          "text": "Another go?"
+        }
+      ]
+    },
+    "rime_gloats": {
+      "lines": [
+        {
+          "speaker": "Rime",
+          "portrait": "S2_happy",
+          "text": "Time! Keep the crystal. It's more fun to win it twice."
+        },
+        {
+          "speaker": "Rime",
+          "portrait": "S2",
+          "text": "Another go?"
+        }
+      ]
+    },
+    "pyra_pays": {
+      "lines": [
+        {
+          "speaker": "Pyra",
+          "portrait": "S1_surprised",
+          "text": "Nobody lasts that long. Nobody!"
+        },
+        {
+          "speaker": "Rime",
+          "portrait": "S2_happy",
+          "text": "Somebody just did. Pay up."
+        },
+        {
+          "speaker": "Pyra",
+          "portrait": "S1_worried",
+          "text": "Fine. I never liked that crown piece."
+        }
+      ]
+    },
+    "rime_pays": {
+      "lines": [
+        {
+          "speaker": "Rime",
+          "portrait": "S2_surprised",
+          "text": "Both boards? With time to spare?"
+        },
+        {
+          "speaker": "Pyra",
+          "portrait": "S1_happy",
+          "text": "A bet's a bet. Pay up!"
+        },
+        {
+          "speaker": "Rime",
+          "portrait": "S2_worried",
+          "text": "Fine. I never liked that crown piece."
+        }
+      ]
+    },
+    "pyra_done": {
+      "lines": [
+        {
+          "speaker": "Pyra",
+          "portrait": "S1_determined",
+          "text": "No more bets! I'm all out of crown pieces."
+        }
+      ]
+    },
+    "rime_done": {
+      "lines": [
+        {
+          "speaker": "Rime",
+          "portrait": "S2",
+          "text": "I have nothing left to bet. Don't tell Pyra I said that."
+        }
+      ]
+    },
+    "nunes_beaten": {
+      "lines": [
+        {
+          "speaker": "",
+          "portrait": null,
+          "text": "Every copy bursts at once. The real Nunes slides off into the snow and is gone. Something shines at the far end of the court."
+        }
+      ]
+    },
+    "ice_crystal": {
+      "lines": [
+        {
+          "speaker": "",
+          "portrait": null,
+          "text": "Dani and Angela got the Ice crystal!"
+        }
+      ]
+    },
+    "fuse_sign": {
+      "lines": [
+        {
+          "speaker": "Sign",
+          "portrait": null,
+          "text": "Fuse Room. Two sparks, one door. It opens only if they arrive together. A fuse catches at its powder, nowhere else."
+        }
+      ]
+    },
+    "pillar_sign": {
+      "lines": [
+        {
+          "speaker": "Sign",
+          "portrait": null,
+          "text": "Toppling Stair. These old pillars lean away from a blast. Mind which side you stand on."
+        }
+      ]
+    },
+    "earth_sign": {
+      "lines": [
+        {
+          "speaker": "Sign",
+          "portrait": null,
+          "text": "Heart of the Rootbound Grove. The leaves inside hold you for one breath, then they let go."
+        }
+      ]
+    },
+    "grove_sign": {
+      "lines": [
+        {
+          "speaker": "Sign",
+          "portrait": null,
+          "text": "West to Picea. Closed until the roots let go."
+        }
+      ]
+    },
+    "tree_beaten": {
+      "lines": [
+        {
+          "speaker": "",
+          "portrait": null,
+          "text": "The Giant Tree lets out a long, slow creak. Its red root crumbles, and something green rolls out from under it."
+        }
+      ]
+    },
+    "earth_crystal": {
+      "lines": [
+        {
+          "speaker": "",
+          "portrait": null,
+          "text": "Dani and Angela got the Earth crystal!"
+        }
+      ]
+    },
+    "thorn_learned": {
+      "lines": [
+        {
+          "speaker": "",
+          "portrait": null,
+          "text": "Angela learned Rose's Thorn! Press B to raise a ring of thorns. It hurts enemies all around and cuts through tangled roots."
+        }
+      ]
+    },
+    "lizard_beaten": {
+      "lines": [
+        {
+          "speaker": "",
+          "portrait": null,
+          "text": "The Fire Lizard coughs, and coughs again. Something bright rolls out of its mouth. Embarrassed, it hurries off over the ledge."
+        }
+      ]
+    },
+    "fire_crystal": {
+      "lines": [
+        {
+          "speaker": "",
+          "portrait": null,
+          "text": "Dani and Angela got the Fire crystal!"
+        }
+      ]
+    },
+    "bombs_learned": {
+      "lines": [
+        {
+          "speaker": "",
+          "portrait": null,
+          "text": "You found the Popstone Bombs! Press RT to set one down, then step back. They break cracked walls, and there is one just west of here."
+        }
+      ]
+    },
+    "arrows_learned": {
+      "lines": [
+        {
+          "speaker": "",
+          "portrait": null,
+          "text": "Dani found the Flame Arrows! They fly at enemies, and they light torches from far away. Press B to shoot, or hold it for three."
+        }
+      ]
+    }
+  }
+}
