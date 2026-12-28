@@ -1,0 +1,628 @@
+{
+  "character": "Bandit Clubber",
+  "image": "bandit-clubber.png",
+  "cell_px": [
+    96,
+    96
+  ],
+  "atlas_px": [
+    384,
+    864
+  ],
+  "pivot_xy": [
+    48,
+    78
+  ],
+  "recommended_scale": 0.6666666666666666,
+  "nearest_filter": true,
+  "frames_per_row": 4,
+  "directions": [
+    "E",
+    "W",
+    "S",
+    "N"
+  ],
+  "authentic_west": true,
+  "patch": "Anatomical right; visible on E near-side eye and front S on screen-left. W near eye uncovered. No runtime mirroring.",
+  "rows": [],
+  "animation_clips": [
+    {
+      "action": "stand",
+      "facing": "E",
+      "loop": true,
+      "frames": [
+        {
+          "cell": [
+            0,
+            0
+          ],
+          "bounds_xywh": [
+            16,
+            9,
+            59,
+            69
+          ],
+          "scale_adjusted_to_fit_weapon": false,
+          "duration_ms": 170
+        },
+        {
+          "cell": [
+            1,
+            0
+          ],
+          "bounds_xywh": [
+            15,
+            9,
+            59,
+            69
+          ],
+          "scale_adjusted_to_fit_weapon": false,
+          "duration_ms": 190
+        }
+      ]
+    },
+    {
+      "action": "walk",
+      "facing": "E",
+      "loop": true,
+      "frames": [
+        {
+          "cell": [
+            2,
+            0
+          ],
+          "bounds_xywh": [
+            13,
+            9,
+            59,
+            69
+          ],
+          "scale_adjusted_to_fit_weapon": false,
+          "duration_ms": 165
+        },
+        {
+          "cell": [
+            3,
+            0
+          ],
+          "bounds_xywh": [
+            17,
+            10,
+            59,
+            68
+          ],
+          "scale_adjusted_to_fit_weapon": false,
+          "duration_ms": 140
+        },
+        {
+          "cell": [
+            0,
+            1
+          ],
+          "bounds_xywh": [
+            14,
+            9,
+            57,
+            69
+          ],
+          "scale_adjusted_to_fit_weapon": false,
+          "duration_ms": 165
+        },
+        {
+          "cell": [
+            1,
+            1
+          ],
+          "bounds_xywh": [
+            16,
+            9,
+            58,
+            69
+          ],
+          "scale_adjusted_to_fit_weapon": false,
+          "duration_ms": 140
+        }
+      ]
+    },
+    {
+      "action": "raised_warning",
+      "facing": "E",
+      "loop": false,
+      "frames": [
+        {
+          "cell": [
+            2,
+            1
+          ],
+          "bounds_xywh": [
+            18,
+            9,
+            64,
+            69
+          ],
+          "scale_adjusted_to_fit_weapon": false,
+          "duration_ms": 230
+        },
+        {
+          "cell": [
+            3,
+            1
+          ],
+          "bounds_xywh": [
+            17,
+            6,
+            54,
+            72
+          ],
+          "scale_adjusted_to_fit_weapon": false,
+          "duration_ms": 320
+        }
+      ]
+    },
+    {
+      "action": "wide_swing",
+      "facing": "E",
+      "loop": false,
+      "frames": [
+        {
+          "cell": [
+            0,
+            2
+          ],
+          "bounds_xywh": [
+            8,
+            14,
+            62,
+            64
+          ],
+          "scale_adjusted_to_fit_weapon": false,
+          "duration_ms": 85
+        },
+        {
+          "cell": [
+            1,
+            2
+          ],
+          "bounds_xywh": [
+            25,
+            21,
+            69,
+            57
+          ],
+          "scale_adjusted_to_fit_weapon": true,
+          "duration_ms": 95
+        },
+        {
+          "cell": [
+            2,
+            2
+          ],
+          "bounds_xywh": [
+            15,
+            17,
+            67,
+            61
+          ],
+          "scale_adjusted_to_fit_weapon": false,
+          "duration_ms": 150
+        }
+      ]
+    },
+    {
+      "action": "club_ground_rest",
+      "facing": "E",
+      "loop": true,
+      "frames": [
+        {
+          "cell": [
+            3,
+            2
+          ],
+          "bounds_xywh": [
+            13,
+            15,
+            56,
+            63
+          ],
+          "scale_adjusted_to_fit_weapon": false,
+          "duration_ms": 260
+        },
+        {
+          "cell": [
+            0,
+            3
+          ],
+          "bounds_xywh": [
+            16,
+            13,
+            52,
+            65
+          ],
+          "scale_adjusted_to_fit_weapon": false,
+          "duration_ms": 300
+        }
+      ]
+    },
+    {
+      "action": "beaten",
+      "facing": "E",
+      "loop": false,
+      "frames": [
+        {
+          "cell": [
+            1,
+            3
+          ],
+          "bounds_xywh": [
+            19,
+            13,
+            53,
+            65
+          ],
+          "scale_adjusted_to_fit_weapon": false,
+          "duration_ms": 145
+        },
+        {
+          "cell": [
+            2,
+            3
+          ],
+          "bounds_xywh": [
+            20,
+            21,
+            55,
+            57
+          ],
+          "scale_adjusted_to_fit_weapon": false,
+          "duration_ms": 170
+        },
+        {
+          "cell": [
+            3,
+            3
+          ],
+          "bounds_xywh": [
+            11,
+            21,
+            65,
+            57
+          ],
+          "scale_adjusted_to_fit_weapon": false,
+          "duration_ms": 400
+        }
+      ]
+    },
+    {
+      "action": "stand",
+      "facing": "W",
+      "loop": true,
+      "frames": [
+        {
+          "cell": [
+            0,
+            4
+          ],
+          "bounds_xywh": [
+            19,
+            9,
+            59,
+            69
+          ],
+          "scale_adjusted_to_fit_weapon": false,
+          "duration_ms": 170
+        },
+        {
+          "cell": [
+            1,
+            4
+          ],
+          "bounds_xywh": [
+            18,
+            9,
+            59,
+            69
+          ],
+          "scale_adjusted_to_fit_weapon": false,
+          "duration_ms": 190
+        }
+      ]
+    },
+    {
+      "action": "walk",
+      "facing": "W",
+      "loop": true,
+      "frames": [
+        {
+          "cell": [
+            2,
+            4
+          ],
+          "bounds_xywh": [
+            20,
+            10,
+            58,
+            68
+          ],
+          "scale_adjusted_to_fit_weapon": false,
+          "duration_ms": 165
+        },
+        {
+          "cell": [
+            3,
+            4
+          ],
+          "bounds_xywh": [
+            18,
+            12,
+            58,
+            66
+          ],
+          "scale_adjusted_to_fit_weapon": false,
+          "duration_ms": 140
+        },
+        {
+          "cell": [
+            0,
+            5
+          ],
+          "bounds_xywh": [
+            19,
+            14,
+            59,
+            64
+          ],
+          "scale_adjusted_to_fit_weapon": false,
+          "duration_ms": 165
+        },
+        {
+          "cell": [
+            1,
+            5
+          ],
+          "bounds_xywh": [
+            15,
+            14,
+            58,
+            64
+          ],
+          "scale_adjusted_to_fit_weapon": false,
+          "duration_ms": 140
+        }
+      ]
+    },
+    {
+      "action": "raised_warning",
+      "facing": "W",
+      "loop": false,
+      "frames": [
+        {
+          "cell": [
+            2,
+            5
+          ],
+          "bounds_xywh": [
+            14,
+            12,
+            63,
+            66
+          ],
+          "scale_adjusted_to_fit_weapon": false,
+          "duration_ms": 230
+        },
+        {
+          "cell": [
+            3,
+            5
+          ],
+          "bounds_xywh": [
+            23,
+            10,
+            57,
+            68
+          ],
+          "scale_adjusted_to_fit_weapon": false,
+          "duration_ms": 320
+        }
+      ]
+    },
+    {
+      "action": "wide_swing",
+      "facing": "W",
+      "loop": false,
+      "frames": [
+        {
+          "cell": [
+            0,
+            6
+          ],
+          "bounds_xywh": [
+            24,
+            9,
+            56,
+            69
+          ],
+          "scale_adjusted_to_fit_weapon": false,
+          "duration_ms": 85
+        },
+        {
+          "cell": [
+            1,
+            6
+          ],
+          "bounds_xywh": [
+            2,
+            26,
+            68,
+            52
+          ],
+          "scale_adjusted_to_fit_weapon": true,
+          "duration_ms": 95
+        },
+        {
+          "cell": [
+            2,
+            6
+          ],
+          "bounds_xywh": [
+            11,
+            15,
+            74,
+            63
+          ],
+          "scale_adjusted_to_fit_weapon": false,
+          "duration_ms": 150
+        }
+      ]
+    },
+    {
+      "action": "club_ground_rest",
+      "facing": "W",
+      "loop": true,
+      "frames": [
+        {
+          "cell": [
+            3,
+            6
+          ],
+          "bounds_xywh": [
+            28,
+            14,
+            48,
+            64
+          ],
+          "scale_adjusted_to_fit_weapon": false,
+          "duration_ms": 260
+        },
+        {
+          "cell": [
+            0,
+            7
+          ],
+          "bounds_xywh": [
+            26,
+            13,
+            49,
+            65
+          ],
+          "scale_adjusted_to_fit_weapon": false,
+          "duration_ms": 300
+        }
+      ]
+    },
+    {
+      "action": "beaten",
+      "facing": "W",
+      "loop": false,
+      "frames": [
+        {
+          "cell": [
+            1,
+            7
+          ],
+          "bounds_xywh": [
+            22,
+            13,
+            53,
+            65
+          ],
+          "scale_adjusted_to_fit_weapon": false,
+          "duration_ms": 145
+        },
+        {
+          "cell": [
+            2,
+            7
+          ],
+          "bounds_xywh": [
+            20,
+            21,
+            56,
+            57
+          ],
+          "scale_adjusted_to_fit_weapon": false,
+          "duration_ms": 170
+        },
+        {
+          "cell": [
+            3,
+            7
+          ],
+          "bounds_xywh": [
+            16,
+            26,
+            67,
+            52
+          ],
+          "scale_adjusted_to_fit_weapon": false,
+          "duration_ms": 400
+        }
+      ]
+    },
+    {
+      "action": "stand",
+      "facing": "S",
+      "loop": false,
+      "frames": [
+        {
+          "cell": [
+            0,
+            8
+          ],
+          "bounds_xywh": [
+            20,
+            9,
+            54,
+            69
+          ],
+          "scale_adjusted_to_fit_weapon": false,
+          "duration_ms": 200
+        }
+      ]
+    },
+    {
+      "action": "stand",
+      "facing": "N",
+      "loop": false,
+      "frames": [
+        {
+          "cell": [
+            1,
+            8
+          ],
+          "bounds_xywh": [
+            22,
+            9,
+            55,
+            69
+          ],
+          "scale_adjusted_to_fit_weapon": false,
+          "duration_ms": 200
+        }
+      ]
+    }
+  ],
+  "bounds_format": "[x,y,width,height] exact alpha>0 in cell local; row/column zero-based",
+  "note": "Only two cardinal stand stills. E and W action blocks independently drawn and oriented to anatomically correct patch side. Two empty cells in final row are padding, not animation. Club included; warning graphics, ground shadow and particle effects separate.",
+  "used_cells": 34,
+  "alpha_bounds": {
+    "width_px": [
+      48,
+      74
+    ],
+    "height_px": [
+      52,
+      72
+    ]
+  },
+  "padding_cells": [
+    [
+      2,
+      8
+    ],
+    [
+      3,
+      8
+    ]
+  ],
+  "directional_source": "E and W independently authored action sets, oriented using per-cell horizontal reflection around the x=48 ground anchor; they are not a single mirrored pair. S/N remain unchanged."
+}
