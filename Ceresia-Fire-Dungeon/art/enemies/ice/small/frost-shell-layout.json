@@ -1,0 +1,267 @@
+{
+  "sheet": [
+    256,
+    192
+  ],
+  "cell": [
+    64,
+    64
+  ],
+  "pivot": [
+    32,
+    60
+  ],
+  "sampling": "nearest",
+  "alpha": "binary transparent, no floor shadows, no effects",
+  "facing": "East action poses; mirror east for west. South and north static views supplied in final row.",
+  "frame_count": 12,
+  "frames": [
+    {
+      "row": 0,
+      "column": 0,
+      "state": "Closed",
+      "visible_bounds": [
+        12,
+        24,
+        52,
+        60
+      ],
+      "visible_size": [
+        40,
+        36
+      ]
+    },
+    {
+      "row": 0,
+      "column": 1,
+      "state": "Tremble",
+      "visible_bounds": [
+        12,
+        25,
+        52,
+        60
+      ],
+      "visible_size": [
+        40,
+        35
+      ]
+    },
+    {
+      "row": 0,
+      "column": 2,
+      "state": "Tremble",
+      "visible_bounds": [
+        11,
+        26,
+        53,
+        60
+      ],
+      "visible_size": [
+        42,
+        34
+      ]
+    },
+    {
+      "row": 0,
+      "column": 3,
+      "state": "Slide",
+      "visible_bounds": [
+        10,
+        26,
+        54,
+        60
+      ],
+      "visible_size": [
+        44,
+        34
+      ]
+    },
+    {
+      "row": 1,
+      "column": 0,
+      "state": "Slide",
+      "visible_bounds": [
+        10,
+        27,
+        54,
+        60
+      ],
+      "visible_size": [
+        44,
+        33
+      ]
+    },
+    {
+      "row": 1,
+      "column": 1,
+      "state": "Opening",
+      "visible_bounds": [
+        10,
+        22,
+        52,
+        60
+      ],
+      "visible_size": [
+        42,
+        38
+      ]
+    },
+    {
+      "row": 1,
+      "column": 2,
+      "state": "Open",
+      "visible_bounds": [
+        10,
+        21,
+        53,
+        60
+      ],
+      "visible_size": [
+        43,
+        39
+      ]
+    },
+    {
+      "row": 1,
+      "column": 3,
+      "state": "Open",
+      "visible_bounds": [
+        10,
+        20,
+        53,
+        60
+      ],
+      "visible_size": [
+        43,
+        40
+      ]
+    },
+    {
+      "row": 2,
+      "column": 0,
+      "state": "South shut",
+      "visible_bounds": [
+        12,
+        22,
+        52,
+        60
+      ],
+      "visible_size": [
+        40,
+        38
+      ]
+    },
+    {
+      "row": 2,
+      "column": 1,
+      "state": "South open",
+      "visible_bounds": [
+        12,
+        22,
+        53,
+        60
+      ],
+      "visible_size": [
+        41,
+        38
+      ]
+    },
+    {
+      "row": 2,
+      "column": 2,
+      "state": "North shut",
+      "visible_bounds": [
+        12,
+        23,
+        52,
+        60
+      ],
+      "visible_size": [
+        40,
+        37
+      ]
+    },
+    {
+      "row": 2,
+      "column": 3,
+      "state": "North open",
+      "visible_bounds": [
+        11,
+        23,
+        53,
+        60
+      ],
+      "visible_size": [
+        42,
+        37
+      ]
+    }
+  ],
+  "states_row_col": {
+    "closed": [
+      [
+        0,
+        0
+      ]
+    ],
+    "tell": [
+      [
+        0,
+        1
+      ],
+      [
+        0,
+        2
+      ]
+    ],
+    "slide": [
+      [
+        0,
+        3
+      ],
+      [
+        1,
+        0
+      ]
+    ],
+    "rest_open": [
+      [
+        1,
+        1
+      ],
+      [
+        1,
+        2
+      ],
+      [
+        1,
+        3
+      ]
+    ],
+    "south_closed": [
+      [
+        2,
+        0
+      ]
+    ],
+    "south_open": [
+      [
+        2,
+        1
+      ]
+    ],
+    "north_closed": [
+      [
+        2,
+        2
+      ]
+    ],
+    "north_open": [
+      [
+        2,
+        3
+      ]
+    ]
+  },
+  "suggested_timing": "fit frames to existing gameplay state timers, idle/rest around 160ms"
+}
