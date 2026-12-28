@@ -807,14 +807,14 @@
           "col": 0,
           "state": "shimmer_0",
           "visible_bounds": [
-            8,
-            20,
-            56,
-            92
+            27,
+            73,
+            37,
+            91
           ],
           "visible_size": [
-            48,
-            72
+            10,
+            18
           ]
         },
         {
@@ -822,14 +822,14 @@
           "col": 1,
           "state": "shimmer_1",
           "visible_bounds": [
-            8,
-            20,
-            56,
-            92
+            27,
+            73,
+            37,
+            91
           ],
           "visible_size": [
-            48,
-            72
+            10,
+            18
           ]
         },
         {
@@ -837,14 +837,14 @@
           "col": 2,
           "state": "shimmer_2",
           "visible_bounds": [
-            8,
-            20,
-            56,
-            92
+            27,
+            73,
+            37,
+            91
           ],
           "visible_size": [
-            48,
-            72
+            10,
+            18
           ]
         },
         {
@@ -852,17 +852,22 @@
           "col": 3,
           "state": "shimmer_3",
           "visible_bounds": [
-            8,
-            20,
-            56,
-            92
+            27,
+            73,
+            37,
+            91
           ],
           "visible_size": [
-            48,
-            72
+            10,
+            18
           ]
         }
-      ]
+      ],
+      "nominal_story_length_inches": [
+        7,
+        8
+      ],
+      "usage": "small world sprite; original cell and base pivot retained; 12px tall at 2/3 scale for game legibility; for caged display a visual lift around (-8,-25) native px can center the crystal behind unchanged cage."
     },
     "iron-cage": {
       "sheet": [
@@ -965,5 +970,90 @@
         }
       ]
     }
-  }
+  },
+  "alternate_display_art": {
+    "aurora-crystal-detail": {
+      "sheet": [
+        256,
+        96
+      ],
+      "cell": [
+        64,
+        96
+      ],
+      "columns": 4,
+      "rows": 1,
+      "gutter": 0,
+      "pivot": [
+        32,
+        92
+      ],
+      "pivot_type": "base",
+      "frame_count": 4,
+      "frames": [
+        {
+          "row": 0,
+          "col": 0,
+          "state": "shimmer_0",
+          "visible_bounds": [
+            13,
+            20,
+            50,
+            92
+          ],
+          "visible_size": [
+            37,
+            72
+          ]
+        },
+        {
+          "row": 0,
+          "col": 1,
+          "state": "shimmer_1",
+          "visible_bounds": [
+            14,
+            20,
+            50,
+            92
+          ],
+          "visible_size": [
+            36,
+            72
+          ]
+        },
+        {
+          "row": 0,
+          "col": 2,
+          "state": "shimmer_2",
+          "visible_bounds": [
+            13,
+            20,
+            50,
+            92
+          ],
+          "visible_size": [
+            37,
+            72
+          ]
+        },
+        {
+          "row": 0,
+          "col": 3,
+          "state": "shimmer_3",
+          "visible_bounds": [
+            14,
+            20,
+            50,
+            92
+          ],
+          "visible_size": [
+            36,
+            72
+          ]
+        }
+      ],
+      "usage": "large reward/menu only; never world-scale or caged world sprite."
+    }
+  },
+  "crystal_design_note": "Elongated double-pointed multifacet artifact with thin silver-blue seams and gold vertex joints. Joined elemental color panels; keep matching geometry when planning future connected shards. In cutscenes physical length 7\u20138 inches tip to tip, held in one hand (not a room-sized crystal)."
 }
