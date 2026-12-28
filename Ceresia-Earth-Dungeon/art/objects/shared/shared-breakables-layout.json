@@ -1,0 +1,173 @@
+{
+  "pixel_coordinates": "top-left origin; bounds x,y,w,h",
+  "sampling": "nearest",
+  "world_scale": 0.6666666666666666,
+  "tile_drawn_px": [
+    36,
+    36
+  ],
+  "tile_world_px": [
+    24,
+    24
+  ],
+  "textures_have_baked_shadows": false,
+  "assets": {
+    "dry-bush": {
+      "label": "Dry bush",
+      "file": "dry-bush.png",
+      "standalone_whole": "dry-bush-whole.png",
+      "cell": [
+        40,
+        40
+      ],
+      "sheet": [
+        200,
+        40
+      ],
+      "columns": 5,
+      "ground_pivot": [
+        20,
+        35
+      ],
+      "frame_order": [
+        "whole",
+        "break_1",
+        "break_2",
+        "break_3",
+        "break_4"
+      ],
+      "break_frame_ms": [
+        45,
+        60,
+        65,
+        75
+      ],
+      "loop": false,
+      "visible_bounds_xywh": [
+        [
+          2,
+          3,
+          37,
+          33
+        ],
+        [
+          2,
+          1,
+          37,
+          35
+        ],
+        [
+          1,
+          4,
+          38,
+          32
+        ],
+        [
+          3,
+          11,
+          35,
+          26
+        ],
+        [
+          2,
+          27,
+          34,
+          10
+        ]
+      ]
+    },
+    "clay-pot": {
+      "label": "Clay pot",
+      "file": "clay-pot.png",
+      "standalone_whole": "clay-pot-whole.png",
+      "cell": [
+        40,
+        40
+      ],
+      "sheet": [
+        200,
+        40
+      ],
+      "columns": 5,
+      "ground_pivot": [
+        20,
+        35
+      ],
+      "frame_order": [
+        "whole",
+        "break_1",
+        "break_2",
+        "break_3",
+        "break_4"
+      ],
+      "break_frame_ms": [
+        45,
+        60,
+        65,
+        75
+      ],
+      "loop": false,
+      "visible_bounds_xywh": [
+        [
+          5,
+          5,
+          30,
+          31
+        ],
+        [
+          5,
+          5,
+          30,
+          31
+        ],
+        [
+          2,
+          4,
+          36,
+          31
+        ],
+        [
+          2,
+          14,
+          37,
+          24
+        ],
+        [
+          3,
+          25,
+          35,
+          13
+        ]
+      ]
+    },
+    "bomb-pickup": {
+      "label": "Popstone Bomb pickup",
+      "file": "bomb-pickup.png",
+      "cell": [
+        24,
+        24
+      ],
+      "sheet": [
+        24,
+        24
+      ],
+      "columns": 1,
+      "center_pivot": [
+        12,
+        12
+      ],
+      "frame_order": [
+        "pickup"
+      ],
+      "source": "9d65f684ece6a4a83b60d88bd465cd00c6a23a84:Ceresia-Earth-Dungeon/art/items/popstone-bomb.png",
+      "visible_bounds_xywh": [
+        [
+          1,
+          1,
+          21,
+          22
+        ]
+      ]
+    }
+  }
+}
