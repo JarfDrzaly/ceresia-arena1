@@ -1,0 +1,204 @@
+{
+  "sheet": [
+    256,
+    192
+  ],
+  "cell": [
+    64,
+    64
+  ],
+  "pivot": [
+    32,
+    32
+  ],
+  "pivot_type": "airborne body center, not ground/feet",
+  "facing": "front, symmetric hover",
+  "rows": [
+    "hover",
+    "warning_glow",
+    "release_recover"
+  ],
+  "frames": [
+    {
+      "row": 0,
+      "col": 0,
+      "bounds": [
+        16,
+        22,
+        49,
+        43
+      ]
+    },
+    {
+      "row": 0,
+      "col": 1,
+      "bounds": [
+        17,
+        21,
+        47,
+        43
+      ]
+    },
+    {
+      "row": 0,
+      "col": 2,
+      "bounds": [
+        20,
+        21,
+        44,
+        44
+      ]
+    },
+    {
+      "row": 0,
+      "col": 3,
+      "bounds": [
+        16,
+        22,
+        49,
+        43
+      ]
+    },
+    {
+      "row": 1,
+      "col": 0,
+      "bounds": [
+        16,
+        22,
+        49,
+        43
+      ]
+    },
+    {
+      "row": 1,
+      "col": 1,
+      "bounds": [
+        17,
+        21,
+        47,
+        43
+      ]
+    },
+    {
+      "row": 1,
+      "col": 2,
+      "bounds": [
+        20,
+        21,
+        44,
+        44
+      ]
+    },
+    {
+      "row": 1,
+      "col": 3,
+      "bounds": [
+        16,
+        22,
+        49,
+        43
+      ]
+    },
+    {
+      "row": 2,
+      "col": 0,
+      "bounds": [
+        16,
+        21,
+        49,
+        43
+      ]
+    },
+    {
+      "row": 2,
+      "col": 1,
+      "bounds": [
+        17,
+        21,
+        47,
+        43
+      ]
+    },
+    {
+      "row": 2,
+      "col": 2,
+      "bounds": [
+        20,
+        20,
+        44,
+        44
+      ]
+    },
+    {
+      "row": 2,
+      "col": 3,
+      "bounds": [
+        15,
+        21,
+        49,
+        43
+      ]
+    }
+  ],
+  "state_frames_row_col": {
+    "hover": [
+      [
+        0,
+        0
+      ],
+      [
+        0,
+        1
+      ],
+      [
+        0,
+        2
+      ],
+      [
+        0,
+        3
+      ]
+    ],
+    "warning": [
+      [
+        1,
+        0
+      ],
+      [
+        1,
+        1
+      ],
+      [
+        1,
+        2
+      ],
+      [
+        1,
+        3
+      ]
+    ],
+    "release": [
+      [
+        2,
+        0
+      ],
+      [
+        2,
+        1
+      ]
+    ],
+    "recover": [
+      [
+        2,
+        2
+      ],
+      [
+        2,
+        3
+      ]
+    ]
+  },
+  "suggested_frame_ms": 100,
+  "sampling": "nearest",
+  "alpha": "binary transparent/opaque; no ground shadow or particles baked in"
+}
