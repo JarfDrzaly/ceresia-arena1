@@ -1,0 +1,147 @@
+{
+  "image": "pyra-idle.png",
+  "cell_px": [
+    64,
+    64
+  ],
+  "atlas_px": [
+    256,
+    128
+  ],
+  "anchor_px": [
+    32,
+    60
+  ],
+  "visible_bounds_px": {
+    "width_px": [
+      24,
+      27
+    ],
+    "height_px": [
+      54,
+      54
+    ]
+  },
+  "filter": "nearest",
+  "animations": {
+    "idle": {
+      "direction_order": [
+        "S",
+        "SE",
+        "E",
+        "NE",
+        "N",
+        "NW",
+        "W",
+        "SW"
+      ],
+      "layout": "left_to_right_then_next_row",
+      "frames_per_direction": 1
+    }
+  },
+  "mirrored_facings": [
+    "NW",
+    "W",
+    "SW"
+  ],
+  "loops": false,
+  "bounds_format": "[x, y, width, height] in cells; zero-based exact alpha>0 bounds",
+  "frames": [
+    {
+      "cell": [
+        0,
+        0
+      ],
+      "bounds_xywh": [
+        18,
+        6,
+        26,
+        54
+      ]
+    },
+    {
+      "cell": [
+        1,
+        0
+      ],
+      "bounds_xywh": [
+        17,
+        6,
+        27,
+        54
+      ]
+    },
+    {
+      "cell": [
+        2,
+        0
+      ],
+      "bounds_xywh": [
+        18,
+        6,
+        24,
+        54
+      ]
+    },
+    {
+      "cell": [
+        3,
+        0
+      ],
+      "bounds_xywh": [
+        19,
+        6,
+        24,
+        54
+      ]
+    },
+    {
+      "cell": [
+        0,
+        1
+      ],
+      "bounds_xywh": [
+        20,
+        6,
+        25,
+        54
+      ]
+    },
+    {
+      "cell": [
+        1,
+        1
+      ],
+      "bounds_xywh": [
+        22,
+        6,
+        24,
+        54
+      ]
+    },
+    {
+      "cell": [
+        2,
+        1
+      ],
+      "bounds_xywh": [
+        23,
+        6,
+        24,
+        54
+      ]
+    },
+    {
+      "cell": [
+        3,
+        1
+      ],
+      "bounds_xywh": [
+        21,
+        6,
+        27,
+        54
+      ]
+    }
+  ]
+}
