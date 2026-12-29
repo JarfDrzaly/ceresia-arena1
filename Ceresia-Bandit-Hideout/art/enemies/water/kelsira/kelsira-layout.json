@@ -1,0 +1,1464 @@
+{
+  "version": 1,
+  "cell": [
+    160,
+    160
+  ],
+  "pivot": [
+    80,
+    133
+  ],
+  "world_scale": 0.6666666666666666,
+  "sampling": "nearest",
+  "facing_order": [
+    "S",
+    "E",
+    "N"
+  ],
+  "direction_note": "True S, E and N poses. W may mirror E for gameplay if acceptable; avoid flipping if shield handedness is required.",
+  "timing": "Frame timing follows existing script tells and attack window; art does not define damage or collision.",
+  "directions": {
+    "E": {
+      "file": "kelsira-e.png",
+      "cell": [
+        160,
+        160
+      ],
+      "sheet": [
+        640,
+        1600
+      ],
+      "pivot": [
+        80,
+        133
+      ],
+      "state_frames_row_col": {
+        "guard": [
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            1
+          ]
+        ],
+        "shove": [
+          [
+            1,
+            0
+          ],
+          [
+            1,
+            1
+          ],
+          [
+            1,
+            2
+          ]
+        ],
+        "brace": [
+          [
+            2,
+            0
+          ],
+          [
+            2,
+            1
+          ]
+        ],
+        "charge": [
+          [
+            3,
+            0
+          ],
+          [
+            3,
+            1
+          ],
+          [
+            3,
+            2
+          ],
+          [
+            3,
+            3
+          ]
+        ],
+        "stop": [
+          [
+            4,
+            0
+          ],
+          [
+            4,
+            1
+          ],
+          [
+            4,
+            2
+          ]
+        ],
+        "search": [
+          [
+            5,
+            0
+          ],
+          [
+            5,
+            1
+          ],
+          [
+            5,
+            2
+          ],
+          [
+            5,
+            3
+          ]
+        ],
+        "dragged": [
+          [
+            6,
+            0
+          ],
+          [
+            6,
+            1
+          ]
+        ],
+        "dazed": [
+          [
+            7,
+            0
+          ],
+          [
+            7,
+            1
+          ]
+        ],
+        "leap": [
+          [
+            8,
+            0
+          ],
+          [
+            8,
+            1
+          ],
+          [
+            8,
+            2
+          ]
+        ],
+        "beaten": [
+          [
+            9,
+            0
+          ],
+          [
+            9,
+            1
+          ]
+        ]
+      },
+      "frames": [
+        {
+          "state": "guard",
+          "row": 0,
+          "col": 0,
+          "alpha_bounds": [
+            36,
+            33,
+            114,
+            133
+          ],
+          "sha256": "05a24752889ac3ce1025511b280adfbc5aac6ebce4d2f25fc2c98ba2e8de97d3"
+        },
+        {
+          "state": "guard",
+          "row": 0,
+          "col": 1,
+          "alpha_bounds": [
+            36,
+            33,
+            113,
+            133
+          ],
+          "sha256": "7c916690364eed379c53be1a8f70d2e8bead69b9786efe360a087a80db03fd2a"
+        },
+        {
+          "state": "shove",
+          "row": 1,
+          "col": 0,
+          "alpha_bounds": [
+            38,
+            35,
+            118,
+            133
+          ],
+          "sha256": "1837d008932bf1ac55c9e220c85f96ce65d828f47824cbd433fc2bf92842fbe8"
+        },
+        {
+          "state": "shove",
+          "row": 1,
+          "col": 1,
+          "alpha_bounds": [
+            32,
+            40,
+            134,
+            133
+          ],
+          "sha256": "a3b0b46bf92f13c2cfae90f0713b928313faf948ce594fd7d4f6f4a660c35e91"
+        },
+        {
+          "state": "shove",
+          "row": 1,
+          "col": 2,
+          "alpha_bounds": [
+            38,
+            35,
+            119,
+            133
+          ],
+          "sha256": "904a5851aef03e6c8a47b856277867bf7480e3b81895be9885ff79cd0f5e73f4"
+        },
+        {
+          "state": "brace",
+          "row": 2,
+          "col": 0,
+          "alpha_bounds": [
+            36,
+            36,
+            116,
+            133
+          ],
+          "sha256": "6d4667b575e57a5da98179e777fd45eab6c862c4e08af6a355adb22d9c5b591a"
+        },
+        {
+          "state": "brace",
+          "row": 2,
+          "col": 1,
+          "alpha_bounds": [
+            36,
+            43,
+            118,
+            133
+          ],
+          "sha256": "4e25d2c67c7ba5c55f4cbf51bdb77351d6bf5b379059695b34fd920df21bd40e"
+        },
+        {
+          "state": "charge",
+          "row": 3,
+          "col": 0,
+          "alpha_bounds": [
+            44,
+            37,
+            128,
+            133
+          ],
+          "sha256": "8b47ca55f4a5a7184c78b0a65a8baa7b91799cb182416a49b4c399485e7e4b8b"
+        },
+        {
+          "state": "charge",
+          "row": 3,
+          "col": 1,
+          "alpha_bounds": [
+            32,
+            38,
+            121,
+            133
+          ],
+          "sha256": "e8b31cfa30e718505d0fa5d1dbcb2be3311254b1233136b8875125e862daec18"
+        },
+        {
+          "state": "charge",
+          "row": 3,
+          "col": 2,
+          "alpha_bounds": [
+            26,
+            36,
+            119,
+            133
+          ],
+          "sha256": "cbb1ea90368cbce33458a26c6064a9af949dd37da55e8d978913e127a00f2fca"
+        },
+        {
+          "state": "charge",
+          "row": 3,
+          "col": 3,
+          "alpha_bounds": [
+            48,
+            39,
+            140,
+            133
+          ],
+          "sha256": "cc8ef56572edf96963b0ab4fe4cedbb332b2d404930bc18f465911bc5c111d2e"
+        },
+        {
+          "state": "stop",
+          "row": 4,
+          "col": 0,
+          "alpha_bounds": [
+            38,
+            37,
+            124,
+            133
+          ],
+          "sha256": "21ab98f2474e87cc75981c328e88b1dfa247a2c3bce9717a2070de68e6b88ebb"
+        },
+        {
+          "state": "stop",
+          "row": 4,
+          "col": 1,
+          "alpha_bounds": [
+            32,
+            37,
+            120,
+            133
+          ],
+          "sha256": "5eec61a0c1f871c7680bbd5fe29eeb800996f9c3849d7609d8ac61c58ecaf91a"
+        },
+        {
+          "state": "stop",
+          "row": 4,
+          "col": 2,
+          "alpha_bounds": [
+            36,
+            36,
+            118,
+            133
+          ],
+          "sha256": "852a76a902b22f3d8cce2908f46c1126f836c9ad0f350b25d36673e0591894a0"
+        },
+        {
+          "state": "search",
+          "row": 5,
+          "col": 0,
+          "alpha_bounds": [
+            32,
+            31,
+            113,
+            133
+          ],
+          "sha256": "073438be06c6fbde1d15a7fb7ed59e2612c23aa18eb8e560185a626ac13a43a9"
+        },
+        {
+          "state": "search",
+          "row": 5,
+          "col": 1,
+          "alpha_bounds": [
+            30,
+            34,
+            115,
+            133
+          ],
+          "sha256": "a83d407e7a613da3ef827835f9c381bf3ac8f75677c708bf82f0e341bd56d3d6"
+        },
+        {
+          "state": "search",
+          "row": 5,
+          "col": 2,
+          "alpha_bounds": [
+            28,
+            33,
+            112,
+            133
+          ],
+          "sha256": "ef06984f5dbca2cce56975e5c7c9450f32a72c2b587b844b8b1aa37adf9edfce"
+        },
+        {
+          "state": "search",
+          "row": 5,
+          "col": 3,
+          "alpha_bounds": [
+            30,
+            35,
+            114,
+            133
+          ],
+          "sha256": "4a4e1910cbe51da89a9fe325b0af5a659636a37c3bb0d4f90c26ae8cb12b0568"
+        },
+        {
+          "state": "dragged",
+          "row": 6,
+          "col": 0,
+          "alpha_bounds": [
+            14,
+            40,
+            115,
+            133
+          ],
+          "sha256": "0b8479648404caf08524f18a993d2d1145f7bcb37009dead51d913d9324828d4"
+        },
+        {
+          "state": "dragged",
+          "row": 6,
+          "col": 1,
+          "alpha_bounds": [
+            6,
+            41,
+            116,
+            133
+          ],
+          "sha256": "759288bf63453479c09f5e59242612a3408d173861f56537c54a67fd51db1cc7"
+        },
+        {
+          "state": "dazed",
+          "row": 7,
+          "col": 0,
+          "alpha_bounds": [
+            40,
+            44,
+            121,
+            133
+          ],
+          "sha256": "10569461edfb0d1d19569e9c70c6aaa8658d9540700241b478c48c6672033b50"
+        },
+        {
+          "state": "dazed",
+          "row": 7,
+          "col": 1,
+          "alpha_bounds": [
+            36,
+            50,
+            123,
+            133
+          ],
+          "sha256": "060eb439c483fb4081b5305ddacdf31d7a6b4b3d5b94374b26f6104d992ef815"
+        },
+        {
+          "state": "leap",
+          "row": 8,
+          "col": 0,
+          "alpha_bounds": [
+            34,
+            47,
+            120,
+            133
+          ],
+          "sha256": "070a94a67eca990365feb778878b382852bc5b6891a9fa881912226422a78b93"
+        },
+        {
+          "state": "leap",
+          "row": 8,
+          "col": 1,
+          "alpha_bounds": [
+            40,
+            28,
+            129,
+            123
+          ],
+          "sha256": "b879327e37262a0ea3951a5ec46bd9116668345c8051358d8b384022659ebe35"
+        },
+        {
+          "state": "leap",
+          "row": 8,
+          "col": 2,
+          "alpha_bounds": [
+            30,
+            46,
+            122,
+            133
+          ],
+          "sha256": "6c87b3161b0b87e27f0896c747b63622817201f25b4653eb63ca05023336fba1"
+        },
+        {
+          "state": "beaten",
+          "row": 9,
+          "col": 0,
+          "alpha_bounds": [
+            36,
+            46,
+            123,
+            133
+          ],
+          "sha256": "c94a7d45a041bd0dfd6931cf0b161b104be9f994854132703c41343b0263613f"
+        },
+        {
+          "state": "beaten",
+          "row": 9,
+          "col": 1,
+          "alpha_bounds": [
+            33,
+            61,
+            127,
+            133
+          ],
+          "sha256": "cb1f5a9e79d305a536e83d62b86348a053817bf6bfbc6fd8af923d751d64d2d1"
+        }
+      ]
+    },
+    "S": {
+      "file": "kelsira-s.png",
+      "cell": [
+        160,
+        160
+      ],
+      "sheet": [
+        640,
+        1600
+      ],
+      "pivot": [
+        80,
+        133
+      ],
+      "state_frames_row_col": {
+        "guard": [
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            1
+          ]
+        ],
+        "shove": [
+          [
+            1,
+            0
+          ],
+          [
+            1,
+            1
+          ],
+          [
+            1,
+            2
+          ]
+        ],
+        "brace": [
+          [
+            2,
+            0
+          ],
+          [
+            2,
+            1
+          ]
+        ],
+        "charge": [
+          [
+            3,
+            0
+          ],
+          [
+            3,
+            1
+          ],
+          [
+            3,
+            2
+          ],
+          [
+            3,
+            3
+          ]
+        ],
+        "stop": [
+          [
+            4,
+            0
+          ],
+          [
+            4,
+            1
+          ],
+          [
+            4,
+            2
+          ]
+        ],
+        "search": [
+          [
+            5,
+            0
+          ],
+          [
+            5,
+            1
+          ],
+          [
+            5,
+            2
+          ],
+          [
+            5,
+            3
+          ]
+        ],
+        "dragged": [
+          [
+            6,
+            0
+          ],
+          [
+            6,
+            1
+          ]
+        ],
+        "dazed": [
+          [
+            7,
+            0
+          ],
+          [
+            7,
+            1
+          ]
+        ],
+        "leap": [
+          [
+            8,
+            0
+          ],
+          [
+            8,
+            1
+          ],
+          [
+            8,
+            2
+          ]
+        ],
+        "beaten": [
+          [
+            9,
+            0
+          ],
+          [
+            9,
+            1
+          ]
+        ]
+      },
+      "frames": [
+        {
+          "state": "guard",
+          "row": 0,
+          "col": 0,
+          "alpha_bounds": [
+            42,
+            33,
+            111,
+            133
+          ],
+          "sha256": "b9e43b8b9b9924783d2c4d9ff63950bc441608d548c24ac26dbc946f74a2c615"
+        },
+        {
+          "state": "guard",
+          "row": 0,
+          "col": 1,
+          "alpha_bounds": [
+            40,
+            33,
+            109,
+            133
+          ],
+          "sha256": "0229fe5f18bb52d01d7c0736bf5e6a33fe54b5c4d229e3ff952cd809eaa7acad"
+        },
+        {
+          "state": "shove",
+          "row": 1,
+          "col": 0,
+          "alpha_bounds": [
+            34,
+            36,
+            109,
+            133
+          ],
+          "sha256": "184bb6fc561b5300ac9a88c6baa9e98e76e7fc5daaad862237f80fbdb6f9703e"
+        },
+        {
+          "state": "shove",
+          "row": 1,
+          "col": 1,
+          "alpha_bounds": [
+            32,
+            39,
+            110,
+            133
+          ],
+          "sha256": "0cb972cfed5391cee018a41f57d2cfceae202a014673df8d6ef827d0eda39c78"
+        },
+        {
+          "state": "shove",
+          "row": 1,
+          "col": 2,
+          "alpha_bounds": [
+            38,
+            33,
+            112,
+            133
+          ],
+          "sha256": "28abbc0bc54103b20c2a170aec1b9626f8da8290244b7407ac866347e48e5fb1"
+        },
+        {
+          "state": "brace",
+          "row": 2,
+          "col": 0,
+          "alpha_bounds": [
+            32,
+            37,
+            108,
+            133
+          ],
+          "sha256": "6a8fa2351e836ce4cb2bd3c7daaee07a1214734cc3d22b8ecb94e798925db3ab"
+        },
+        {
+          "state": "brace",
+          "row": 2,
+          "col": 1,
+          "alpha_bounds": [
+            30,
+            42,
+            108,
+            133
+          ],
+          "sha256": "1b62bb8974fc2a905086f93ca4e2fc30e4d1073d3d35e9ae941fed46ea9287af"
+        },
+        {
+          "state": "charge",
+          "row": 3,
+          "col": 0,
+          "alpha_bounds": [
+            34,
+            37,
+            111,
+            133
+          ],
+          "sha256": "3b8ec9f41626fe6e770b78a56151d9bff4c955d314e3817692537824f435df23"
+        },
+        {
+          "state": "charge",
+          "row": 3,
+          "col": 1,
+          "alpha_bounds": [
+            36,
+            33,
+            113,
+            133
+          ],
+          "sha256": "3566b54c5f83d4aecb89b828c2e07771d55d9a71d8ba404e9ce6c71c94e0871b"
+        },
+        {
+          "state": "charge",
+          "row": 3,
+          "col": 2,
+          "alpha_bounds": [
+            40,
+            32,
+            119,
+            133
+          ],
+          "sha256": "915b8e63eb293f81c907068727723b40af774c86f95d428bb2d02de763c4a2f3"
+        },
+        {
+          "state": "charge",
+          "row": 3,
+          "col": 3,
+          "alpha_bounds": [
+            40,
+            33,
+            119,
+            133
+          ],
+          "sha256": "bf4cc3da8bf845124b353c8c25126dc9c2c826f9185425fb7223ba8b2b6c3d13"
+        },
+        {
+          "state": "stop",
+          "row": 4,
+          "col": 0,
+          "alpha_bounds": [
+            40,
+            35,
+            122,
+            133
+          ],
+          "sha256": "511b23dc7623abd46978aeda04f4376faca30dbf2775a1e2a39efd145ef090da"
+        },
+        {
+          "state": "stop",
+          "row": 4,
+          "col": 1,
+          "alpha_bounds": [
+            34,
+            37,
+            114,
+            133
+          ],
+          "sha256": "4b37e0f11b9ef86902d81b7646a7f7021ba89118c6114ec0a41bcf9f90cdb835"
+        },
+        {
+          "state": "stop",
+          "row": 4,
+          "col": 2,
+          "alpha_bounds": [
+            38,
+            36,
+            113,
+            133
+          ],
+          "sha256": "4a37264e83bd2116f1e573c2df37f18f74073aa99941fa23dc6983f98d29bc67"
+        },
+        {
+          "state": "search",
+          "row": 5,
+          "col": 0,
+          "alpha_bounds": [
+            34,
+            36,
+            111,
+            133
+          ],
+          "sha256": "06e4f08de7b481dc2942fef1c200a315a77fdd18a4e9f41cb3e33d60e89e0f91"
+        },
+        {
+          "state": "search",
+          "row": 5,
+          "col": 1,
+          "alpha_bounds": [
+            30,
+            35,
+            109,
+            133
+          ],
+          "sha256": "af5346135f65aa710f4d7c1f51732bb149e83df042a7b63ec20a9c9134d0ae86"
+        },
+        {
+          "state": "search",
+          "row": 5,
+          "col": 2,
+          "alpha_bounds": [
+            32,
+            32,
+            109,
+            133
+          ],
+          "sha256": "8c226940501c4621debab5c99bf380ddebf21e63ef4133d63d10b9684602327c"
+        },
+        {
+          "state": "search",
+          "row": 5,
+          "col": 3,
+          "alpha_bounds": [
+            36,
+            34,
+            110,
+            133
+          ],
+          "sha256": "14fca18ae153b1e6a328719232e7005b96982e86d1123e8b0842150e1b8cc8ca"
+        },
+        {
+          "state": "dragged",
+          "row": 6,
+          "col": 0,
+          "alpha_bounds": [
+            34,
+            36,
+            124,
+            133
+          ],
+          "sha256": "fd401e10ce861959ce06d760d7a90ad6109319843a5c41246c7b856b676cc850"
+        },
+        {
+          "state": "dragged",
+          "row": 6,
+          "col": 1,
+          "alpha_bounds": [
+            40,
+            36,
+            126,
+            133
+          ],
+          "sha256": "3a400c52c0e616ec99a94ce4b0b75a1b9d4aaea4290a60b6ceeaef0c77d975ad"
+        },
+        {
+          "state": "dazed",
+          "row": 7,
+          "col": 0,
+          "alpha_bounds": [
+            43,
+            44,
+            117,
+            133
+          ],
+          "sha256": "5cad6c89415959ddf48ec2a61df15575106c38722a8bfd70c2733fd458775553"
+        },
+        {
+          "state": "dazed",
+          "row": 7,
+          "col": 1,
+          "alpha_bounds": [
+            42,
+            47,
+            119,
+            133
+          ],
+          "sha256": "bfe15654d3d582942eaa450588459102921401c92da5408fef81e1fea6937bcc"
+        },
+        {
+          "state": "leap",
+          "row": 8,
+          "col": 0,
+          "alpha_bounds": [
+            38,
+            44,
+            115,
+            133
+          ],
+          "sha256": "9005c7050f8125416e8d05cb76e2d5c0b6911e255472942c8aaea9262333ddf4"
+        },
+        {
+          "state": "leap",
+          "row": 8,
+          "col": 1,
+          "alpha_bounds": [
+            38,
+            36,
+            121,
+            123
+          ],
+          "sha256": "f646ea7acbcadc3f6a0617528d6365a4440832ae478334e06f41d9abca6c9183"
+        },
+        {
+          "state": "leap",
+          "row": 8,
+          "col": 2,
+          "alpha_bounds": [
+            34,
+            44,
+            113,
+            133
+          ],
+          "sha256": "c806adff4c898404a306af2679eb2f4c17b1c5cd208a4b1e1dd8fc86d41309b2"
+        },
+        {
+          "state": "beaten",
+          "row": 9,
+          "col": 0,
+          "alpha_bounds": [
+            44,
+            48,
+            117,
+            133
+          ],
+          "sha256": "fc4de96e1fa57210a3b706833189d2020745ddcc4b3e4e5a0ef094008e9964d3"
+        },
+        {
+          "state": "beaten",
+          "row": 9,
+          "col": 1,
+          "alpha_bounds": [
+            39,
+            64,
+            121,
+            133
+          ],
+          "sha256": "df6000867baeca0e0f850e25259d0eb4046ca7fe3036815e15a3fcdfa576557e"
+        }
+      ]
+    },
+    "N": {
+      "file": "kelsira-n.png",
+      "cell": [
+        160,
+        160
+      ],
+      "sheet": [
+        640,
+        1600
+      ],
+      "pivot": [
+        80,
+        133
+      ],
+      "state_frames_row_col": {
+        "guard": [
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            1
+          ]
+        ],
+        "shove": [
+          [
+            1,
+            0
+          ],
+          [
+            1,
+            1
+          ],
+          [
+            1,
+            2
+          ]
+        ],
+        "brace": [
+          [
+            2,
+            0
+          ],
+          [
+            2,
+            1
+          ]
+        ],
+        "charge": [
+          [
+            3,
+            0
+          ],
+          [
+            3,
+            1
+          ],
+          [
+            3,
+            2
+          ],
+          [
+            3,
+            3
+          ]
+        ],
+        "stop": [
+          [
+            4,
+            0
+          ],
+          [
+            4,
+            1
+          ],
+          [
+            4,
+            2
+          ]
+        ],
+        "search": [
+          [
+            5,
+            0
+          ],
+          [
+            5,
+            1
+          ],
+          [
+            5,
+            2
+          ],
+          [
+            5,
+            3
+          ]
+        ],
+        "dragged": [
+          [
+            6,
+            0
+          ],
+          [
+            6,
+            1
+          ]
+        ],
+        "dazed": [
+          [
+            7,
+            0
+          ],
+          [
+            7,
+            1
+          ]
+        ],
+        "leap": [
+          [
+            8,
+            0
+          ],
+          [
+            8,
+            1
+          ],
+          [
+            8,
+            2
+          ]
+        ],
+        "beaten": [
+          [
+            9,
+            0
+          ],
+          [
+            9,
+            1
+          ]
+        ]
+      },
+      "frames": [
+        {
+          "state": "guard",
+          "row": 0,
+          "col": 0,
+          "alpha_bounds": [
+            48,
+            33,
+            117,
+            133
+          ],
+          "sha256": "d286286a1addaac1e59d30ce69ddf3b6566a5669ec255b0942204c7b61b635f5"
+        },
+        {
+          "state": "guard",
+          "row": 0,
+          "col": 1,
+          "alpha_bounds": [
+            48,
+            33,
+            114,
+            133
+          ],
+          "sha256": "a6a7f0be1a9e31e8f07eeabb0d3ca8e36d053d3aaf93622692b53dc1ea43271f"
+        },
+        {
+          "state": "shove",
+          "row": 1,
+          "col": 0,
+          "alpha_bounds": [
+            44,
+            31,
+            119,
+            133
+          ],
+          "sha256": "b2eacf1ad4a824efad5c52ae7352a8584c26b46982d2666e59de20ab247a0cb7"
+        },
+        {
+          "state": "shove",
+          "row": 1,
+          "col": 1,
+          "alpha_bounds": [
+            54,
+            29,
+            136,
+            133
+          ],
+          "sha256": "2e3202e8771f74b8ee1fe9c706c56b18fa63565aca0cac077ca592bb3a18a3b6"
+        },
+        {
+          "state": "shove",
+          "row": 1,
+          "col": 2,
+          "alpha_bounds": [
+            50,
+            32,
+            118,
+            133
+          ],
+          "sha256": "fe927a544591b8b773d80bc89701339a32133069b2152db6feb8ceb9fb7c7837"
+        },
+        {
+          "state": "brace",
+          "row": 2,
+          "col": 0,
+          "alpha_bounds": [
+            50,
+            39,
+            122,
+            133
+          ],
+          "sha256": "e72c283707f358cde6d76a63f4930e8afef15135185af7026a444e6201068fc6"
+        },
+        {
+          "state": "brace",
+          "row": 2,
+          "col": 1,
+          "alpha_bounds": [
+            44,
+            48,
+            121,
+            133
+          ],
+          "sha256": "b8dd3cc6d8d59c64c2b5ca3dfcca16b7c43cb5052cd83e9981d1d8d6a3543279"
+        },
+        {
+          "state": "charge",
+          "row": 3,
+          "col": 0,
+          "alpha_bounds": [
+            56,
+            35,
+            130,
+            133
+          ],
+          "sha256": "6ecac35a249600a38d811d8d52aec4438477ff22b16390e75102dfd941e8d6d0"
+        },
+        {
+          "state": "charge",
+          "row": 3,
+          "col": 1,
+          "alpha_bounds": [
+            56,
+            31,
+            127,
+            133
+          ],
+          "sha256": "552317970ee587c5b35d505a500e939cfd83fbbfaa021a87f107ed3b2ef49e20"
+        },
+        {
+          "state": "charge",
+          "row": 3,
+          "col": 2,
+          "alpha_bounds": [
+            46,
+            23,
+            119,
+            133
+          ],
+          "sha256": "47dd5f52e1424ddb2ddf445b023c1d2dcbe1dd1666479e3e12346b54f91907d0"
+        },
+        {
+          "state": "charge",
+          "row": 3,
+          "col": 3,
+          "alpha_bounds": [
+            40,
+            28,
+            118,
+            133
+          ],
+          "sha256": "fb87d413ddb56d51f96c92f443c4921d6183d1ed7bfba0f0e2c782ccdf93cf3a"
+        },
+        {
+          "state": "stop",
+          "row": 4,
+          "col": 0,
+          "alpha_bounds": [
+            50,
+            33,
+            128,
+            133
+          ],
+          "sha256": "5734444ce280e455daf765f3060d5d3e5d8eab20fc678b051baed83adb4eaf5c"
+        },
+        {
+          "state": "stop",
+          "row": 4,
+          "col": 1,
+          "alpha_bounds": [
+            46,
+            41,
+            126,
+            133
+          ],
+          "sha256": "98fc7428b85fdeb38383e355e8bef3a4d037b179237cdb88d1d98b7998be9c74"
+        },
+        {
+          "state": "stop",
+          "row": 4,
+          "col": 2,
+          "alpha_bounds": [
+            46,
+            34,
+            121,
+            133
+          ],
+          "sha256": "42d0cf99eb7e17937b5e73de508882d9d2e2f4a0b2fa92222b085e37928c192e"
+        },
+        {
+          "state": "search",
+          "row": 5,
+          "col": 0,
+          "alpha_bounds": [
+            48,
+            33,
+            115,
+            133
+          ],
+          "sha256": "29109229b805217298243a0bd0e77ea23c47da2c3edbe03eeb9b9461bd046fd5"
+        },
+        {
+          "state": "search",
+          "row": 5,
+          "col": 1,
+          "alpha_bounds": [
+            44,
+            29,
+            115,
+            133
+          ],
+          "sha256": "4245d8db6b01e95c8c368af3e34a47e0a3426234ed07445e523f522f97d3df70"
+        },
+        {
+          "state": "search",
+          "row": 5,
+          "col": 2,
+          "alpha_bounds": [
+            50,
+            29,
+            117,
+            133
+          ],
+          "sha256": "c6a481d82f1a54af15ffe709c561bb62ae3506a27ce120b823401911eb9d64c2"
+        },
+        {
+          "state": "search",
+          "row": 5,
+          "col": 3,
+          "alpha_bounds": [
+            52,
+            29,
+            121,
+            133
+          ],
+          "sha256": "258b11051dfc049483d176856d7a79ae9b4331514883a4e9d16f0a6a24845228"
+        },
+        {
+          "state": "dragged",
+          "row": 6,
+          "col": 0,
+          "alpha_bounds": [
+            46,
+            42,
+            124,
+            133
+          ],
+          "sha256": "edcce8090efa51277ca5112218858a55349e1516af40894659cb85d165a0c03b"
+        },
+        {
+          "state": "dragged",
+          "row": 6,
+          "col": 1,
+          "alpha_bounds": [
+            42,
+            40,
+            139,
+            133
+          ],
+          "sha256": "13f7a61e62896c6e54869cd17ff78677076ee1ac80ca702e35f9424541c22007"
+        },
+        {
+          "state": "dazed",
+          "row": 7,
+          "col": 0,
+          "alpha_bounds": [
+            42,
+            58,
+            117,
+            133
+          ],
+          "sha256": "b5fce9f6de0c14e6d6b31a76dcdb18b144a08ce3ab7ccbee737a63fbbb1b8130"
+        },
+        {
+          "state": "dazed",
+          "row": 7,
+          "col": 1,
+          "alpha_bounds": [
+            43,
+            62,
+            117,
+            133
+          ],
+          "sha256": "4c120b9e0929f87c59278aa1db52ff705a5b5415be7e7531266a0476e487ee1d"
+        },
+        {
+          "state": "leap",
+          "row": 8,
+          "col": 0,
+          "alpha_bounds": [
+            44,
+            48,
+            119,
+            133
+          ],
+          "sha256": "2b37e99d6001f96c3c62db034a1fb181e6233a7172efebc7696242863a654b5d"
+        },
+        {
+          "state": "leap",
+          "row": 8,
+          "col": 1,
+          "alpha_bounds": [
+            52,
+            33,
+            127,
+            123
+          ],
+          "sha256": "a1e015d1fd458cf3764850a9343c44d471ad56c8b7c7cfc31fdd3087076ca781"
+        },
+        {
+          "state": "leap",
+          "row": 8,
+          "col": 2,
+          "alpha_bounds": [
+            38,
+            48,
+            115,
+            133
+          ],
+          "sha256": "17e9c5a9b86ca09b7b0dd5c6ace8b191d24144485b2a8cd6c0bf408117aeeaaf"
+        },
+        {
+          "state": "beaten",
+          "row": 9,
+          "col": 0,
+          "alpha_bounds": [
+            42,
+            49,
+            117,
+            133
+          ],
+          "sha256": "907c59ad537acac5e8f8fc86dc17dc1a36c789ca4c31fa2a21bd78b41fab7439"
+        },
+        {
+          "state": "beaten",
+          "row": 9,
+          "col": 1,
+          "alpha_bounds": [
+            36,
+            73,
+            124,
+            133
+          ],
+          "sha256": "994af18615b827d3c393c22f8b31a1c1c5ff52c399dd77ef54dbbba669886f9f"
+        }
+      ]
+    }
+  },
+  "portraits": {
+    "file": "kelsira-portraits.png",
+    "cell": [
+      64,
+      64
+    ],
+    "sheet": [
+      256,
+      64
+    ],
+    "frames": {
+      "calm": [
+        0,
+        0
+      ],
+      "smug": [
+        0,
+        1
+      ],
+      "angry": [
+        0,
+        2
+      ],
+      "surprised": [
+        0,
+        3
+      ]
+    }
+  }
+}
