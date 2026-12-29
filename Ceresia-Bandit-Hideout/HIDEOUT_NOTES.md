@@ -1,4 +1,4 @@
-# Bandit Hideout 3
+# Bandit Hideout 3.1
 
 All nine rooms of the Bandit Hideout, start to finish. Start it with **Play Bandit Hideout.bat**.
 It is a copy of Earth Dungeon 3, so the Fayrock Roads and the Ice, Fire and Earth Dungeons are still inside.
@@ -7,7 +7,7 @@ Dani and Angela have no magic here: this is the first dungeon. There is no dialo
 ## New in 3, from Jared's second round
 - A passage between the vault and the gold, the crystal on a giant heap, and the cages as decoration.
 - Cold water in the Ice Dungeon uses Jared's numbers: a slot every 0.75 seconds, walking speed 0.4.
-- The cutscene on first seeing the gold: put its pictures in `art/cutscenes/bandit-hideout/` as `01-....png`, `02-....png` and so on (1920x1080, like the Fire Lizard's). They show by themselves, in that order, once until the level is started over. Without pictures nothing is shown.
+- 3.1: the cutscene, nine pictures from ChatGPT in `art/cutscenes/bandit-hideout/`. Picture 1 shows on entering the passage, 2 to 5 on first seeing the gold, 6 to 9 on taking the crystal, which breaks. A goes on to the next one. Which numbers show where is at the top of `scripts/hideout.gd`.
 
 ## New in 2, from Jared's playtest
 - The crystal moved from the vault to a secret gold room behind it.
@@ -27,7 +27,7 @@ Dani and Angela have no magic here: this is the first dungeon. There is no dialo
 6. Hidden Nook (from the hall, west): the banner that sways hides a way through. The Magic Amulet is there.
 7. Bandits' Vault: a Clubber and a Slinger, then a Clubber and a Mound Mole. Winning opens a hidden way in the middle of the north wall. Losing puts you back outside the vault with full health.
 8. Secret Passage: a winding way with a few loose coins, so the gold stays a surprise.
-9. Treasure Hoard: the bandits' gold. The Aurora Crystal lies on the giant heap in the middle; walk up to the foot of the heap to take it, which ends the test. The two cages are only decoration. Eight piles of loose coins, here and in the passage, give 5 gold each.
+9. Treasure Hoard: the bandits' gold. The Aurora Crystal lies on the giant heap in the middle; walk up to the foot of the heap to take it. It breaks into eight pieces that fly away, and that ends the test. The two cages are only decoration. Eight piles of loose coins, here and in the passage, give 5 gold each.
 
 ## The enemies
 - Lookout: backs up, then jabs in a straight line. Stands still afterwards.

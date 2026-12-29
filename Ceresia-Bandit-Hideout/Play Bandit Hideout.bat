@@ -8,8 +8,8 @@ if not exist "%GODOT%" (
   exit /b 1
 )
 rem First run of this version only: prepare the pictures.
-if not exist "%~dp0.godot\pictures-hideout-3" (
+if not exist "%~dp0.godot\pictures-hideout-4" (
   "%GODOT%" --headless --path "%~dp0." --import
-  echo done> "%~dp0.godot\pictures-hideout-3"
+  echo done> "%~dp0.godot\pictures-hideout-4"
 )
 start "" "%GODOT%" --path "%~dp0."

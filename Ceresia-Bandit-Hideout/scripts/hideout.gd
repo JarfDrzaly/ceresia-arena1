@@ -30,6 +30,10 @@ const SHOWS := 6.0               # seconds the crystal's big picture stays
 const VAULT_SPOTS := [Vector2(3.5, 7.5), Vector2(24.5, 7.5)]   # where the second Clubber can come in
 
 const VAULT_HOLE := Vector2(14, 2.5)   # and where the mole digs up
+const SCENE := "res://art/cutscenes/bandit-hideout/"
+const PASSAGE_PICTURES := [1, 1]  # the numbers of the first and last: on entering the passage
+const GOLD_PICTURES := [2, 5]     # on first seeing the gold
+const CRYSTAL_PICTURES := [6, 9]  # on taking the crystal, which breaks
 const HEAP_NEAR := 12.0          # this close to the giant heap a hero takes the crystal
 const COIN_REACH := 15.0
 
@@ -43,13 +47,13 @@ var mound_told := false
 var on_bank := false
 var struck_dummy := false
 var crystal_t := 0.0
-var hoard_told := false
-var hoard_story := "res://art/cutscenes/bandit-hideout/"   # its pictures are shown on first seeing the gold
+var scenes_told := {}            # rooms whose pictures were shown
+var shattering := false          # the pictures of the crystal breaking are on
 
 
 func _init() -> void:
 	super()
-	build = "Bandit Hideout 3"
+	build = "Bandit Hideout 3.1"
 
 
 func _ready() -> void:
@@ -130,7 +134,8 @@ func reset() -> void:
 	told = ""
 	mound_told = false
 	crystal_t = 0.0
-	hoard_told = false
+	scenes_told.clear()
+	shattering = false
 
 
 func _enter_screen() -> void:
@@ -271,14 +276,14 @@ func _tick_world(dt: float) -> void:
 	_watch_fight(dt)
 	if screen.id == level.STORE:
 		_watch_plate(h, dt)
-	elif screen.id == level.HOARD and stories and not hoard_told:
-		hoard_told = true
-		var files := story_files(hoard_story)
-		if not files.is_empty():
-			h.cancel()
-			partner().cancel()
-			challenges.show_story(files)
+	elif screen.id in [level.PASSAGE, level.HOARD] and not scenes_told.has(screen.id):
+		scenes_told[screen.id] = true
+		if show_scene(PASSAGE_PICTURES if screen.id == level.PASSAGE else GOLD_PICTURES):
 			return
+	if shattering and not challenges.holds():
+		shattering = false
+		end_words = ["The Aurora Crystal broke apart!", "Its eight pieces flew away. The Bandit Hideout is done, and so is this test."]
+		end_t = 8.0
 	if h.z > 0.0 or h.fall_t > 0.0 or h.down_t > 0.0:
 		return
 	if screen.id == level.ROPES and not on_bank and level.cell_of(h.position).x - screen.cells.position.x >= FAR_BANK and level.is_safe(h.position):
@@ -326,14 +331,30 @@ func story_files(folder: String) -> Array:
 	return out.map(func(f): return folder + f)
 
 
+## Shows the pictures of the hideout's scene with these numbers. False when there are none.
+func show_scene(numbers: Array) -> bool:
+	var files: Array = story_files(SCENE).filter(func(f):
+		var n: int = f.get_file().get_slice("-", 0).to_int()
+		return n >= numbers[0] and n <= numbers[1])
+	if not stories or files.is_empty():
+		return false
+	lead().cancel()
+	partner().cancel()
+	challenges.show_story(files)
+	return true
+
+
 func _take_aurora() -> void:
 	level.aurora_taken = true
-	crystal_t = SHOWS
 	add_fx("upgrade", lead().position)
 	play_jingle()
 	lead().cancel()
 	partner().cancel()
 	lead().facing = Vector2.DOWN
+	shattering = show_scene(CRYSTAL_PICTURES)
+	if shattering:
+		return
+	crystal_t = SHOWS
 	end_words = ["You got the Aurora Crystal!", "The Bandit Hideout is done, and so is this test."]
 	end_t = 8.0
 

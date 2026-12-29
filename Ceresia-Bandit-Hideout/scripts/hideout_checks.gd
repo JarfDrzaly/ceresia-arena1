@@ -19,7 +19,7 @@ func _ready() -> void:
 		return
 	var parts := {"map": _hide_map, "starts": _hide_starts, "mouth": _mouth, "hall": _hall, "nook": _nook, "store": _store, "store2": _store_again, "ropes": _ropes, "skips": _rope_skips, "side": _side_rock, "bats": _bats,
 		"bunks": _bunks, "vault": _vault, "vaultlose": _vault_lose, "lookout": _lookout, "mole": _mole, "slinger": _slinger, "clubber": _clubber, "turns": _turns,
-		"playdani": _play_dani, "playangela": _play_angela, "old": _old_songs, "notes": _notes}
+		"playdani": _play_dani, "playangela": _play_angela, "old": _old_songs, "notes": _notes, "scene": _scene}
 	var wanted := parts.keys()
 	for a in OS.get_cmdline_user_args():
 		if a.begins_with("--part="):
@@ -432,16 +432,57 @@ func _vault() -> void:
 	check("At the foot of the heap it is theirs", l.aurora_taken and arena.end_words[0].contains("Aurora") and arena.jingle_t > 0.0, arena.end_words)
 	await walk(here(10.4, 9.4))
 	check("Back into the passage", await _go_door(10.5, 10.6, "HIDE8"))
-	check("Pictures for the scene are found by name", arena.story_files("res://art/cutscenes/fire-lizard/").size() == 2 and arena.story_files("res://art/cutscenes/none/").is_empty(), arena.story_files("res://art/cutscenes/fire-lizard/"))
-	await in_room(51)
+
+
+## The nine pictures: one in the passage, four at the gold, four as the crystal breaks.
+func _scene() -> void:
+	var c: Node = arena.challenges
+	check("Nine pictures", arena.story_files(arena.SCENE).size() == 9 and arena.story_files("res://art/none/").is_empty())
+	await in_room(50)
 	arena.stories = true
-	arena.hoard_story = "res://art/cutscenes/fire-lizard/"
-	arena.hoard_told = false
-	await frames(30)
-	check("  and shown on first seeing the gold", arena.challenges.phase in ["cover", "story"] and arena.challenges.holds(), arena.challenges.phase)
-	await frames(900)
-	check("  then the game goes on, once", not arena.challenges.holds() and arena.hoard_told and arena.screen.id == "HIDE9", arena.challenges.phase)
+	arena.scenes_told.clear()
+	check("One in the passage", await _watch_scene() == ["01"])
+	await _through_passage()
+	await _go_door(14.5, 0.4, "HIDE9")
+	check("Four on seeing the gold", await _watch_scene() == ["02", "03", "04", "05"] and not arena.level.aurora_taken)
+	await walk(here(10.4, 9.4))
+	await _go_door(10.5, 10.6, "HIDE8")
+	await walk(here(14.5, 1.5))
+	await _through_passage()
+	await _go_door(14.5, 0.4, "HIDE9")
+	await frames(60)
+	check("  only once", not c.holds())
+	await walk(here(10.0, 8.0))
+	Input.action_press("move_up")
+	await until(func(): return arena.level.aurora_taken, 3.0)
+	let_go()
+	check("Four as the crystal is taken and breaks", await _watch_scene() == ["06", "07", "08", "09"])
+	await frames(5)
+	check("  and the words after it", arena.end_words[0].contains("broke") and arena.end_t > 7.0, arena.end_words)
+	await in_room(51)
+	arena.scenes_told.clear()
+	await until(func(): return c.phase == "story", 3.0)
+	await frames(40)
+	var first: Texture2D = c.picture.texture
+	await tap("jump")
+	await until(func(): return c.picture.texture != first, 2.0)
+	check("A goes on to the next picture", c.picture.texture != first)
 	arena.stories = false
+	await until(func(): return not c.holds(), 25.0)
+
+
+## The numbers of the pictures shown until the game goes on.
+func _watch_scene() -> Array:
+	var c: Node = arena.challenges
+	var seen := []
+	await until(func(): return c.holds(), 3.0)
+	while c.holds() and seen.size() < 20:
+		if c.phase == "story":
+			var n: String = c.picture.texture.resource_path.get_file().left(2)
+			if not seen.has(n):
+				seen.append(n)
+		await frames(1)
+	return seen
 
 
 func _through_passage() -> void:
@@ -852,6 +893,17 @@ func _take_shots() -> void:
 		arena.title_t = 0.0
 		await frames(30)
 		await snap("h9b_giant_heap")
+		arena.stories = true
+		arena.scenes_told.clear()
+		await until(func(): return arena.challenges.phase == "story", 3.0)
+		await frames(60)
+		await snap("s1_story")
+		await until(func(): return not arena.challenges.holds(), 30.0)
+		await walk(here(10.0, 6.3))
+		await until(func(): return not arena.challenges.holds(), 30.0)
+		await frames(20)
+		await snap("s2_after")
+		arena.stories = false
 		return
 	await in_room(43)
 	arena.title_t = 0.0

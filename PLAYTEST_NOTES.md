@@ -1,12 +1,12 @@
 # Playtest notes: updated December 28, 2026
 
-New this time: the **[Bandit Hideout](Ceresia-Bandit-Hideout/)**, the first level of the game: nine rooms, five kinds of enemies and the Aurora Crystal. It is the newest build of the whole game, with the Fayrock roads and the Ice, Fire and Earth Dungeons inside, and with ChatGPT's sprites from PRs 17 to 26 already in it. Jared playtested the first two versions, and this is version 3 with those notes built in. The next need is **the cutscene at the gold**, see below.
+New this time: the **[Bandit Hideout](Ceresia-Bandit-Hideout/)**, the first level of the game: nine rooms, five kinds of enemies and the Aurora Crystal. It is the newest build of the whole game, with the Fayrock roads and the Ice, Fire and Earth Dungeons inside, and with ChatGPT's sprites from PRs 17 to 26 already in it. Jared playtested the first two versions, and this is version 3.1 with those notes and the cutscene at the gold built in.
 
 Jared tested and approved the other builds. The beach demo's look is still the visual focus.
 
 | Build | What it is | Start it with |
 |---|---|---|
-| **[Bandit Hideout 3](Ceresia-Bandit-Hideout/)** | **Newest, work from this one.** The Bandit Hideout, plus the roads and all three dungeons | `Play Bandit Hideout.bat` |
+| **[Bandit Hideout 3.1](Ceresia-Bandit-Hideout/)** | **Newest, work from this one.** The Bandit Hideout, plus the roads and all three dungeons | `Play Bandit Hideout.bat` |
 | [Earth Dungeon 2.3](Ceresia-Earth-Dungeon/) | Older. The Earth Dungeon, plus the roads and the Ice and Fire Dungeons with an extra floor each | `Play Earth Dungeon.bat` |
 | [Fire Dungeon 2](Ceresia-Fire-Dungeon/) | Older. The Fayrock roads, the Ice Dungeon and the Fire Dungeon in one level | `Play Fire Dungeon.bat` |
 | **[Beach Cove 2](Ceresia-Beach-Cove/)** | **The visual focus.** One painted room | `Play Beach Cove.bat` |
@@ -28,16 +28,11 @@ Each folder is its own Godot 4.8 project. You can also open its `project.godot` 
 
 [HIDEOUT_NOTES.md](Ceresia-Bandit-Hideout/HIDEOUT_NOTES.md) explains the rooms, the enemies and the "Start at" slider (43 to 51 are rooms 1 to 9).
 
-### Needed: the cutscene at the gold
+### The cutscene at the gold: done
 
-After the vault fight a hidden way opens, a winding passage follows, and then the heroes see the bandits' gold with the Aurora Crystal on top. The cutscene plays at that moment.
+ChatGPT's nine pictures are in `Ceresia-Bandit-Hideout/art/cutscenes/bandit-hideout/`, full size, 1920 x 1080. The number at the front of each name decides when it shows: 01 on entering the secret passage, 02 to 05 on first seeing the gold, 06 to 09 on taking the Aurora Crystal, which breaks into eight pieces that fly away. Each stays 4 seconds, or until A is pressed. To replace one, keep its number. There is no text on them yet; dialogue comes later.
 
-- **Where:** `Ceresia-Bandit-Hideout/art/cutscenes/bandit-hideout/`
-- **Names:** `01-<what it shows>.png`, `02-<what it shows>.png` and so on. The game finds them by itself and shows them in that order, no code needed.
-- **Size:** 1920 x 1080, like the two Fire Lizard pictures in `art/cutscenes/fire-lizard/`.
-- Each picture stays 4 seconds, or until A is pressed. There is no text on them yet.
-- To see it: View / F1, set "Start at" to 51, then Menu / Enter.
-- Start the art branch from `claude/project-thread-te42wc`.
+To see it: View / F1, set "Start at" to 50, then Menu / Enter.
 
 ### New hero sprite sheets
 
