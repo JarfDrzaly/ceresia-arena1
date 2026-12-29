@@ -1,12 +1,13 @@
 # Playtest notes: updated December 28, 2026
 
-New this time: the **[Earth Dungeon](Ceresia-Earth-Dungeon/)**, with all nine rooms and its boss, the Giant Tree. It is the newest build of the whole game, with the Fayrock roads and the Ice and Fire Dungeons inside. Jared has played it and is happy with it. The next need is **its sprites**. Put them into this build: [EARTH_SPRITES.md](Ceresia-Earth-Dungeon/EARTH_SPRITES.md) says where each one goes.
+New this time: the **[Bandit Hideout](Ceresia-Bandit-Hideout/)**, the first level of the game: nine rooms, five kinds of enemies and the Aurora Crystal. It is the newest build of the whole game, with the Fayrock roads and the Ice, Fire and Earth Dungeons inside, and with ChatGPT's sprites from PRs 17 to 26 already in it. Jared playtested the first two versions, and this is version 3 with those notes built in. The next need is **the cutscene at the gold**, see below.
 
 Jared tested and approved the other builds. The beach demo's look is still the visual focus.
 
 | Build | What it is | Start it with |
 |---|---|---|
-| **[Earth Dungeon 2.3](Ceresia-Earth-Dungeon/)** | **Newest, work from this one.** The Earth Dungeon, plus the roads and the Ice and Fire Dungeons with an extra floor each | `Play Earth Dungeon.bat` |
+| **[Bandit Hideout 3](Ceresia-Bandit-Hideout/)** | **Newest, work from this one.** The Bandit Hideout, plus the roads and all three dungeons | `Play Bandit Hideout.bat` |
+| [Earth Dungeon 2.3](Ceresia-Earth-Dungeon/) | Older. The Earth Dungeon, plus the roads and the Ice and Fire Dungeons with an extra floor each | `Play Earth Dungeon.bat` |
 | [Fire Dungeon 2](Ceresia-Fire-Dungeon/) | Older. The Fayrock roads, the Ice Dungeon and the Fire Dungeon in one level | `Play Fire Dungeon.bat` |
 | **[Beach Cove 2](Ceresia-Beach-Cove/)** | **The visual focus.** One painted room | `Play Beach Cove.bat` |
 | [Door Rooms 5](Ceresia-Door-Rooms/) | The combined build: door puzzles, carrying and Tilly's workshop | `Play Door Rooms.bat` |
@@ -17,15 +18,40 @@ Jared tested and approved the other builds. The beach demo's look is still the v
 
 Each folder is its own Godot 4.8 project. You can also open its `project.godot` and press F5.
 
+## The Bandit Hideout
+
+| The secret passage | The crystal on the giant heap |
+|---|---|
+| ![Passage](Ceresia-Bandit-Hideout/pictures/secret-passage.png) | ![Giant heap](Ceresia-Bandit-Hideout/pictures/giant-heap.png) |
+| **The vault fight** | **The storeroom crate** |
+| ![Vault](Ceresia-Bandit-Hideout/pictures/vault-fight.png) | ![Crate](Ceresia-Bandit-Hideout/pictures/storeroom-crate.png) |
+
+[HIDEOUT_NOTES.md](Ceresia-Bandit-Hideout/HIDEOUT_NOTES.md) explains the rooms, the enemies and the "Start at" slider (43 to 51 are rooms 1 to 9).
+
+### Needed: the cutscene at the gold
+
+After the vault fight a hidden way opens, a winding passage follows, and then the heroes see the bandits' gold with the Aurora Crystal on top. The cutscene plays at that moment.
+
+- **Where:** `Ceresia-Bandit-Hideout/art/cutscenes/bandit-hideout/`
+- **Names:** `01-<what it shows>.png`, `02-<what it shows>.png` and so on. The game finds them by itself and shows them in that order, no code needed.
+- **Size:** 1920 x 1080, like the two Fire Lizard pictures in `art/cutscenes/fire-lizard/`.
+- Each picture stays 4 seconds, or until A is pressed. There is no text on them yet.
+- To see it: View / F1, set "Start at" to 51, then Menu / Enter.
+- Start the art branch from `claude/project-thread-te42wc`.
+
+### New hero sprite sheets
+
+Dani and Angela have a 1-pixel dark outline now, like the enemies. New sheets for them need the same outline, color `#140c12`. Dani's ice-walk sheet was drawn about a quarter larger than the walk, so the game shrinks it.
+
 ## The Earth Dungeon
 
 | The doorway to the Heart Amulet | The beetle that guards it |
 |---|---|
 | ![Canopy](Ceresia-Earth-Dungeon/pictures/canopy-doorway.png) | ![Heartwood](Ceresia-Earth-Dungeon/pictures/heartwood-beetle.png) |
-| **The Giant Tree's roots strike** | **The 3-second opening** |
+| **The Giant Tree's roots strike** | **The opening** |
 | ![Roots striking](Ceresia-Earth-Dungeon/pictures/giant-tree-strike.png) | ![Red root open](Ceresia-Earth-Dungeon/pictures/giant-tree-opening.png) |
 
-All of it is placeholder drawing, except the Rose's Thorn picture. [EARTH_DUNGEON_NOTES.md](Ceresia-Earth-Dungeon/EARTH_DUNGEON_NOTES.md) explains the rooms and the "Start at" slider.
+These pictures are from 2.3, with placeholder drawings. The Bandit Hideout build has the sprites, and Jared's newer numbers for the Giant Tree. [EARTH_DUNGEON_NOTES.md](Ceresia-Earth-Dungeon/EARTH_DUNGEON_NOTES.md) explains the rooms and the "Start at" slider.
 
 ## The Fire Dungeon
 
@@ -41,18 +67,9 @@ These pictures are from Fire Dungeon 2. The Earth Dungeon build has the newer ve
 
 **Changes Jared asked for:** bombs now come from breaking pots, and the lava in the secret room stays. Both are in the Earth Dungeon build. Pictures of Nunes making the Fire Lizard grow are still only an idea.
 
-## Needed: sprites for the dungeons
+## Sprites still placeholder
 
-Jared has the full checklist with sizes and frames. In short:
-
-1. **Earth Dungeon enemies:** Moss Slime, Sporecap, Barkback Beetle, Giant Tree and its roots
-2. **Earth Dungeon objects:** Earth crystal, falling leaf, leaf raft, root knots, flower buds, rose bush, stumps, root arches, the entrance
-3. **Fayrock roads:** crow, Pyra and Rime standing, Mallow walking
-4. **Small things in every dungeon:** bushes and pots that break
-
-The Fire and Ice Dungeon enemies and objects from ChatGPT are already in the Earth Dungeon build.
-
-Original designs only. A still picture of each enemy first is enough for Jared to approve the look.
+ChatGPT's sprites for all four dungeons and the roads are in the Bandit Hideout build. Still drawn by code: floors, walls, water, lava, pits, fountains, signs outside the hideout, houses and neighbors. The gold in the hideout was made by a script and is a placeholder too.
 
 ## The beach demo
 
@@ -116,7 +133,7 @@ Each game's own notes list its controls, and which details are Claude's guesses:
 - **Carrying:** X lifts. X then throws while moving, or sets down while standing still.
 - **Tilly:** she moves, talks and reacts to purchases. Finding an amulet asks whether Dani or Angela gets it.
 - **Weapon upgrades:** +1 and +2 also raise charged strikes.
-- **Enemies:** all 33 from PR 5 are in as data. Built and playable so far: slime, crow, Rime Hopper, Frost Shell, Great Frost Shell, Cinder Newt, Ember Moth, Kilnback, Moss Slime, Sporecap, Barkback Beetle, and the bosses Nunes, the Fire Lizard and the Giant Tree.
+- **Enemies:** all 33 from PR 5 are in as data. Built and playable so far: slime, crow, Rime Hopper, Frost Shell, Great Frost Shell, Cinder Newt, Ember Moth, Kilnback, Moss Slime, Sporecap, Barkback Beetle, and the bosses Nunes, the Fire Lizard and the Giant Tree. The Bandit Hideout adds the Lookout, Clubber, Slinger, Mound Mole and Cave Bat.
 
 ## Still open
 
@@ -127,4 +144,4 @@ Each game's own notes list its controls, and which details are Claude's guesses:
 
 ## Checks
 
-Automatic checks on these copies, in Godot 4.8: Beach Cove 33 of 33, Door Rooms 127 of 127, Tilly's Workshop 56 of 56, Shatter Shot 53 of 53, Inferno Puzzle 48 of 48, and Carriage Ride with no failures. The Fire Dungeon build: 243 for the Fire Dungeon and all of them for the Ice Dungeon and the roads. The Earth Dungeon build passes its own checks and those of the Fire and Ice Dungeons and the roads. They don't judge looks, fights or controller feel.
+Automatic checks on these copies, in Godot 4.8: Beach Cove 33 of 33, Door Rooms 127 of 127, Tilly's Workshop 56 of 56, Shatter Shot 53 of 53, Inferno Puzzle 48 of 48, and Carriage Ride with no failures. The Fire Dungeon build: 243 for the Fire Dungeon and all of them for the Ice Dungeon and the roads. The Bandit Hideout build passes its own checks and those of the dungeons and the roads, last run after the changes that touch them. The Earth Dungeon build passes its own checks and those of the Fire and Ice Dungeons and the roads. They don't judge looks, fights or controller feel.
