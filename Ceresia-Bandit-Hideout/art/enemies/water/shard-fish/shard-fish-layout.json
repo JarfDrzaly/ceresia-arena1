@@ -1,0 +1,1776 @@
+{
+  "native_cell": [
+    192,
+    160
+  ],
+  "pivot": [
+    96,
+    80
+  ],
+  "world_scale": 0.6666666666666666,
+  "sampling": "nearest",
+  "directions": {
+    "E": {
+      "blue": {
+        "file": "shard-fish-e-blue.png",
+        "sheet": [
+          768,
+          1280
+        ],
+        "cell": [
+          192,
+          160
+        ],
+        "pivot": [
+          96,
+          80
+        ],
+        "state_frames_row_col": {
+          "shadow": [
+            [
+              0,
+              0
+            ],
+            [
+              0,
+              1
+            ],
+            [
+              0,
+              2
+            ],
+            [
+              0,
+              3
+            ]
+          ],
+          "emerge": [
+            [
+              1,
+              0
+            ],
+            [
+              1,
+              1
+            ],
+            [
+              1,
+              2
+            ]
+          ],
+          "watch": [
+            [
+              2,
+              0
+            ],
+            [
+              2,
+              1
+            ]
+          ],
+          "warning": [
+            [
+              3,
+              0
+            ],
+            [
+              3,
+              1
+            ]
+          ],
+          "snap": [
+            [
+              4,
+              0
+            ],
+            [
+              4,
+              1
+            ],
+            [
+              4,
+              2
+            ]
+          ],
+          "exhausted": [
+            [
+              5,
+              0
+            ],
+            [
+              5,
+              1
+            ]
+          ],
+          "sink": [
+            [
+              6,
+              0
+            ],
+            [
+              6,
+              1
+            ],
+            [
+              6,
+              2
+            ]
+          ],
+          "beaten": [
+            [
+              7,
+              0
+            ],
+            [
+              7,
+              1
+            ],
+            [
+              7,
+              2
+            ]
+          ]
+        },
+        "frames": [
+          {
+            "row": 0,
+            "col": 0,
+            "state": "shadow",
+            "bounds": [
+              22,
+              29,
+              169,
+              131
+            ],
+            "sha256": "83787e8e3c42a30bf6c8af31315dbe015f111325b07d80772334c4fae512617f"
+          },
+          {
+            "row": 0,
+            "col": 1,
+            "state": "shadow",
+            "bounds": [
+              24,
+              29,
+              169,
+              131
+            ],
+            "sha256": "43b85910ec918c41fcd9566d549f1967e32ab775f9064e654fccbda9a172be4a"
+          },
+          {
+            "row": 0,
+            "col": 2,
+            "state": "shadow",
+            "bounds": [
+              25,
+              30,
+              167,
+              129
+            ],
+            "sha256": "12140aa785584d081e2dcf10bc5e6c02a170d5bc7ad1d92ada3674c1aa53f728"
+          },
+          {
+            "row": 0,
+            "col": 3,
+            "state": "shadow",
+            "bounds": [
+              24,
+              30,
+              168,
+              129
+            ],
+            "sha256": "0ccc5b9f0e2abd69a19a96d665973a2dda256498cfec535d0b8adcc8435c5f53"
+          },
+          {
+            "row": 1,
+            "col": 0,
+            "state": "emerge",
+            "bounds": [
+              30,
+              58,
+              163,
+              102
+            ],
+            "sha256": "2395c453a642366954d252b6a6fe8816145e6941c44c701ecde9891e6a3e0c8b"
+          },
+          {
+            "row": 1,
+            "col": 1,
+            "state": "emerge",
+            "bounds": [
+              26,
+              39,
+              166,
+              121
+            ],
+            "sha256": "39d10ed9338e2174503f7a8677de71b0ddae72af40055cb23f62bb66096426cc"
+          },
+          {
+            "row": 1,
+            "col": 2,
+            "state": "emerge",
+            "bounds": [
+              22,
+              29,
+              170,
+              131
+            ],
+            "sha256": "99ba8cdaa390d5a7024ee875b555d80b0841b7ccf4feba92fd4415ffe804efb8"
+          },
+          {
+            "row": 2,
+            "col": 0,
+            "state": "watch",
+            "bounds": [
+              22,
+              29,
+              169,
+              131
+            ],
+            "sha256": "76f6f3bb7f2cf5842e3297514756579ff50f50f447dbadc1b054e18429030913"
+          },
+          {
+            "row": 2,
+            "col": 1,
+            "state": "watch",
+            "bounds": [
+              24,
+              29,
+              169,
+              131
+            ],
+            "sha256": "daf9cf5c43de0d1230f3f442c86e93e42da89efda90b1f2db49e2e4336567155"
+          },
+          {
+            "row": 3,
+            "col": 0,
+            "state": "warning",
+            "bounds": [
+              23,
+              29,
+              169,
+              131
+            ],
+            "sha256": "8f925b2560673e3564108f7db48181ed7af6852b07768dd083cfd693f33cb5f9"
+          },
+          {
+            "row": 3,
+            "col": 1,
+            "state": "warning",
+            "bounds": [
+              23,
+              28,
+              169,
+              133
+            ],
+            "sha256": "b9a2e1cf9381be1d4152d800f5df39cf5c67e14b927459f553a4a174bffe80fd"
+          },
+          {
+            "row": 4,
+            "col": 0,
+            "state": "snap",
+            "bounds": [
+              25,
+              30,
+              167,
+              129
+            ],
+            "sha256": "cd8ea0fd2d9cbca00ec87666afa9af1d0a54b4bf86bfc5d9468010a2ab603290"
+          },
+          {
+            "row": 4,
+            "col": 1,
+            "state": "snap",
+            "bounds": [
+              24,
+              30,
+              168,
+              129
+            ],
+            "sha256": "b400aeab2c146e1505797b726ede3799c502938f6b8955cc5797806b8da054b8"
+          },
+          {
+            "row": 4,
+            "col": 2,
+            "state": "snap",
+            "bounds": [
+              26,
+              30,
+              166,
+              130
+            ],
+            "sha256": "5b20c814a53e2f3341c02e06cd468010f37be868d0e600cf8ab68da94f93ee66"
+          },
+          {
+            "row": 5,
+            "col": 0,
+            "state": "exhausted",
+            "bounds": [
+              25,
+              22,
+              167,
+              137
+            ],
+            "sha256": "6fa0674a599a204e3ce00b09a745b9baeb1ad85a34657fda7ba257a347476545"
+          },
+          {
+            "row": 5,
+            "col": 1,
+            "state": "exhausted",
+            "bounds": [
+              24,
+              28,
+              167,
+              131
+            ],
+            "sha256": "170391a2dda5f1d549170b7ded3b912c90eea02eb2b6747478564c9f1ce4425f"
+          },
+          {
+            "row": 6,
+            "col": 0,
+            "state": "sink",
+            "bounds": [
+              22,
+              38,
+              171,
+              121
+            ],
+            "sha256": "703067595ef9cc1af858a3e77e33312ee156cf06dab7a2abd52210d913e01f91"
+          },
+          {
+            "row": 6,
+            "col": 1,
+            "state": "sink",
+            "bounds": [
+              22,
+              49,
+              170,
+              111
+            ],
+            "sha256": "af7efbd0e197c8d4845a9901b9bd944b292e7a7db7e8405b5deaec6700f7ce1d"
+          },
+          {
+            "row": 6,
+            "col": 2,
+            "state": "sink",
+            "bounds": [
+              25,
+              56,
+              167,
+              103
+            ],
+            "sha256": "e784e7b9d8f1af476ff0593d553b6e56f16cc7d7234bcfb0f870db3fc3f22f1d"
+          },
+          {
+            "row": 7,
+            "col": 0,
+            "state": "beaten",
+            "bounds": [
+              23,
+              26,
+              169,
+              135
+            ],
+            "sha256": "de179f3e3491994aff27a78d91d812300bb86b84ce493222e728b1ba1e3e6b83"
+          },
+          {
+            "row": 7,
+            "col": 1,
+            "state": "beaten",
+            "bounds": [
+              20,
+              36,
+              172,
+              125
+            ],
+            "sha256": "6874a5b7ca8d3e5d65085ac301f672d6cf878214845de5062d5818c590ceb27d"
+          },
+          {
+            "row": 7,
+            "col": 2,
+            "state": "beaten",
+            "bounds": [
+              20,
+              42,
+              171,
+              117
+            ],
+            "sha256": "adb7d42a633434f30a19e643af0298fc4b71c8da5ac74095a33fadc3b6ef7abe"
+          }
+        ],
+        "watch_frame_visual_eye_centers": [
+          {
+            "row": 2,
+            "col": 0,
+            "visual_eye_centers": [
+              [
+                117.7,
+                83.7
+              ],
+              [
+                149.2,
+                83.2
+              ]
+            ]
+          },
+          {
+            "row": 2,
+            "col": 1,
+            "visual_eye_centers": [
+              [
+                118.0,
+                80.6
+              ],
+              [
+                150.1,
+                77.2
+              ]
+            ]
+          }
+        ]
+      },
+      "purple": {
+        "file": "shard-fish-e-purple.png",
+        "sheet": [
+          768,
+          1280
+        ],
+        "cell": [
+          192,
+          160
+        ],
+        "pivot": [
+          96,
+          80
+        ],
+        "state_frames_row_col": {
+          "shadow": [
+            [
+              0,
+              0
+            ],
+            [
+              0,
+              1
+            ],
+            [
+              0,
+              2
+            ],
+            [
+              0,
+              3
+            ]
+          ],
+          "emerge": [
+            [
+              1,
+              0
+            ],
+            [
+              1,
+              1
+            ],
+            [
+              1,
+              2
+            ]
+          ],
+          "watch": [
+            [
+              2,
+              0
+            ],
+            [
+              2,
+              1
+            ]
+          ],
+          "warning": [
+            [
+              3,
+              0
+            ],
+            [
+              3,
+              1
+            ]
+          ],
+          "snap": [
+            [
+              4,
+              0
+            ],
+            [
+              4,
+              1
+            ],
+            [
+              4,
+              2
+            ]
+          ],
+          "exhausted": [
+            [
+              5,
+              0
+            ],
+            [
+              5,
+              1
+            ]
+          ],
+          "sink": [
+            [
+              6,
+              0
+            ],
+            [
+              6,
+              1
+            ],
+            [
+              6,
+              2
+            ]
+          ],
+          "beaten": [
+            [
+              7,
+              0
+            ],
+            [
+              7,
+              1
+            ],
+            [
+              7,
+              2
+            ]
+          ]
+        },
+        "frames": [
+          {
+            "row": 0,
+            "col": 0,
+            "state": "shadow",
+            "bounds": [
+              22,
+              29,
+              169,
+              131
+            ],
+            "sha256": "e69d0cf4459a4f69ee764b1004697d55a86516cb9988ecd172eb4469099f231f"
+          },
+          {
+            "row": 0,
+            "col": 1,
+            "state": "shadow",
+            "bounds": [
+              24,
+              29,
+              169,
+              131
+            ],
+            "sha256": "a5274d66b00ad56cfe34e4942db23b500a971f634d56879d9755d8bf392bc1b8"
+          },
+          {
+            "row": 0,
+            "col": 2,
+            "state": "shadow",
+            "bounds": [
+              25,
+              30,
+              167,
+              129
+            ],
+            "sha256": "1a2ce06f143030713f9b529a007d8db47ce7699b4370ec907c21885335554de3"
+          },
+          {
+            "row": 0,
+            "col": 3,
+            "state": "shadow",
+            "bounds": [
+              24,
+              30,
+              168,
+              129
+            ],
+            "sha256": "b9f5b94bdc464b721444dd31aca6280a464a6c86ab7b995347352195833dc989"
+          },
+          {
+            "row": 1,
+            "col": 0,
+            "state": "emerge",
+            "bounds": [
+              30,
+              58,
+              163,
+              102
+            ],
+            "sha256": "6b674e5eef0ac2519de74a76849fd788b7c7632f805fa6e0be0d807fbed9d147"
+          },
+          {
+            "row": 1,
+            "col": 1,
+            "state": "emerge",
+            "bounds": [
+              26,
+              39,
+              166,
+              121
+            ],
+            "sha256": "ec18b71ce841ee13ee22073ae131fe08e25a153b9f55d6adcfafb768cc188761"
+          },
+          {
+            "row": 1,
+            "col": 2,
+            "state": "emerge",
+            "bounds": [
+              22,
+              29,
+              170,
+              131
+            ],
+            "sha256": "6a0407fa5d87e830ef3105d367d1ea06c586460cff9ecd3c7e4e2a96fa992e2f"
+          },
+          {
+            "row": 2,
+            "col": 0,
+            "state": "watch",
+            "bounds": [
+              22,
+              29,
+              169,
+              131
+            ],
+            "sha256": "bef9ac76e4a1559faf7a2dd2c244a1ebc2b6bc3952382790378ff1fc7c766619"
+          },
+          {
+            "row": 2,
+            "col": 1,
+            "state": "watch",
+            "bounds": [
+              24,
+              29,
+              169,
+              131
+            ],
+            "sha256": "e995997d177866b5d596fbad6f193397467bcd00f301c9df2c4ab0ad53ec4a1a"
+          },
+          {
+            "row": 3,
+            "col": 0,
+            "state": "warning",
+            "bounds": [
+              23,
+              29,
+              169,
+              131
+            ],
+            "sha256": "8deef44eaf757e4f3ae08721c2fb8ce0ed59cf79827180da9085b0b61f40a377"
+          },
+          {
+            "row": 3,
+            "col": 1,
+            "state": "warning",
+            "bounds": [
+              23,
+              28,
+              169,
+              133
+            ],
+            "sha256": "835603bcfa4cc91a025dc2f83bbece8dfbc08aed5ad1549725df806c11dd070c"
+          },
+          {
+            "row": 4,
+            "col": 0,
+            "state": "snap",
+            "bounds": [
+              25,
+              30,
+              167,
+              129
+            ],
+            "sha256": "13ce19ad21f1a47fae26fe0c32692d3447d519ea102fff74104a6130f319b101"
+          },
+          {
+            "row": 4,
+            "col": 1,
+            "state": "snap",
+            "bounds": [
+              24,
+              30,
+              168,
+              129
+            ],
+            "sha256": "415c5512ffbd24947dad8c20aa2f8c1b1386a3bc1d62b85c9de7a1074115211c"
+          },
+          {
+            "row": 4,
+            "col": 2,
+            "state": "snap",
+            "bounds": [
+              26,
+              30,
+              166,
+              130
+            ],
+            "sha256": "ec6d86b99989f61a53d65b807f17af4f76b638e472906c67c7a1114f207468a7"
+          },
+          {
+            "row": 5,
+            "col": 0,
+            "state": "exhausted",
+            "bounds": [
+              25,
+              22,
+              167,
+              137
+            ],
+            "sha256": "1373b12cfbc612866bd1038c91f2b362169d1e9562fb380976b8955d809c6c55"
+          },
+          {
+            "row": 5,
+            "col": 1,
+            "state": "exhausted",
+            "bounds": [
+              24,
+              28,
+              167,
+              131
+            ],
+            "sha256": "55264cc2286968a586c53794229be0cef69002809afed27ccd8d59d2e23b14b9"
+          },
+          {
+            "row": 6,
+            "col": 0,
+            "state": "sink",
+            "bounds": [
+              22,
+              38,
+              171,
+              121
+            ],
+            "sha256": "a12f48d9fae9ff04df48ceb7774e4e2a4454ed5267b63d3b7e46c9b0b490650a"
+          },
+          {
+            "row": 6,
+            "col": 1,
+            "state": "sink",
+            "bounds": [
+              22,
+              49,
+              170,
+              111
+            ],
+            "sha256": "42970f89299e2e07cd10c31d3a3fedbea29493e7608b11774166ddb0f1d72715"
+          },
+          {
+            "row": 6,
+            "col": 2,
+            "state": "sink",
+            "bounds": [
+              25,
+              56,
+              167,
+              103
+            ],
+            "sha256": "c7d0f35b9df9fdc8d6e28aea75fc02f3ff21426f2286e27b6a5d7d589d59fd7f"
+          },
+          {
+            "row": 7,
+            "col": 0,
+            "state": "beaten",
+            "bounds": [
+              23,
+              26,
+              169,
+              135
+            ],
+            "sha256": "9c2c2897785204baf302c3c49182fc968c0c640d0c336b0eb011fc3211337662"
+          },
+          {
+            "row": 7,
+            "col": 1,
+            "state": "beaten",
+            "bounds": [
+              20,
+              36,
+              172,
+              125
+            ],
+            "sha256": "971f95ef7bb60a156c2dbf2540eeedab23240e7fc48d85ffa93d4993554a96de"
+          },
+          {
+            "row": 7,
+            "col": 2,
+            "state": "beaten",
+            "bounds": [
+              20,
+              42,
+              171,
+              117
+            ],
+            "sha256": "167461ef7e52d9f3daf110e2124c5bf465e3602887db9697cc842947f2131bc2"
+          }
+        ],
+        "watch_frame_visual_eye_centers": [
+          {
+            "row": 2,
+            "col": 0,
+            "visual_eye_centers": [
+              [
+                117.7,
+                83.7
+              ],
+              [
+                149.2,
+                83.2
+              ]
+            ]
+          },
+          {
+            "row": 2,
+            "col": 1,
+            "visual_eye_centers": [
+              [
+                118.0,
+                80.6
+              ],
+              [
+                150.1,
+                77.2
+              ]
+            ]
+          }
+        ]
+      }
+    },
+    "NE": {
+      "blue": {
+        "file": "shard-fish-ne-blue.png",
+        "sheet": [
+          768,
+          1280
+        ],
+        "cell": [
+          192,
+          160
+        ],
+        "pivot": [
+          96,
+          80
+        ],
+        "state_frames_row_col": {
+          "shadow": [
+            [
+              0,
+              0
+            ],
+            [
+              0,
+              1
+            ],
+            [
+              0,
+              2
+            ],
+            [
+              0,
+              3
+            ]
+          ],
+          "emerge": [
+            [
+              1,
+              0
+            ],
+            [
+              1,
+              1
+            ],
+            [
+              1,
+              2
+            ]
+          ],
+          "watch": [
+            [
+              2,
+              0
+            ],
+            [
+              2,
+              1
+            ]
+          ],
+          "warning": [
+            [
+              3,
+              0
+            ],
+            [
+              3,
+              1
+            ]
+          ],
+          "snap": [
+            [
+              4,
+              0
+            ],
+            [
+              4,
+              1
+            ],
+            [
+              4,
+              2
+            ]
+          ],
+          "exhausted": [
+            [
+              5,
+              0
+            ],
+            [
+              5,
+              1
+            ]
+          ],
+          "sink": [
+            [
+              6,
+              0
+            ],
+            [
+              6,
+              1
+            ],
+            [
+              6,
+              2
+            ]
+          ],
+          "beaten": [
+            [
+              7,
+              0
+            ],
+            [
+              7,
+              1
+            ],
+            [
+              7,
+              2
+            ]
+          ]
+        },
+        "frames": [
+          {
+            "row": 0,
+            "col": 0,
+            "state": "shadow",
+            "bounds": [
+              31,
+              26,
+              161,
+              135
+            ],
+            "sha256": "78c9f5da2d77b9dd2e746f3e60f90304bfb973fbed43ec9d445fa96ff9aecd0d"
+          },
+          {
+            "row": 0,
+            "col": 1,
+            "state": "shadow",
+            "bounds": [
+              33,
+              26,
+              159,
+              135
+            ],
+            "sha256": "16ef2cd6bc00c40c903c015d878c8b7caa036d996139457a5ae28f281a06390c"
+          },
+          {
+            "row": 0,
+            "col": 2,
+            "state": "shadow",
+            "bounds": [
+              31,
+              22,
+              161,
+              137
+            ],
+            "sha256": "24ab29b24530c79db11914a6f4333c4a1be9046ca3bf8555abf3c82316b06934"
+          },
+          {
+            "row": 0,
+            "col": 3,
+            "state": "shadow",
+            "bounds": [
+              30,
+              20,
+              161,
+              141
+            ],
+            "sha256": "3ac8cc2945d72b46ce29c698500591036f59c86ef0efcdf9bb9c63a99424ab05"
+          },
+          {
+            "row": 1,
+            "col": 0,
+            "state": "emerge",
+            "bounds": [
+              37,
+              48,
+              155,
+              111
+            ],
+            "sha256": "8e48d7630462a0645f4bc6901155490662bf8643a6ca8643c1cec498bcceb4c9"
+          },
+          {
+            "row": 1,
+            "col": 1,
+            "state": "emerge",
+            "bounds": [
+              32,
+              35,
+              159,
+              125
+            ],
+            "sha256": "efe8523a6c27dba2ee830ace2b7cc8960e8cbfa28cec0bfec5316fbe8c86f4d5"
+          },
+          {
+            "row": 1,
+            "col": 2,
+            "state": "emerge",
+            "bounds": [
+              30,
+              26,
+              161,
+              135
+            ],
+            "sha256": "b16c2081e3a584c21f0580cfde3787211f152caae3e52e79066477c2e64bbfc0"
+          },
+          {
+            "row": 2,
+            "col": 0,
+            "state": "watch",
+            "bounds": [
+              31,
+              26,
+              161,
+              135
+            ],
+            "sha256": "e1f2339783b7f1e2abed25b497e00fa0f2efc210d79d305506d57979ead3f0e8"
+          },
+          {
+            "row": 2,
+            "col": 1,
+            "state": "watch",
+            "bounds": [
+              33,
+              26,
+              159,
+              135
+            ],
+            "sha256": "2a6ffcdc78bb7d46461adc460348fd4cca0d54bd456ba8aed5e7ec22e31980c8"
+          },
+          {
+            "row": 3,
+            "col": 0,
+            "state": "warning",
+            "bounds": [
+              32,
+              24,
+              159,
+              136
+            ],
+            "sha256": "e838f57cfbe2e06ee3d05e9f3c04f4274ec98116b73ad15030fc7b16470795a2"
+          },
+          {
+            "row": 3,
+            "col": 1,
+            "state": "warning",
+            "bounds": [
+              33,
+              22,
+              159,
+              139
+            ],
+            "sha256": "9aac974353e1175ed3cd9f984f5c0ad66f6d32c867878b5193c78ad73adccbc4"
+          },
+          {
+            "row": 4,
+            "col": 0,
+            "state": "snap",
+            "bounds": [
+              31,
+              22,
+              161,
+              137
+            ],
+            "sha256": "8eb2ea192495cd49eedf8687a7dee884b5fa14c76528f70b9020c938940dba7c"
+          },
+          {
+            "row": 4,
+            "col": 1,
+            "state": "snap",
+            "bounds": [
+              30,
+              20,
+              161,
+              141
+            ],
+            "sha256": "9a9114c37dac19636f51e4e94f670d9a7edf000d035cf42e0189df0c53bcc3c4"
+          },
+          {
+            "row": 4,
+            "col": 2,
+            "state": "snap",
+            "bounds": [
+              33,
+              22,
+              159,
+              138
+            ],
+            "sha256": "1b056aa7c65cfd8d21b931a6cf7bc18b80e8862ead7288065f1df3dfa04c6e1b"
+          },
+          {
+            "row": 5,
+            "col": 0,
+            "state": "exhausted",
+            "bounds": [
+              34,
+              24,
+              159,
+              135
+            ],
+            "sha256": "07d315568758519ea313447019196cb98370d4b89480823faafb71462ec83aae"
+          },
+          {
+            "row": 5,
+            "col": 1,
+            "state": "exhausted",
+            "bounds": [
+              33,
+              26,
+              159,
+              134
+            ],
+            "sha256": "e84c9ba31e1e104dfef3638f68eb79ecd15ad9de92c8a9bb24e7fb0ccf2a9594"
+          },
+          {
+            "row": 6,
+            "col": 0,
+            "state": "sink",
+            "bounds": [
+              32,
+              28,
+              161,
+              131
+            ],
+            "sha256": "468bf28c045c2bb5dd41d5b1394e19ae029bc035a9e0bb984a025df76f987b5a"
+          },
+          {
+            "row": 6,
+            "col": 1,
+            "state": "sink",
+            "bounds": [
+              32,
+              32,
+              160,
+              127
+            ],
+            "sha256": "1cf3fe4763c7fa0420ce56b2d248e324d36823c01a055bbd667a25d7fe9b6cdb"
+          },
+          {
+            "row": 6,
+            "col": 2,
+            "state": "sink",
+            "bounds": [
+              34,
+              36,
+              158,
+              123
+            ],
+            "sha256": "55cafaecb8a6d4c9d00881cea92729883c3937f20f8e9fce5c6720996393cf53"
+          },
+          {
+            "row": 7,
+            "col": 0,
+            "state": "beaten",
+            "bounds": [
+              32,
+              23,
+              159,
+              137
+            ],
+            "sha256": "97524b79885ae0727898603ef0b98353daac739b9a2cd0f7ddfa83f16205cbc8"
+          },
+          {
+            "row": 7,
+            "col": 1,
+            "state": "beaten",
+            "bounds": [
+              32,
+              23,
+              160,
+              137
+            ],
+            "sha256": "978cc9ebea5607a3cd8c72fc4164ee073e2eb1e59ed58d002616387c3da1e995"
+          },
+          {
+            "row": 7,
+            "col": 2,
+            "state": "beaten",
+            "bounds": [
+              32,
+              25,
+              161,
+              135
+            ],
+            "sha256": "9fbdf646525432827302d3b88d027511726a0d3c97b6d4a41041170ca6fd93b2"
+          }
+        ],
+        "watch_frame_visual_eye_centers": [
+          {
+            "row": 2,
+            "col": 0,
+            "visual_eye_centers": [
+              [
+                134.3,
+                31.2
+              ],
+              [
+                138.6,
+                40.0
+              ]
+            ]
+          },
+          {
+            "row": 2,
+            "col": 1,
+            "visual_eye_centers": [
+              [
+                138.3,
+                31.1
+              ],
+              [
+                141.8,
+                40.9
+              ]
+            ]
+          }
+        ]
+      },
+      "purple": {
+        "file": "shard-fish-ne-purple.png",
+        "sheet": [
+          768,
+          1280
+        ],
+        "cell": [
+          192,
+          160
+        ],
+        "pivot": [
+          96,
+          80
+        ],
+        "state_frames_row_col": {
+          "shadow": [
+            [
+              0,
+              0
+            ],
+            [
+              0,
+              1
+            ],
+            [
+              0,
+              2
+            ],
+            [
+              0,
+              3
+            ]
+          ],
+          "emerge": [
+            [
+              1,
+              0
+            ],
+            [
+              1,
+              1
+            ],
+            [
+              1,
+              2
+            ]
+          ],
+          "watch": [
+            [
+              2,
+              0
+            ],
+            [
+              2,
+              1
+            ]
+          ],
+          "warning": [
+            [
+              3,
+              0
+            ],
+            [
+              3,
+              1
+            ]
+          ],
+          "snap": [
+            [
+              4,
+              0
+            ],
+            [
+              4,
+              1
+            ],
+            [
+              4,
+              2
+            ]
+          ],
+          "exhausted": [
+            [
+              5,
+              0
+            ],
+            [
+              5,
+              1
+            ]
+          ],
+          "sink": [
+            [
+              6,
+              0
+            ],
+            [
+              6,
+              1
+            ],
+            [
+              6,
+              2
+            ]
+          ],
+          "beaten": [
+            [
+              7,
+              0
+            ],
+            [
+              7,
+              1
+            ],
+            [
+              7,
+              2
+            ]
+          ]
+        },
+        "frames": [
+          {
+            "row": 0,
+            "col": 0,
+            "state": "shadow",
+            "bounds": [
+              31,
+              26,
+              161,
+              135
+            ],
+            "sha256": "4aaab8d69994693e5ac309fc18c40fe4a3a077afa83fe3c39df5b40b7203902f"
+          },
+          {
+            "row": 0,
+            "col": 1,
+            "state": "shadow",
+            "bounds": [
+              33,
+              26,
+              159,
+              135
+            ],
+            "sha256": "08fd4781e2e9d0d49733ca7463cf5ee6a1a618eeee0c68c9b0b6a1ea7a58b362"
+          },
+          {
+            "row": 0,
+            "col": 2,
+            "state": "shadow",
+            "bounds": [
+              31,
+              22,
+              161,
+              137
+            ],
+            "sha256": "ba4ade52514290e4fe8a02a93e912e45dd9b421513a5c35563c9de4d8420e6ed"
+          },
+          {
+            "row": 0,
+            "col": 3,
+            "state": "shadow",
+            "bounds": [
+              30,
+              20,
+              161,
+              141
+            ],
+            "sha256": "d1aa0e90e4a2afbb0db779da39b4db29fcf095c0518313cae23627c683713f78"
+          },
+          {
+            "row": 1,
+            "col": 0,
+            "state": "emerge",
+            "bounds": [
+              37,
+              48,
+              155,
+              111
+            ],
+            "sha256": "e8dcea2db857b8424237a3f2b4003c56db71655d7f4970e6c9455e11f373d54f"
+          },
+          {
+            "row": 1,
+            "col": 1,
+            "state": "emerge",
+            "bounds": [
+              32,
+              35,
+              159,
+              125
+            ],
+            "sha256": "4e1538a0c4fdd6cbc34c5b5c2469c374925cb408361dd95ac8d5f73dd64af753"
+          },
+          {
+            "row": 1,
+            "col": 2,
+            "state": "emerge",
+            "bounds": [
+              30,
+              26,
+              161,
+              135
+            ],
+            "sha256": "c02940407915d573b3719a0a758e69afba1370758ee1b772f77a0cec91fefe35"
+          },
+          {
+            "row": 2,
+            "col": 0,
+            "state": "watch",
+            "bounds": [
+              31,
+              26,
+              161,
+              135
+            ],
+            "sha256": "e632b99b41b6c0755fe904f04b77aad31211699d8d0b5d8397c0c59d923baaa2"
+          },
+          {
+            "row": 2,
+            "col": 1,
+            "state": "watch",
+            "bounds": [
+              33,
+              26,
+              159,
+              135
+            ],
+            "sha256": "3783f470edd646fd6c3e77df907b972ee5d7dc2b0d86c1875ed4d70a2c9ab638"
+          },
+          {
+            "row": 3,
+            "col": 0,
+            "state": "warning",
+            "bounds": [
+              32,
+              24,
+              159,
+              136
+            ],
+            "sha256": "22e1f24def361b0531e4a0f5bcf6976f43b91b22bd66179e3d4d56d1dd474fde"
+          },
+          {
+            "row": 3,
+            "col": 1,
+            "state": "warning",
+            "bounds": [
+              33,
+              22,
+              159,
+              139
+            ],
+            "sha256": "f8d0ba04dd0537212b23b462730e31d2378b436cff8ed9229d0458e22a4eb1a9"
+          },
+          {
+            "row": 4,
+            "col": 0,
+            "state": "snap",
+            "bounds": [
+              31,
+              22,
+              161,
+              137
+            ],
+            "sha256": "e4013c201888ff1dd373f116cff72a8adf1d92c3d4a486aa395106e3a896c34d"
+          },
+          {
+            "row": 4,
+            "col": 1,
+            "state": "snap",
+            "bounds": [
+              30,
+              20,
+              161,
+              141
+            ],
+            "sha256": "28a67ddc282bfd9521ceba75eee6e37f963e1418f3462000c41642cbd106db6f"
+          },
+          {
+            "row": 4,
+            "col": 2,
+            "state": "snap",
+            "bounds": [
+              33,
+              22,
+              159,
+              138
+            ],
+            "sha256": "b517d51f3e079d67e5da2e232628b492f1d6b4925da956d28207f6266a6d8fa7"
+          },
+          {
+            "row": 5,
+            "col": 0,
+            "state": "exhausted",
+            "bounds": [
+              34,
+              24,
+              159,
+              135
+            ],
+            "sha256": "593f9e5f4074326997e12deb66e4afea4745b998684a8961632169773a898172"
+          },
+          {
+            "row": 5,
+            "col": 1,
+            "state": "exhausted",
+            "bounds": [
+              33,
+              26,
+              159,
+              134
+            ],
+            "sha256": "e1709b91dc073c05ae49773f99293f4e282727df0f4fa7baada4c0b11b7287bd"
+          },
+          {
+            "row": 6,
+            "col": 0,
+            "state": "sink",
+            "bounds": [
+              32,
+              28,
+              161,
+              131
+            ],
+            "sha256": "3bd33186bba8b5605fd08f8528a36b433503d8a401d2fcb13cd01b1af87a7a83"
+          },
+          {
+            "row": 6,
+            "col": 1,
+            "state": "sink",
+            "bounds": [
+              32,
+              32,
+              160,
+              127
+            ],
+            "sha256": "485ce1442d8857a72af308ed4a809047a8fc0807e6032fbbf1c565a8aee12cde"
+          },
+          {
+            "row": 6,
+            "col": 2,
+            "state": "sink",
+            "bounds": [
+              34,
+              36,
+              158,
+              123
+            ],
+            "sha256": "99e0d7108edff5bb43b18447818e0bf0784620dd4a94d278fc569824e6e8d5c9"
+          },
+          {
+            "row": 7,
+            "col": 0,
+            "state": "beaten",
+            "bounds": [
+              32,
+              23,
+              159,
+              137
+            ],
+            "sha256": "13a66fee1613a353c1b63a3cc4ebb86f9cb9e9e0d2c774a74bcc13dce5551a55"
+          },
+          {
+            "row": 7,
+            "col": 1,
+            "state": "beaten",
+            "bounds": [
+              32,
+              23,
+              160,
+              137
+            ],
+            "sha256": "285049332a520abc7b7bac2e04368e7559bbd7a2675a1cf3e83710560b433371"
+          },
+          {
+            "row": 7,
+            "col": 2,
+            "state": "beaten",
+            "bounds": [
+              32,
+              25,
+              161,
+              135
+            ],
+            "sha256": "a69574815ddd0998908bcb94673418595055509cda601bd283c70aadba53bb70"
+          }
+        ],
+        "watch_frame_visual_eye_centers": [
+          {
+            "row": 2,
+            "col": 0,
+            "visual_eye_centers": [
+              [
+                134.3,
+                31.2
+              ],
+              [
+                138.6,
+                40.0
+              ]
+            ]
+          },
+          {
+            "row": 2,
+            "col": 1,
+            "visual_eye_centers": [
+              [
+                138.3,
+                31.1
+              ],
+              [
+                141.8,
+                40.9
+              ]
+            ]
+          }
+        ]
+      }
+    }
+  },
+  "tongue": {
+    "file": "fish-tongue.png",
+    "cell": [
+      112,
+      32
+    ],
+    "pivot": [
+      2,
+      16
+    ],
+    "sheet": [
+      336,
+      96
+    ],
+    "frames": [
+      {
+        "row": 0,
+        "col": 0,
+        "state": "roll_out",
+        "bounds": [
+          2,
+          3,
+          45,
+          30
+        ],
+        "sha256": "505b57aa6798c0ad9176813f9a38826747ad4da8290600e9d97b28e83f94eb08"
+      },
+      {
+        "row": 0,
+        "col": 1,
+        "state": "roll_out",
+        "bounds": [
+          2,
+          4,
+          72,
+          29
+        ],
+        "sha256": "45d709982a2f692d63bf2cb9f9dc2128ff9adec444710098607ca798d485eddd"
+      },
+      {
+        "row": 0,
+        "col": 2,
+        "state": "roll_out",
+        "bounds": [
+          2,
+          3,
+          110,
+          29
+        ],
+        "sha256": "59a0f6498ddb475fd33fe5fc5528dd15829d0a60f597a824ab8f9ff5d4b7f48d"
+      },
+      {
+        "row": 1,
+        "col": 0,
+        "state": "lying",
+        "bounds": [
+          2,
+          6,
+          98,
+          27
+        ],
+        "sha256": "7a56319fb760e6e92ffa9090a36229b59249b7b387c5ca060cd7221d68e85882"
+      },
+      {
+        "row": 1,
+        "col": 1,
+        "state": "lying",
+        "bounds": [
+          2,
+          4,
+          98,
+          28
+        ],
+        "sha256": "3be92fc5abd257b0ce9f717457cdacda5a03f8969487669f9bfda3fda25d81cd"
+      },
+      {
+        "row": 2,
+        "col": 0,
+        "state": "hurt",
+        "bounds": [
+          2,
+          4,
+          60,
+          28
+        ],
+        "sha256": "c1476209d1a7273701f8dade2df65d7261f88aa2bb61fd3262568ca1d0141996"
+      }
+    ]
+  },
+  "direction_note": "E and true NE; rotate or mirror to other headings in existing code. Boss eye targets remain determined by runtime geometry. Shark-shaped underwater silhouettes are separate visual state, never baked ground shadows. Purple phase keeps yellow eyes and cyan crystals."
+}

@@ -1,0 +1,695 @@
+{
+  "character": "siltjaw-eel",
+  "image": "siltjaw-eel.png",
+  "red_image": "siltjaw-eel-red.png",
+  "cell_px": [
+    128,
+    64
+  ],
+  "atlas_px": [
+    512,
+    640
+  ],
+  "anchor_px": [
+    64,
+    32
+  ],
+  "scale": 0.6666666666666666,
+  "sampling": "nearest",
+  "bounds_format": "[x,y,width,height] exact nontransparent cell-local coordinates",
+  "animation_clips": [
+    {
+      "action": "swim",
+      "facing": "E",
+      "loop": true,
+      "frames": [
+        {
+          "cell": [
+            0,
+            0
+          ],
+          "bounds_xywh": [
+            11,
+            11,
+            107,
+            42
+          ],
+          "fit_scale_adjusted": false,
+          "duration_ms": 110
+        },
+        {
+          "cell": [
+            1,
+            0
+          ],
+          "bounds_xywh": [
+            6,
+            12,
+            116,
+            41
+          ],
+          "fit_scale_adjusted": false,
+          "duration_ms": 110
+        },
+        {
+          "cell": [
+            2,
+            0
+          ],
+          "bounds_xywh": [
+            10,
+            10,
+            108,
+            45
+          ],
+          "fit_scale_adjusted": false,
+          "duration_ms": 110
+        },
+        {
+          "cell": [
+            3,
+            0
+          ],
+          "bounds_xywh": [
+            4,
+            12,
+            121,
+            40
+          ],
+          "fit_scale_adjusted": false,
+          "duration_ms": 110
+        }
+      ]
+    },
+    {
+      "action": "jaw_warning",
+      "facing": "E",
+      "loop": false,
+      "frames": [
+        {
+          "cell": [
+            0,
+            1
+          ],
+          "bounds_xywh": [
+            9,
+            11,
+            110,
+            42
+          ],
+          "fit_scale_adjusted": false,
+          "duration_ms": 220
+        },
+        {
+          "cell": [
+            1,
+            1
+          ],
+          "bounds_xywh": [
+            10,
+            10,
+            108,
+            45
+          ],
+          "fit_scale_adjusted": false,
+          "duration_ms": 280
+        }
+      ]
+    },
+    {
+      "action": "lunge",
+      "facing": "E",
+      "loop": false,
+      "frames": [
+        {
+          "cell": [
+            2,
+            1
+          ],
+          "bounds_xywh": [
+            6,
+            15,
+            117,
+            35
+          ],
+          "fit_scale_adjusted": false,
+          "duration_ms": 85
+        },
+        {
+          "cell": [
+            3,
+            1
+          ],
+          "bounds_xywh": [
+            2,
+            15,
+            124,
+            34
+          ],
+          "fit_scale_adjusted": true,
+          "duration_ms": 115
+        }
+      ]
+    },
+    {
+      "action": "rest",
+      "facing": "E",
+      "loop": true,
+      "frames": [
+        {
+          "cell": [
+            0,
+            2
+          ],
+          "bounds_xywh": [
+            10,
+            14,
+            109,
+            37
+          ],
+          "fit_scale_adjusted": false,
+          "duration_ms": 210
+        },
+        {
+          "cell": [
+            1,
+            2
+          ],
+          "bounds_xywh": [
+            11,
+            14,
+            107,
+            37
+          ],
+          "fit_scale_adjusted": false,
+          "duration_ms": 210
+        }
+      ]
+    },
+    {
+      "action": "thrash_wet_floor",
+      "facing": "E",
+      "loop": true,
+      "frames": [
+        {
+          "cell": [
+            2,
+            2
+          ],
+          "bounds_xywh": [
+            15,
+            13,
+            98,
+            39
+          ],
+          "fit_scale_adjusted": false,
+          "duration_ms": 105
+        },
+        {
+          "cell": [
+            3,
+            2
+          ],
+          "bounds_xywh": [
+            20,
+            10,
+            88,
+            44
+          ],
+          "fit_scale_adjusted": false,
+          "duration_ms": 95
+        },
+        {
+          "cell": [
+            0,
+            3
+          ],
+          "bounds_xywh": [
+            17,
+            12,
+            95,
+            40
+          ],
+          "fit_scale_adjusted": false,
+          "duration_ms": 105
+        },
+        {
+          "cell": [
+            1,
+            3
+          ],
+          "bounds_xywh": [
+            19,
+            12,
+            90,
+            40
+          ],
+          "fit_scale_adjusted": false,
+          "duration_ms": 95
+        }
+      ]
+    },
+    {
+      "action": "leap",
+      "facing": "E",
+      "loop": false,
+      "frames": [
+        {
+          "cell": [
+            2,
+            3
+          ],
+          "bounds_xywh": [
+            18,
+            10,
+            93,
+            44
+          ],
+          "fit_scale_adjusted": false,
+          "duration_ms": 110
+        },
+        {
+          "cell": [
+            3,
+            3
+          ],
+          "bounds_xywh": [
+            16,
+            8,
+            97,
+            48
+          ],
+          "fit_scale_adjusted": false,
+          "duration_ms": 90
+        },
+        {
+          "cell": [
+            0,
+            4
+          ],
+          "bounds_xywh": [
+            13,
+            11,
+            103,
+            42
+          ],
+          "fit_scale_adjusted": false,
+          "duration_ms": 120
+        }
+      ]
+    },
+    {
+      "action": "beaten",
+      "facing": "E",
+      "loop": false,
+      "frames": [
+        {
+          "cell": [
+            1,
+            4
+          ],
+          "bounds_xywh": [
+            11,
+            14,
+            106,
+            37
+          ],
+          "fit_scale_adjusted": false,
+          "duration_ms": 140
+        },
+        {
+          "cell": [
+            2,
+            4
+          ],
+          "bounds_xywh": [
+            8,
+            17,
+            113,
+            31
+          ],
+          "fit_scale_adjusted": false,
+          "duration_ms": 180
+        },
+        {
+          "cell": [
+            3,
+            4
+          ],
+          "bounds_xywh": [
+            3,
+            20,
+            123,
+            25
+          ],
+          "fit_scale_adjusted": false,
+          "duration_ms": 380
+        }
+      ]
+    },
+    {
+      "action": "swim",
+      "facing": "NE",
+      "loop": true,
+      "frames": [
+        {
+          "cell": [
+            0,
+            5
+          ],
+          "bounds_xywh": [
+            16,
+            6,
+            96,
+            52
+          ],
+          "fit_scale_adjusted": false,
+          "duration_ms": 110
+        },
+        {
+          "cell": [
+            1,
+            5
+          ],
+          "bounds_xywh": [
+            14,
+            7,
+            101,
+            50
+          ],
+          "fit_scale_adjusted": false,
+          "duration_ms": 110
+        },
+        {
+          "cell": [
+            2,
+            5
+          ],
+          "bounds_xywh": [
+            15,
+            8,
+            99,
+            49
+          ],
+          "fit_scale_adjusted": false,
+          "duration_ms": 110
+        },
+        {
+          "cell": [
+            3,
+            5
+          ],
+          "bounds_xywh": [
+            11,
+            7,
+            106,
+            50
+          ],
+          "fit_scale_adjusted": false,
+          "duration_ms": 110
+        }
+      ]
+    },
+    {
+      "action": "jaw_warning",
+      "facing": "NE",
+      "loop": false,
+      "frames": [
+        {
+          "cell": [
+            0,
+            6
+          ],
+          "bounds_xywh": [
+            16,
+            7,
+            97,
+            50
+          ],
+          "fit_scale_adjusted": false,
+          "duration_ms": 220
+        },
+        {
+          "cell": [
+            1,
+            6
+          ],
+          "bounds_xywh": [
+            16,
+            8,
+            96,
+            48
+          ],
+          "fit_scale_adjusted": false,
+          "duration_ms": 280
+        }
+      ]
+    },
+    {
+      "action": "lunge",
+      "facing": "NE",
+      "loop": false,
+      "frames": [
+        {
+          "cell": [
+            2,
+            6
+          ],
+          "bounds_xywh": [
+            11,
+            3,
+            106,
+            58
+          ],
+          "fit_scale_adjusted": false,
+          "duration_ms": 85
+        },
+        {
+          "cell": [
+            3,
+            6
+          ],
+          "bounds_xywh": [
+            9,
+            4,
+            111,
+            57
+          ],
+          "fit_scale_adjusted": false,
+          "duration_ms": 115
+        }
+      ]
+    },
+    {
+      "action": "rest",
+      "facing": "NE",
+      "loop": true,
+      "frames": [
+        {
+          "cell": [
+            0,
+            7
+          ],
+          "bounds_xywh": [
+            15,
+            8,
+            99,
+            49
+          ],
+          "fit_scale_adjusted": false,
+          "duration_ms": 210
+        },
+        {
+          "cell": [
+            1,
+            7
+          ],
+          "bounds_xywh": [
+            13,
+            9,
+            102,
+            47
+          ],
+          "fit_scale_adjusted": false,
+          "duration_ms": 210
+        }
+      ]
+    },
+    {
+      "action": "thrash_wet_floor",
+      "facing": "NE",
+      "loop": true,
+      "frames": [
+        {
+          "cell": [
+            2,
+            7
+          ],
+          "bounds_xywh": [
+            17,
+            7,
+            95,
+            50
+          ],
+          "fit_scale_adjusted": false,
+          "duration_ms": 105
+        },
+        {
+          "cell": [
+            3,
+            7
+          ],
+          "bounds_xywh": [
+            19,
+            2,
+            91,
+            60
+          ],
+          "fit_scale_adjusted": true,
+          "duration_ms": 95
+        },
+        {
+          "cell": [
+            0,
+            8
+          ],
+          "bounds_xywh": [
+            21,
+            4,
+            87,
+            56
+          ],
+          "fit_scale_adjusted": false,
+          "duration_ms": 105
+        },
+        {
+          "cell": [
+            1,
+            8
+          ],
+          "bounds_xywh": [
+            20,
+            6,
+            88,
+            52
+          ],
+          "fit_scale_adjusted": false,
+          "duration_ms": 95
+        }
+      ]
+    },
+    {
+      "action": "leap",
+      "facing": "NE",
+      "loop": false,
+      "frames": [
+        {
+          "cell": [
+            2,
+            8
+          ],
+          "bounds_xywh": [
+            24,
+            2,
+            80,
+            60
+          ],
+          "fit_scale_adjusted": true,
+          "duration_ms": 110
+        },
+        {
+          "cell": [
+            3,
+            8
+          ],
+          "bounds_xywh": [
+            23,
+            2,
+            83,
+            60
+          ],
+          "fit_scale_adjusted": true,
+          "duration_ms": 90
+        },
+        {
+          "cell": [
+            0,
+            9
+          ],
+          "bounds_xywh": [
+            15,
+            7,
+            98,
+            51
+          ],
+          "fit_scale_adjusted": false,
+          "duration_ms": 120
+        }
+      ]
+    },
+    {
+      "action": "beaten",
+      "facing": "NE",
+      "loop": false,
+      "frames": [
+        {
+          "cell": [
+            1,
+            9
+          ],
+          "bounds_xywh": [
+            15,
+            8,
+            98,
+            48
+          ],
+          "fit_scale_adjusted": false,
+          "duration_ms": 140
+        },
+        {
+          "cell": [
+            2,
+            9
+          ],
+          "bounds_xywh": [
+            12,
+            11,
+            105,
+            43
+          ],
+          "fit_scale_adjusted": false,
+          "duration_ms": 180
+        },
+        {
+          "cell": [
+            3,
+            9
+          ],
+          "bounds_xywh": [
+            9,
+            14,
+            111,
+            37
+          ],
+          "fit_scale_adjusted": false,
+          "duration_ms": 380
+        }
+      ]
+    }
+  ],
+  "source": "Jared-approved Ceresia Water Dungeon Enemy Concepts",
+  "red_variant": "Deterministic per-pixel selective hue remap, exact same atlas geometry/alpha/cell frames. No overlay on sprite.",
+  "padding_cells": [],
+  "anchor_note": "Water-plane center pivot. Rotate as needed for other facings; NE is separately drawn with a further 12-degree tilt to read diagonally inside the 128×64 shape. No gameplay translation or jump height baked.",
+  "used_cells": 40,
+  "visible_bounds_px": {
+    "width_px": [
+      80,
+      124
+    ],
+    "height_px": [
+      25,
+      60
+    ]
+  }
+}

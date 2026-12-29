@@ -1,0 +1,7 @@
+# Shard-Changed Fish — Water Dungeon boss art
+Approved cobalt concept with icy turquoise dorsal crystals, prominent yellow eyes, oversized jaws and stout fin arms for gripping the platform. Full adult art is approx. 146 drawn pixels wide E; diagonal foreshortens naturally.
+
+- Two true action headings E and NE; each has 22 frames organized in fixed 192×160 cells, four columns × eight rows. States: submerged silhouette 4, emerge 3, watch 2, jaw warning 2, snap 3, exhausted eyes shut/mouth open 2, sink 3, beaten 3. A separate purple second-half atlas repeats every pose with the same silhouette and yellow eyes, leaving cyan crystals readable. 
+- All cells have shared center pivot (96,80); two-thirds scale, nearest-neighbor sampling. Only the four submerged silhouettes use translucent alpha; the surfaced fish has opaque pixels with transparent exterior. The silhouettes are intentional underwater telegraph art, not attached ground shadows.
+- Detached tongue: 112×32 frame (up to ~108×27 visible), roll out 3, lying 2 and hurt 1; anchor (2,16) at its left end. Rotate to match mouth direction. The layout file includes alpha bounds and state indices, plus sample visual eye centers for watch poses. Use existing game targeting and timing rules; far eye can be partly occluded in the oblique NE perspective.
+- Engine remains responsible for waves, water effects, warning lines, claws' hit areas, health, movement, and Latchline target geometry. No gameplay code changes, no runtime integration test. Art is staged for the unpublished Water build. 

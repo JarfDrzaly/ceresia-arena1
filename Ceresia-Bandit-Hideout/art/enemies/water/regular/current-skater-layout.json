@@ -1,0 +1,296 @@
+{
+  "character": "current-skater",
+  "image": "current-skater.png",
+  "red_image": "current-skater-red.png",
+  "cell_px": [
+    64,
+    64
+  ],
+  "atlas_px": [
+    320,
+    192
+  ],
+  "anchor_px": [
+    32,
+    32
+  ],
+  "scale": 0.6666666666666666,
+  "sampling": "nearest",
+  "bounds_format": "[x,y,width,height] exact nontransparent cell-local coordinates",
+  "animation_clips": [
+    {
+      "action": "drift",
+      "facing": "E",
+      "loop": true,
+      "frames": [
+        {
+          "cell": [
+            0,
+            0
+          ],
+          "bounds_xywh": [
+            6,
+            16,
+            53,
+            33
+          ],
+          "fit_scale_adjusted": false,
+          "duration_ms": 105
+        },
+        {
+          "cell": [
+            1,
+            0
+          ],
+          "bounds_xywh": [
+            7,
+            16,
+            51,
+            32
+          ],
+          "fit_scale_adjusted": false,
+          "duration_ms": 110
+        },
+        {
+          "cell": [
+            2,
+            0
+          ],
+          "bounds_xywh": [
+            6,
+            15,
+            53,
+            34
+          ],
+          "fit_scale_adjusted": false,
+          "duration_ms": 105
+        },
+        {
+          "cell": [
+            3,
+            0
+          ],
+          "bounds_xywh": [
+            6,
+            17,
+            53,
+            30
+          ],
+          "fit_scale_adjusted": false,
+          "duration_ms": 110
+        }
+      ]
+    },
+    {
+      "action": "warning_crouch",
+      "facing": "E",
+      "loop": false,
+      "frames": [
+        {
+          "cell": [
+            4,
+            0
+          ],
+          "bounds_xywh": [
+            6,
+            20,
+            53,
+            25
+          ],
+          "fit_scale_adjusted": false,
+          "duration_ms": 180
+        },
+        {
+          "cell": [
+            0,
+            1
+          ],
+          "bounds_xywh": [
+            7,
+            22,
+            50,
+            21
+          ],
+          "fit_scale_adjusted": false,
+          "duration_ms": 220
+        }
+      ]
+    },
+    {
+      "action": "dart",
+      "facing": "E",
+      "loop": false,
+      "frames": [
+        {
+          "cell": [
+            1,
+            1
+          ],
+          "bounds_xywh": [
+            9,
+            17,
+            47,
+            30
+          ],
+          "fit_scale_adjusted": false,
+          "duration_ms": 75
+        },
+        {
+          "cell": [
+            2,
+            1
+          ],
+          "bounds_xywh": [
+            7,
+            18,
+            51,
+            29
+          ],
+          "fit_scale_adjusted": false,
+          "duration_ms": 100
+        }
+      ]
+    },
+    {
+      "action": "rest",
+      "facing": "E",
+      "loop": true,
+      "frames": [
+        {
+          "cell": [
+            3,
+            1
+          ],
+          "bounds_xywh": [
+            7,
+            16,
+            51,
+            33
+          ],
+          "fit_scale_adjusted": false,
+          "duration_ms": 200
+        },
+        {
+          "cell": [
+            4,
+            1
+          ],
+          "bounds_xywh": [
+            6,
+            16,
+            52,
+            32
+          ],
+          "fit_scale_adjusted": false,
+          "duration_ms": 200
+        }
+      ]
+    },
+    {
+      "action": "beaten",
+      "facing": "E",
+      "loop": false,
+      "frames": [
+        {
+          "cell": [
+            0,
+            2
+          ],
+          "bounds_xywh": [
+            5,
+            19,
+            54,
+            27
+          ],
+          "fit_scale_adjusted": false,
+          "duration_ms": 125
+        },
+        {
+          "cell": [
+            1,
+            2
+          ],
+          "bounds_xywh": [
+            5,
+            22,
+            54,
+            20
+          ],
+          "fit_scale_adjusted": false,
+          "duration_ms": 160
+        },
+        {
+          "cell": [
+            2,
+            2
+          ],
+          "bounds_xywh": [
+            7,
+            24,
+            50,
+            16
+          ],
+          "fit_scale_adjusted": false,
+          "duration_ms": 330
+        }
+      ]
+    },
+    {
+      "action": "still",
+      "facing": "S",
+      "loop": false,
+      "frames": [
+        {
+          "cell": [
+            3,
+            2
+          ],
+          "bounds_xywh": [
+            9,
+            12,
+            47,
+            41
+          ],
+          "fit_scale_adjusted": false,
+          "duration_ms": 200
+        }
+      ]
+    },
+    {
+      "action": "still",
+      "facing": "N",
+      "loop": false,
+      "frames": [
+        {
+          "cell": [
+            4,
+            2
+          ],
+          "bounds_xywh": [
+            8,
+            11,
+            48,
+            42
+          ],
+          "fit_scale_adjusted": false,
+          "duration_ms": 200
+        }
+      ]
+    }
+  ],
+  "source": "Jared-approved Ceresia Water Dungeon Enemy Concepts",
+  "red_variant": "Deterministic per-pixel selective hue remap, exact same atlas geometry/alpha/cell frames. No overlay on sprite.",
+  "padding_cells": [],
+  "anchor_note": "Water-surface body center origin, no ground displacement baked.",
+  "used_cells": 15,
+  "visible_bounds_px": {
+    "width_px": [
+      47,
+      54
+    ],
+    "height_px": [
+      16,
+      42
+    ]
+  }
+}
