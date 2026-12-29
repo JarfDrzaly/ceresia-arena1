@@ -1,0 +1,9 @@
+# Water Dungeon — approved regular enemy sprite packs
+
+Art only, following Jared's approved Water Dungeon concept board. The three stronger red versions are pixel-exact palette variants: same frames, same alpha silhouettes, same layout, same anchor, not alternative redraws. Original sprites are transparent and contain no shadows, floor, warning marker, hit flashes, names, ripples, or damage/attack effects. Game retains separate water effects and existing logic.
+
+- **Siltjaw Eel**: 128×64 cells, central water-plane anchor (64,32). 40 action poses in 512×640 atlas: rows 0–4 E, rows 5–9 NE. Each side has swim4, jaw_warning2, lunge2, rest2, thrash_wet_floor4, leap3, beaten3. NE is independently drawn and aligned diagonally; additional facing rotation can remain in game. Preserve gameplay leap height, speed and movement; this sheet carries no positional animation displacement. Mouth, spots, segmented belly and crest remain the approved design.
+- **Current Skater**: 64×64 cells, central water-plane anchor (32,32). 320×192 atlas, 13 E action poses (drift4, warning_crouch2, dart2, rest2, beaten3), plus authentic S and N stills. Keep the thin insect leg and aerial shapes readable, with wake and water effects drawn separately.
+- **Shell Sentinel**: 64×64 cells, ground contact anchor (32,55). 320×192 atlas, 13 E three-quarter action poses (shuffle4, drawback_warning2, lunge2, expose_soft_side2, beaten3), plus S and N stills. The approved oversized purple spiral shield swings off the body in the vulnerable clip, showing the pale soft side; preserve the current game logic for vulnerability. Do not infer collision from the texture bounds.
+
+Use nearest-neighbor filtering, normal game visual scale 2/3, exact local alpha bounds and suggested frame holds in each sidecar layout JSON. The red sprites share these same JSONs. No gameplay, maps, input, code, enemy HP, drops, invulnerability, hitbox, or actual action timing was changed by this pack.

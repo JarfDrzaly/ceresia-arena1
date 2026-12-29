@@ -1,0 +1,1318 @@
+{
+  "cell": [
+    96,
+    96
+  ],
+  "pivot_xy": [
+    48,
+    78
+  ],
+  "waterline_bottom_px": 76,
+  "frames_per_row": 4,
+  "sampling": "nearest",
+  "game_scale": 0.6666666666666666,
+  "row_order": [
+    "S",
+    "SE",
+    "E",
+    "NE",
+    "N",
+    "NW",
+    "W",
+    "SW"
+  ],
+  "alpha": "binary transparent/opaque; no cast shadows, warning markers, damage flashes, names or hit effects baked in; short blue water ripples as in approved swim art",
+  "source_verified": {
+    "repository": "JarfDrzaly/ceresia-arena1",
+    "branch": "claude/project-thread-te42wc",
+    "commit": "9a68ca9ed0a553f85f18cd760b6eff50e3e11fdf",
+    "project": "Ceresia-Bandit-Hideout",
+    "source_layout": "art/characters/actions/action-layout.json",
+    "original_swim_rows": [
+      24,
+      25,
+      26,
+      27,
+      28,
+      29,
+      30,
+      31
+    ],
+    "hero_sprites_gd_action_pivot": [
+      48,
+      78
+    ]
+  },
+  "characters": {
+    "Dani": {
+      "atlas": "dani-swim-actions.png",
+      "size": [
+        384,
+        1536
+      ],
+      "existing_approved_atlas_git_blob": "b0037ac4ea216467d33f047e26067a29451261b8",
+      "floaty": "none",
+      "rows": [
+        {
+          "row": 0,
+          "action": "swim_strike",
+          "facing": "S",
+          "mirrored": false,
+          "duration_ms": [
+            55,
+            90,
+            60,
+            115
+          ],
+          "loop": false,
+          "visible_bounds_xywh": [
+            [
+              23,
+              42,
+              46,
+              34
+            ],
+            [
+              26,
+              42,
+              42,
+              34
+            ],
+            [
+              17,
+              42,
+              52,
+              34
+            ],
+            [
+              28,
+              42,
+              41,
+              35
+            ]
+          ]
+        },
+        {
+          "row": 1,
+          "action": "swim_strike",
+          "facing": "SE",
+          "mirrored": false,
+          "duration_ms": [
+            55,
+            90,
+            60,
+            115
+          ],
+          "loop": false,
+          "visible_bounds_xywh": [
+            [
+              27,
+              42,
+              42,
+              35
+            ],
+            [
+              28,
+              40,
+              40,
+              36
+            ],
+            [
+              28,
+              43,
+              52,
+              33
+            ],
+            [
+              27,
+              41,
+              42,
+              36
+            ]
+          ]
+        },
+        {
+          "row": 2,
+          "action": "swim_strike",
+          "facing": "E",
+          "mirrored": false,
+          "duration_ms": [
+            55,
+            90,
+            60,
+            115
+          ],
+          "loop": false,
+          "visible_bounds_xywh": [
+            [
+              29,
+              40,
+              42,
+              36
+            ],
+            [
+              28,
+              41,
+              39,
+              35
+            ],
+            [
+              29,
+              41,
+              54,
+              35
+            ],
+            [
+              29,
+              40,
+              40,
+              36
+            ]
+          ]
+        },
+        {
+          "row": 3,
+          "action": "swim_strike",
+          "facing": "NE",
+          "mirrored": false,
+          "duration_ms": [
+            55,
+            90,
+            60,
+            115
+          ],
+          "loop": false,
+          "visible_bounds_xywh": [
+            [
+              28,
+              41,
+              42,
+              35
+            ],
+            [
+              29,
+              40,
+              44,
+              36
+            ],
+            [
+              31,
+              41,
+              51,
+              35
+            ],
+            [
+              31,
+              41,
+              42,
+              35
+            ]
+          ]
+        },
+        {
+          "row": 4,
+          "action": "swim_strike",
+          "facing": "N",
+          "mirrored": false,
+          "duration_ms": [
+            55,
+            90,
+            60,
+            115
+          ],
+          "loop": false,
+          "visible_bounds_xywh": [
+            [
+              29,
+              41,
+              42,
+              35
+            ],
+            [
+              30,
+              41,
+              39,
+              35
+            ],
+            [
+              29,
+              41,
+              48,
+              35
+            ],
+            [
+              29,
+              41,
+              41,
+              35
+            ]
+          ]
+        },
+        {
+          "row": 5,
+          "action": "swim_strike",
+          "facing": "NW",
+          "mirrored": true,
+          "duration_ms": [
+            55,
+            90,
+            60,
+            115
+          ],
+          "loop": false,
+          "visible_bounds_xywh": [
+            [
+              26,
+              41,
+              42,
+              35
+            ],
+            [
+              23,
+              40,
+              44,
+              36
+            ],
+            [
+              14,
+              41,
+              51,
+              35
+            ],
+            [
+              23,
+              41,
+              42,
+              35
+            ]
+          ]
+        },
+        {
+          "row": 6,
+          "action": "swim_strike",
+          "facing": "W",
+          "mirrored": true,
+          "duration_ms": [
+            55,
+            90,
+            60,
+            115
+          ],
+          "loop": false,
+          "visible_bounds_xywh": [
+            [
+              25,
+              40,
+              42,
+              36
+            ],
+            [
+              29,
+              41,
+              39,
+              35
+            ],
+            [
+              13,
+              41,
+              54,
+              35
+            ],
+            [
+              27,
+              40,
+              40,
+              36
+            ]
+          ]
+        },
+        {
+          "row": 7,
+          "action": "swim_strike",
+          "facing": "SW",
+          "mirrored": true,
+          "duration_ms": [
+            55,
+            90,
+            60,
+            115
+          ],
+          "loop": false,
+          "visible_bounds_xywh": [
+            [
+              27,
+              42,
+              42,
+              35
+            ],
+            [
+              28,
+              40,
+              40,
+              36
+            ],
+            [
+              16,
+              43,
+              52,
+              33
+            ],
+            [
+              27,
+              41,
+              42,
+              36
+            ]
+          ]
+        },
+        {
+          "row": 8,
+          "action": "swim_hurt",
+          "facing": "S",
+          "mirrored": false,
+          "duration_ms": [
+            55,
+            80,
+            100,
+            110
+          ],
+          "loop": false,
+          "visible_bounds_xywh": [
+            [
+              29,
+              41,
+              42,
+              37
+            ],
+            [
+              25,
+              40,
+              42,
+              36
+            ],
+            [
+              29,
+              42,
+              40,
+              34
+            ],
+            [
+              28,
+              41,
+              41,
+              35
+            ]
+          ]
+        },
+        {
+          "row": 9,
+          "action": "swim_hurt",
+          "facing": "SE",
+          "mirrored": false,
+          "duration_ms": [
+            55,
+            80,
+            100,
+            110
+          ],
+          "loop": false,
+          "visible_bounds_xywh": [
+            [
+              30,
+              42,
+              42,
+              34
+            ],
+            [
+              28,
+              41,
+              43,
+              35
+            ],
+            [
+              30,
+              43,
+              37,
+              33
+            ],
+            [
+              30,
+              42,
+              42,
+              34
+            ]
+          ]
+        },
+        {
+          "row": 10,
+          "action": "swim_hurt",
+          "facing": "E",
+          "mirrored": false,
+          "duration_ms": [
+            55,
+            80,
+            100,
+            110
+          ],
+          "loop": false,
+          "visible_bounds_xywh": [
+            [
+              27,
+              43,
+              41,
+              33
+            ],
+            [
+              31,
+              41,
+              40,
+              35
+            ],
+            [
+              32,
+              44,
+              32,
+              33
+            ],
+            [
+              36,
+              42,
+              38,
+              34
+            ]
+          ]
+        },
+        {
+          "row": 11,
+          "action": "swim_hurt",
+          "facing": "NE",
+          "mirrored": false,
+          "duration_ms": [
+            55,
+            80,
+            100,
+            110
+          ],
+          "loop": false,
+          "visible_bounds_xywh": [
+            [
+              32,
+              42,
+              39,
+              34
+            ],
+            [
+              32,
+              38,
+              38,
+              38
+            ],
+            [
+              32,
+              41,
+              33,
+              35
+            ],
+            [
+              32,
+              41,
+              42,
+              35
+            ]
+          ]
+        },
+        {
+          "row": 12,
+          "action": "swim_hurt",
+          "facing": "N",
+          "mirrored": false,
+          "duration_ms": [
+            55,
+            80,
+            100,
+            110
+          ],
+          "loop": false,
+          "visible_bounds_xywh": [
+            [
+              32,
+              41,
+              35,
+              35
+            ],
+            [
+              26,
+              40,
+              43,
+              36
+            ],
+            [
+              33,
+              43,
+              30,
+              33
+            ],
+            [
+              31,
+              43,
+              35,
+              33
+            ]
+          ]
+        },
+        {
+          "row": 13,
+          "action": "swim_hurt",
+          "facing": "NW",
+          "mirrored": true,
+          "duration_ms": [
+            55,
+            80,
+            100,
+            110
+          ],
+          "loop": false,
+          "visible_bounds_xywh": [
+            [
+              25,
+              42,
+              39,
+              34
+            ],
+            [
+              26,
+              38,
+              38,
+              38
+            ],
+            [
+              31,
+              41,
+              33,
+              35
+            ],
+            [
+              22,
+              41,
+              42,
+              35
+            ]
+          ]
+        },
+        {
+          "row": 14,
+          "action": "swim_hurt",
+          "facing": "W",
+          "mirrored": true,
+          "duration_ms": [
+            55,
+            80,
+            100,
+            110
+          ],
+          "loop": false,
+          "visible_bounds_xywh": [
+            [
+              28,
+              43,
+              41,
+              33
+            ],
+            [
+              25,
+              41,
+              40,
+              35
+            ],
+            [
+              32,
+              44,
+              32,
+              33
+            ],
+            [
+              22,
+              42,
+              38,
+              34
+            ]
+          ]
+        },
+        {
+          "row": 15,
+          "action": "swim_hurt",
+          "facing": "SW",
+          "mirrored": true,
+          "duration_ms": [
+            55,
+            80,
+            100,
+            110
+          ],
+          "loop": false,
+          "visible_bounds_xywh": [
+            [
+              24,
+              42,
+              42,
+              34
+            ],
+            [
+              25,
+              41,
+              43,
+              35
+            ],
+            [
+              29,
+              43,
+              37,
+              33
+            ],
+            [
+              24,
+              42,
+              42,
+              34
+            ]
+          ]
+        }
+      ]
+    },
+    "Angela": {
+      "atlas": "angela-swim-actions.png",
+      "size": [
+        384,
+        1536
+      ],
+      "existing_approved_atlas_git_blob": "fbcc0d13af881946728efbecdf51d38da3d6a268",
+      "floaty": "baked into swimming art (red/ivory)",
+      "rows": [
+        {
+          "row": 0,
+          "action": "swim_strike",
+          "facing": "S",
+          "mirrored": false,
+          "duration_ms": [
+            55,
+            90,
+            60,
+            115
+          ],
+          "loop": false,
+          "visible_bounds_xywh": [
+            [
+              35,
+              41,
+              35,
+              35
+            ],
+            [
+              30,
+              39,
+              33,
+              37
+            ],
+            [
+              30,
+              41,
+              44,
+              37
+            ],
+            [
+              36,
+              41,
+              35,
+              36
+            ]
+          ]
+        },
+        {
+          "row": 1,
+          "action": "swim_strike",
+          "facing": "SE",
+          "mirrored": false,
+          "duration_ms": [
+            55,
+            90,
+            60,
+            115
+          ],
+          "loop": false,
+          "visible_bounds_xywh": [
+            [
+              34,
+              41,
+              38,
+              35
+            ],
+            [
+              32,
+              39,
+              31,
+              37
+            ],
+            [
+              30,
+              41,
+              45,
+              35
+            ],
+            [
+              34,
+              41,
+              37,
+              35
+            ]
+          ]
+        },
+        {
+          "row": 2,
+          "action": "swim_strike",
+          "facing": "E",
+          "mirrored": false,
+          "duration_ms": [
+            55,
+            90,
+            60,
+            115
+          ],
+          "loop": false,
+          "visible_bounds_xywh": [
+            [
+              35,
+              41,
+              35,
+              35
+            ],
+            [
+              31,
+              41,
+              32,
+              35
+            ],
+            [
+              30,
+              41,
+              47,
+              35
+            ],
+            [
+              34,
+              41,
+              37,
+              35
+            ]
+          ]
+        },
+        {
+          "row": 3,
+          "action": "swim_strike",
+          "facing": "NE",
+          "mirrored": false,
+          "duration_ms": [
+            55,
+            90,
+            60,
+            115
+          ],
+          "loop": false,
+          "visible_bounds_xywh": [
+            [
+              35,
+              41,
+              34,
+              35
+            ],
+            [
+              32,
+              37,
+              33,
+              39
+            ],
+            [
+              33,
+              41,
+              43,
+              35
+            ],
+            [
+              35,
+              41,
+              37,
+              35
+            ]
+          ]
+        },
+        {
+          "row": 4,
+          "action": "swim_strike",
+          "facing": "N",
+          "mirrored": false,
+          "duration_ms": [
+            55,
+            90,
+            60,
+            115
+          ],
+          "loop": false,
+          "visible_bounds_xywh": [
+            [
+              33,
+              41,
+              36,
+              35
+            ],
+            [
+              31,
+              37,
+              38,
+              39
+            ],
+            [
+              32,
+              41,
+              45,
+              35
+            ],
+            [
+              34,
+              41,
+              38,
+              35
+            ]
+          ]
+        },
+        {
+          "row": 5,
+          "action": "swim_strike",
+          "facing": "NW",
+          "mirrored": true,
+          "duration_ms": [
+            55,
+            90,
+            60,
+            115
+          ],
+          "loop": false,
+          "visible_bounds_xywh": [
+            [
+              27,
+              41,
+              34,
+              35
+            ],
+            [
+              31,
+              37,
+              33,
+              39
+            ],
+            [
+              20,
+              41,
+              43,
+              35
+            ],
+            [
+              24,
+              41,
+              37,
+              35
+            ]
+          ]
+        },
+        {
+          "row": 6,
+          "action": "swim_strike",
+          "facing": "W",
+          "mirrored": true,
+          "duration_ms": [
+            55,
+            90,
+            60,
+            115
+          ],
+          "loop": false,
+          "visible_bounds_xywh": [
+            [
+              26,
+              41,
+              35,
+              35
+            ],
+            [
+              33,
+              41,
+              32,
+              35
+            ],
+            [
+              19,
+              41,
+              47,
+              35
+            ],
+            [
+              25,
+              41,
+              37,
+              35
+            ]
+          ]
+        },
+        {
+          "row": 7,
+          "action": "swim_strike",
+          "facing": "SW",
+          "mirrored": true,
+          "duration_ms": [
+            55,
+            90,
+            60,
+            115
+          ],
+          "loop": false,
+          "visible_bounds_xywh": [
+            [
+              24,
+              41,
+              38,
+              35
+            ],
+            [
+              33,
+              39,
+              31,
+              37
+            ],
+            [
+              21,
+              41,
+              45,
+              35
+            ],
+            [
+              25,
+              41,
+              37,
+              35
+            ]
+          ]
+        },
+        {
+          "row": 8,
+          "action": "swim_hurt",
+          "facing": "S",
+          "mirrored": false,
+          "duration_ms": [
+            55,
+            80,
+            100,
+            110
+          ],
+          "loop": false,
+          "visible_bounds_xywh": [
+            [
+              31,
+              41,
+              34,
+              36
+            ],
+            [
+              30,
+              39,
+              35,
+              37
+            ],
+            [
+              32,
+              43,
+              32,
+              33
+            ],
+            [
+              32,
+              40,
+              33,
+              36
+            ]
+          ]
+        },
+        {
+          "row": 9,
+          "action": "swim_hurt",
+          "facing": "SE",
+          "mirrored": false,
+          "duration_ms": [
+            55,
+            80,
+            100,
+            110
+          ],
+          "loop": false,
+          "visible_bounds_xywh": [
+            [
+              30,
+              41,
+              38,
+              35
+            ],
+            [
+              29,
+              40,
+              37,
+              37
+            ],
+            [
+              30,
+              44,
+              35,
+              32
+            ],
+            [
+              29,
+              41,
+              36,
+              35
+            ]
+          ]
+        },
+        {
+          "row": 10,
+          "action": "swim_hurt",
+          "facing": "E",
+          "mirrored": false,
+          "duration_ms": [
+            55,
+            80,
+            100,
+            110
+          ],
+          "loop": false,
+          "visible_bounds_xywh": [
+            [
+              30,
+              42,
+              34,
+              34
+            ],
+            [
+              30,
+              40,
+              36,
+              37
+            ],
+            [
+              30,
+              43,
+              34,
+              33
+            ],
+            [
+              30,
+              40,
+              36,
+              36
+            ]
+          ]
+        },
+        {
+          "row": 11,
+          "action": "swim_hurt",
+          "facing": "NE",
+          "mirrored": false,
+          "duration_ms": [
+            55,
+            80,
+            100,
+            110
+          ],
+          "loop": false,
+          "visible_bounds_xywh": [
+            [
+              31,
+              41,
+              35,
+              35
+            ],
+            [
+              29,
+              39,
+              36,
+              37
+            ],
+            [
+              31,
+              43,
+              34,
+              33
+            ],
+            [
+              30,
+              41,
+              35,
+              35
+            ]
+          ]
+        },
+        {
+          "row": 12,
+          "action": "swim_hurt",
+          "facing": "N",
+          "mirrored": false,
+          "duration_ms": [
+            55,
+            80,
+            100,
+            110
+          ],
+          "loop": false,
+          "visible_bounds_xywh": [
+            [
+              29,
+              42,
+              37,
+              35
+            ],
+            [
+              29,
+              40,
+              37,
+              36
+            ],
+            [
+              31,
+              44,
+              34,
+              32
+            ],
+            [
+              31,
+              41,
+              34,
+              35
+            ]
+          ]
+        },
+        {
+          "row": 13,
+          "action": "swim_hurt",
+          "facing": "NW",
+          "mirrored": true,
+          "duration_ms": [
+            55,
+            80,
+            100,
+            110
+          ],
+          "loop": false,
+          "visible_bounds_xywh": [
+            [
+              30,
+              41,
+              35,
+              35
+            ],
+            [
+              31,
+              39,
+              36,
+              37
+            ],
+            [
+              31,
+              43,
+              34,
+              33
+            ],
+            [
+              31,
+              41,
+              35,
+              35
+            ]
+          ]
+        },
+        {
+          "row": 14,
+          "action": "swim_hurt",
+          "facing": "W",
+          "mirrored": true,
+          "duration_ms": [
+            55,
+            80,
+            100,
+            110
+          ],
+          "loop": false,
+          "visible_bounds_xywh": [
+            [
+              32,
+              42,
+              34,
+              34
+            ],
+            [
+              30,
+              40,
+              36,
+              37
+            ],
+            [
+              32,
+              43,
+              34,
+              33
+            ],
+            [
+              30,
+              40,
+              36,
+              36
+            ]
+          ]
+        },
+        {
+          "row": 15,
+          "action": "swim_hurt",
+          "facing": "SW",
+          "mirrored": true,
+          "duration_ms": [
+            55,
+            80,
+            100,
+            110
+          ],
+          "loop": false,
+          "visible_bounds_xywh": [
+            [
+              28,
+              41,
+              38,
+              35
+            ],
+            [
+              30,
+              40,
+              37,
+              37
+            ],
+            [
+              31,
+              44,
+              35,
+              32
+            ],
+            [
+              31,
+              41,
+              36,
+              35
+            ]
+          ]
+        }
+      ]
+    }
+  }
+}

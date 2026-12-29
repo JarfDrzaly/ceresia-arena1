@@ -1,0 +1,356 @@
+{
+  "style": "Original Ceresia 1995\u20132001 anime JRPG pixel art",
+  "game_draw_scale": 0.6666666666666666,
+  "native_tile": [
+    36,
+    36
+  ],
+  "sampling": "nearest",
+  "transparent": true,
+  "sheets": {
+    "tide-guardian": {
+      "sheet": [
+        640,
+        384
+      ],
+      "cell": [
+        128,
+        128
+      ],
+      "columns": 5,
+      "rows": 3,
+      "gutter": 0,
+      "pivot": [
+        64,
+        122
+      ],
+      "pivot_type": "waist baseline",
+      "facing": "S",
+      "frame_count": 15,
+      "frames": [
+        {
+          "state": "calm_0",
+          "row": 0,
+          "col": 0,
+          "visible_bounds": [
+            13,
+            20,
+            115,
+            122
+          ],
+          "visible_size": [
+            102,
+            102
+          ]
+        },
+        {
+          "state": "calm_1",
+          "row": 0,
+          "col": 1,
+          "visible_bounds": [
+            14,
+            20,
+            115,
+            122
+          ],
+          "visible_size": [
+            101,
+            102
+          ]
+        },
+        {
+          "state": "calm_2",
+          "row": 0,
+          "col": 2,
+          "visible_bounds": [
+            14,
+            20,
+            114,
+            122
+          ],
+          "visible_size": [
+            100,
+            102
+          ]
+        },
+        {
+          "state": "calm_3",
+          "row": 0,
+          "col": 3,
+          "visible_bounds": [
+            13,
+            20,
+            115,
+            122
+          ],
+          "visible_size": [
+            102,
+            102
+          ]
+        },
+        {
+          "state": "rear_up_0",
+          "row": 0,
+          "col": 4,
+          "visible_bounds": [
+            13,
+            19,
+            115,
+            122
+          ],
+          "visible_size": [
+            102,
+            103
+          ]
+        },
+        {
+          "state": "rear_up_1",
+          "row": 1,
+          "col": 0,
+          "visible_bounds": [
+            13,
+            21,
+            115,
+            122
+          ],
+          "visible_size": [
+            102,
+            101
+          ]
+        },
+        {
+          "state": "rear_up_2",
+          "row": 1,
+          "col": 1,
+          "visible_bounds": [
+            11,
+            18,
+            118,
+            122
+          ],
+          "visible_size": [
+            107,
+            104
+          ]
+        },
+        {
+          "state": "aim_0",
+          "row": 1,
+          "col": 2,
+          "visible_bounds": [
+            11,
+            21,
+            117,
+            122
+          ],
+          "visible_size": [
+            106,
+            101
+          ]
+        },
+        {
+          "state": "aim_1",
+          "row": 1,
+          "col": 3,
+          "visible_bounds": [
+            12,
+            20,
+            116,
+            122
+          ],
+          "visible_size": [
+            104,
+            102
+          ]
+        },
+        {
+          "state": "blast_0",
+          "row": 1,
+          "col": 4,
+          "visible_bounds": [
+            10,
+            20,
+            118,
+            122
+          ],
+          "visible_size": [
+            108,
+            102
+          ]
+        },
+        {
+          "state": "blast_1",
+          "row": 2,
+          "col": 0,
+          "visible_bounds": [
+            11,
+            18,
+            117,
+            122
+          ],
+          "visible_size": [
+            106,
+            104
+          ]
+        },
+        {
+          "state": "hurt",
+          "row": 2,
+          "col": 1,
+          "visible_bounds": [
+            15,
+            20,
+            113,
+            122
+          ],
+          "visible_size": [
+            98,
+            102
+          ]
+        },
+        {
+          "state": "beaten_0",
+          "row": 2,
+          "col": 2,
+          "visible_bounds": [
+            15,
+            25,
+            113,
+            122
+          ],
+          "visible_size": [
+            98,
+            97
+          ]
+        },
+        {
+          "state": "beaten_1",
+          "row": 2,
+          "col": 3,
+          "visible_bounds": [
+            16,
+            35,
+            112,
+            122
+          ],
+          "visible_size": [
+            96,
+            87
+          ]
+        },
+        {
+          "state": "beaten_2",
+          "row": 2,
+          "col": 4,
+          "visible_bounds": [
+            13,
+            50,
+            116,
+            122
+          ],
+          "visible_size": [
+            103,
+            72
+          ]
+        }
+      ]
+    },
+    "tide-guardian-ice-shell": {
+      "sheet": [
+        640,
+        128
+      ],
+      "cell": [
+        128,
+        128
+      ],
+      "columns": 5,
+      "rows": 1,
+      "gutter": 0,
+      "pivot": [
+        64,
+        122
+      ],
+      "pivot_type": "waist baseline",
+      "facing": "S",
+      "frame_count": 5,
+      "frames": [
+        {
+          "state": "whole",
+          "row": 0,
+          "col": 0,
+          "visible_bounds": [
+            3,
+            4,
+            125,
+            122
+          ],
+          "visible_size": [
+            122,
+            118
+          ]
+        },
+        {
+          "state": "melt_0",
+          "row": 0,
+          "col": 1,
+          "visible_bounds": [
+            6,
+            25,
+            123,
+            122
+          ],
+          "visible_size": [
+            117,
+            97
+          ]
+        },
+        {
+          "state": "melt_1",
+          "row": 0,
+          "col": 2,
+          "visible_bounds": [
+            5,
+            67,
+            123,
+            122
+          ],
+          "visible_size": [
+            118,
+            55
+          ]
+        },
+        {
+          "state": "melt_2",
+          "row": 0,
+          "col": 3,
+          "visible_bounds": [
+            5,
+            97,
+            124,
+            122
+          ],
+          "visible_size": [
+            119,
+            25
+          ]
+        },
+        {
+          "state": "melt_3",
+          "row": 0,
+          "col": 4,
+          "visible_bounds": [
+            10,
+            115,
+            118,
+            122
+          ],
+          "visible_size": [
+            108,
+            7
+          ]
+        }
+      ]
+    }
+  }
+}

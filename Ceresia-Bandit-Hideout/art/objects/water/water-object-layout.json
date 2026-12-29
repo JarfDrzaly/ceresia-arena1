@@ -1,0 +1,1222 @@
+{
+  "style": "Original Ceresia late 1990s JRPG",
+  "status": "prospective Water Dungeon art only, not implemented in a published build",
+  "native_floor_tile": [
+    36,
+    36
+  ],
+  "game_draw_scale": 0.6666666666666666,
+  "sampling": "nearest",
+  "alpha": "binary RGBA; no ground shadows",
+  "objects": {
+    "latchline-pole": {
+      "sheet": [
+        256,
+        72
+      ],
+      "cell": [
+        64,
+        72
+      ],
+      "columns": 4,
+      "rows": 1,
+      "gutter": 0,
+      "pivot": [
+        32,
+        67
+      ],
+      "pivot_type": "base",
+      "frame_count": 4,
+      "frames": [
+        {
+          "row": 0,
+          "col": 0,
+          "state": "still",
+          "visible_bounds": [
+            20,
+            17,
+            44,
+            67
+          ],
+          "visible_size": [
+            24,
+            50
+          ]
+        },
+        {
+          "row": 0,
+          "col": 1,
+          "state": "clasp_0",
+          "visible_bounds": [
+            14,
+            17,
+            50,
+            67
+          ],
+          "visible_size": [
+            36,
+            50
+          ]
+        },
+        {
+          "row": 0,
+          "col": 2,
+          "state": "clasp_1",
+          "visible_bounds": [
+            18,
+            18,
+            46,
+            67
+          ],
+          "visible_size": [
+            28,
+            49
+          ]
+        },
+        {
+          "row": 0,
+          "col": 3,
+          "state": "clasp_2",
+          "visible_bounds": [
+            19,
+            17,
+            46,
+            67
+          ],
+          "visible_size": [
+            27,
+            50
+          ]
+        }
+      ]
+    },
+    "latchline-chain-link": {
+      "sheet": [
+        32,
+        24
+      ],
+      "cell": [
+        32,
+        24
+      ],
+      "columns": 1,
+      "rows": 1,
+      "gutter": 0,
+      "pivot": [
+        16,
+        12
+      ],
+      "pivot_type": "center",
+      "frame_count": 1,
+      "frames": [
+        {
+          "row": 0,
+          "col": 0,
+          "state": "repeat",
+          "visible_bounds": [
+            4,
+            8,
+            28,
+            17
+          ],
+          "visible_size": [
+            24,
+            9
+          ]
+        }
+      ]
+    },
+    "latchline-clasp": {
+      "sheet": [
+        80,
+        40
+      ],
+      "cell": [
+        40,
+        40
+      ],
+      "columns": 2,
+      "rows": 1,
+      "gutter": 0,
+      "pivot": [
+        20,
+        20
+      ],
+      "pivot_type": "center",
+      "frame_count": 2,
+      "frames": [
+        {
+          "row": 0,
+          "col": 0,
+          "state": "open",
+          "visible_bounds": [
+            5,
+            9,
+            35,
+            32
+          ],
+          "visible_size": [
+            30,
+            23
+          ]
+        },
+        {
+          "row": 0,
+          "col": 1,
+          "state": "shut",
+          "visible_bounds": [
+            8,
+            9,
+            32,
+            32
+          ],
+          "visible_size": [
+            24,
+            23
+          ]
+        }
+      ]
+    },
+    "drain-wheel": {
+      "sheet": [
+        240,
+        48
+      ],
+      "cell": [
+        48,
+        48
+      ],
+      "columns": 5,
+      "rows": 1,
+      "gutter": 0,
+      "pivot": [
+        24,
+        24
+      ],
+      "pivot_type": "center",
+      "frame_count": 5,
+      "frames": [
+        {
+          "row": 0,
+          "col": 0,
+          "state": "still",
+          "visible_bounds": [
+            6,
+            6,
+            42,
+            42
+          ],
+          "visible_size": [
+            36,
+            36
+          ]
+        },
+        {
+          "row": 0,
+          "col": 1,
+          "state": "turn_0",
+          "visible_bounds": [
+            6,
+            6,
+            42,
+            42
+          ],
+          "visible_size": [
+            36,
+            36
+          ]
+        },
+        {
+          "row": 0,
+          "col": 2,
+          "state": "turn_1",
+          "visible_bounds": [
+            6,
+            6,
+            42,
+            42
+          ],
+          "visible_size": [
+            36,
+            36
+          ]
+        },
+        {
+          "row": 0,
+          "col": 3,
+          "state": "turn_2",
+          "visible_bounds": [
+            6,
+            6,
+            42,
+            42
+          ],
+          "visible_size": [
+            36,
+            36
+          ]
+        },
+        {
+          "row": 0,
+          "col": 4,
+          "state": "turn_3",
+          "visible_bounds": [
+            6,
+            6,
+            42,
+            42
+          ],
+          "visible_size": [
+            36,
+            36
+          ]
+        }
+      ]
+    },
+    "faucet-handle": {
+      "sheet": [
+        32,
+        32
+      ],
+      "cell": [
+        32,
+        32
+      ],
+      "columns": 1,
+      "rows": 1,
+      "gutter": 0,
+      "pivot": [
+        16,
+        16
+      ],
+      "pivot_type": "center",
+      "frame_count": 1,
+      "frames": [
+        {
+          "row": 0,
+          "col": 0,
+          "state": "whole",
+          "visible_bounds": [
+            4,
+            10,
+            28,
+            22
+          ],
+          "visible_size": [
+            24,
+            12
+          ]
+        }
+      ]
+    },
+    "faucet": {
+      "sheet": [
+        384,
+        112
+      ],
+      "cell": [
+        64,
+        112
+      ],
+      "columns": 6,
+      "rows": 1,
+      "gutter": 0,
+      "pivot": [
+        32,
+        12
+      ],
+      "pivot_type": "faucet",
+      "frame_count": 6,
+      "frames": [
+        {
+          "row": 0,
+          "col": 0,
+          "state": "without_handle",
+          "visible_bounds": [
+            14,
+            23,
+            50,
+            66
+          ],
+          "visible_size": [
+            36,
+            43
+          ]
+        },
+        {
+          "row": 0,
+          "col": 1,
+          "state": "with_handle",
+          "visible_bounds": [
+            14,
+            12,
+            50,
+            66
+          ],
+          "visible_size": [
+            36,
+            54
+          ]
+        },
+        {
+          "row": 0,
+          "col": 2,
+          "state": "run_0",
+          "visible_bounds": [
+            14,
+            12,
+            50,
+            102
+          ],
+          "visible_size": [
+            36,
+            90
+          ]
+        },
+        {
+          "row": 0,
+          "col": 3,
+          "state": "run_1",
+          "visible_bounds": [
+            14,
+            12,
+            50,
+            102
+          ],
+          "visible_size": [
+            36,
+            90
+          ]
+        },
+        {
+          "row": 0,
+          "col": 4,
+          "state": "run_2",
+          "visible_bounds": [
+            14,
+            12,
+            50,
+            102
+          ],
+          "visible_size": [
+            36,
+            90
+          ]
+        },
+        {
+          "row": 0,
+          "col": 5,
+          "state": "run_3",
+          "visible_bounds": [
+            14,
+            12,
+            50,
+            102
+          ],
+          "visible_size": [
+            36,
+            90
+          ]
+        }
+      ]
+    },
+    "sluice-door": {
+      "sheet": [
+        144,
+        72
+      ],
+      "cell": [
+        72,
+        72
+      ],
+      "columns": 2,
+      "rows": 1,
+      "gutter": 0,
+      "pivot": [
+        36,
+        67
+      ],
+      "pivot_type": "base",
+      "frame_count": 2,
+      "frames": [
+        {
+          "row": 0,
+          "col": 0,
+          "state": "shut",
+          "visible_bounds": [
+            9,
+            13,
+            63,
+            67
+          ],
+          "visible_size": [
+            54,
+            54
+          ]
+        },
+        {
+          "row": 0,
+          "col": 1,
+          "state": "open",
+          "visible_bounds": [
+            9,
+            13,
+            63,
+            67
+          ],
+          "visible_size": [
+            54,
+            54
+          ]
+        }
+      ]
+    },
+    "crown-boss-door": {
+      "sheet": [
+        96,
+        96
+      ],
+      "cell": [
+        96,
+        96
+      ],
+      "columns": 1,
+      "rows": 1,
+      "gutter": 0,
+      "pivot": [
+        48,
+        91
+      ],
+      "pivot_type": "base",
+      "frame_count": 1,
+      "frames": [
+        {
+          "row": 0,
+          "col": 0,
+          "state": "shut",
+          "visible_bounds": [
+            12,
+            19,
+            84,
+            91
+          ],
+          "visible_size": [
+            72,
+            72
+          ]
+        }
+      ]
+    },
+    "iron-grate": {
+      "sheet": [
+        96,
+        48
+      ],
+      "cell": [
+        48,
+        48
+      ],
+      "columns": 2,
+      "rows": 1,
+      "gutter": 0,
+      "pivot": [
+        24,
+        24
+      ],
+      "pivot_type": "center",
+      "frame_count": 2,
+      "frames": [
+        {
+          "row": 0,
+          "col": 0,
+          "state": "shut",
+          "visible_bounds": [
+            6,
+            6,
+            42,
+            42
+          ],
+          "visible_size": [
+            36,
+            36
+          ]
+        },
+        {
+          "row": 0,
+          "col": 1,
+          "state": "open",
+          "visible_bounds": [
+            6,
+            6,
+            42,
+            42
+          ],
+          "visible_size": [
+            36,
+            36
+          ]
+        }
+      ]
+    },
+    "stairs-down": {
+      "sheet": [
+        48,
+        48
+      ],
+      "cell": [
+        48,
+        48
+      ],
+      "columns": 1,
+      "rows": 1,
+      "gutter": 0,
+      "pivot": [
+        24,
+        24
+      ],
+      "pivot_type": "center",
+      "frame_count": 1,
+      "frames": [
+        {
+          "row": 0,
+          "col": 0,
+          "state": "whole",
+          "visible_bounds": [
+            6,
+            6,
+            42,
+            42
+          ],
+          "visible_size": [
+            36,
+            36
+          ]
+        }
+      ]
+    },
+    "wall-breach": {
+      "sheet": [
+        96,
+        96
+      ],
+      "cell": [
+        96,
+        96
+      ],
+      "columns": 1,
+      "rows": 1,
+      "gutter": 0,
+      "pivot": [
+        48,
+        91
+      ],
+      "pivot_type": "base",
+      "frame_count": 1,
+      "frames": [
+        {
+          "row": 0,
+          "col": 0,
+          "state": "whole",
+          "visible_bounds": [
+            12,
+            35,
+            84,
+            91
+          ],
+          "visible_size": [
+            72,
+            56
+          ]
+        }
+      ]
+    },
+    "flying-stones": {
+      "sheet": [
+        48,
+        48
+      ],
+      "cell": [
+        48,
+        48
+      ],
+      "columns": 1,
+      "rows": 1,
+      "gutter": 0,
+      "pivot": [
+        24,
+        24
+      ],
+      "pivot_type": "center",
+      "frame_count": 1,
+      "frames": [
+        {
+          "row": 0,
+          "col": 0,
+          "state": "whole",
+          "visible_bounds": [
+            6,
+            11,
+            42,
+            37
+          ],
+          "visible_size": [
+            36,
+            26
+          ]
+        }
+      ]
+    },
+    "tide-wave": {
+      "sheet": [
+        704,
+        64
+      ],
+      "cell": [
+        176,
+        64
+      ],
+      "columns": 4,
+      "rows": 1,
+      "gutter": 0,
+      "pivot": [
+        88,
+        59
+      ],
+      "pivot_type": "base",
+      "frame_count": 4,
+      "frames": [
+        {
+          "row": 0,
+          "col": 0,
+          "state": "wave_0",
+          "visible_bounds": [
+            8,
+            27,
+            168,
+            59
+          ],
+          "visible_size": [
+            160,
+            32
+          ]
+        },
+        {
+          "row": 0,
+          "col": 1,
+          "state": "wave_1",
+          "visible_bounds": [
+            11,
+            17,
+            165,
+            59
+          ],
+          "visible_size": [
+            154,
+            42
+          ]
+        },
+        {
+          "row": 0,
+          "col": 2,
+          "state": "wave_2",
+          "visible_bounds": [
+            11,
+            11,
+            165,
+            59
+          ],
+          "visible_size": [
+            154,
+            48
+          ]
+        },
+        {
+          "row": 0,
+          "col": 3,
+          "state": "wave_3",
+          "visible_bounds": [
+            8,
+            20,
+            168,
+            59
+          ],
+          "visible_size": [
+            160,
+            39
+          ]
+        }
+      ]
+    },
+    "water-blast": {
+      "sheet": [
+        96,
+        48
+      ],
+      "cell": [
+        48,
+        48
+      ],
+      "columns": 2,
+      "rows": 1,
+      "gutter": 0,
+      "pivot": [
+        24,
+        24
+      ],
+      "pivot_type": "center",
+      "frame_count": 2,
+      "frames": [
+        {
+          "row": 0,
+          "col": 0,
+          "state": "fly_0",
+          "visible_bounds": [
+            8,
+            8,
+            40,
+            40
+          ],
+          "visible_size": [
+            32,
+            32
+          ]
+        },
+        {
+          "row": 0,
+          "col": 1,
+          "state": "fly_1",
+          "visible_bounds": [
+            8,
+            8,
+            40,
+            40
+          ],
+          "visible_size": [
+            32,
+            32
+          ]
+        }
+      ]
+    },
+    "water-blast-splash": {
+      "sheet": [
+        352,
+        64
+      ],
+      "cell": [
+        88,
+        64
+      ],
+      "columns": 4,
+      "rows": 1,
+      "gutter": 0,
+      "pivot": [
+        44,
+        59
+      ],
+      "pivot_type": "base",
+      "frame_count": 4,
+      "frames": [
+        {
+          "row": 0,
+          "col": 0,
+          "state": "splash_0",
+          "visible_bounds": [
+            27,
+            16,
+            62,
+            59
+          ],
+          "visible_size": [
+            35,
+            43
+          ]
+        },
+        {
+          "row": 0,
+          "col": 1,
+          "state": "splash_1",
+          "visible_bounds": [
+            16,
+            11,
+            72,
+            59
+          ],
+          "visible_size": [
+            56,
+            48
+          ]
+        },
+        {
+          "row": 0,
+          "col": 2,
+          "state": "splash_2",
+          "visible_bounds": [
+            8,
+            23,
+            80,
+            59
+          ],
+          "visible_size": [
+            72,
+            36
+          ]
+        },
+        {
+          "row": 0,
+          "col": 3,
+          "state": "splash_3",
+          "visible_bounds": [
+            12,
+            37,
+            76,
+            59
+          ],
+          "visible_size": [
+            64,
+            22
+          ]
+        }
+      ]
+    },
+    "water-spout": {
+      "sheet": [
+        280,
+        128
+      ],
+      "cell": [
+        56,
+        128
+      ],
+      "columns": 5,
+      "rows": 1,
+      "gutter": 0,
+      "pivot": [
+        28,
+        123
+      ],
+      "pivot_type": "base",
+      "frame_count": 5,
+      "frames": [
+        {
+          "row": 0,
+          "col": 0,
+          "state": "calm",
+          "visible_bounds": [
+            15,
+            95,
+            42,
+            123
+          ],
+          "visible_size": [
+            27,
+            28
+          ]
+        },
+        {
+          "row": 0,
+          "col": 1,
+          "state": "blowing_0",
+          "visible_bounds": [
+            11,
+            15,
+            45,
+            123
+          ],
+          "visible_size": [
+            34,
+            108
+          ]
+        },
+        {
+          "row": 0,
+          "col": 2,
+          "state": "blowing_1",
+          "visible_bounds": [
+            10,
+            15,
+            46,
+            123
+          ],
+          "visible_size": [
+            36,
+            108
+          ]
+        },
+        {
+          "row": 0,
+          "col": 3,
+          "state": "blowing_2",
+          "visible_bounds": [
+            12,
+            16,
+            45,
+            123
+          ],
+          "visible_size": [
+            33,
+            107
+          ]
+        },
+        {
+          "row": 0,
+          "col": 4,
+          "state": "blowing_3",
+          "visible_bounds": [
+            13,
+            16,
+            44,
+            123
+          ],
+          "visible_size": [
+            31,
+            107
+          ]
+        }
+      ]
+    },
+    "whirlpool": {
+      "sheet": [
+        640,
+        160
+      ],
+      "cell": [
+        160,
+        160
+      ],
+      "columns": 4,
+      "rows": 1,
+      "gutter": 0,
+      "pivot": [
+        80,
+        80
+      ],
+      "pivot_type": "center",
+      "frame_count": 4,
+      "frames": [
+        {
+          "row": 0,
+          "col": 0,
+          "state": "swirl_0",
+          "visible_bounds": [
+            8,
+            8,
+            152,
+            152
+          ],
+          "visible_size": [
+            144,
+            144
+          ]
+        },
+        {
+          "row": 0,
+          "col": 1,
+          "state": "swirl_1",
+          "visible_bounds": [
+            8,
+            8,
+            152,
+            152
+          ],
+          "visible_size": [
+            144,
+            144
+          ]
+        },
+        {
+          "row": 0,
+          "col": 2,
+          "state": "swirl_2",
+          "visible_bounds": [
+            8,
+            8,
+            152,
+            152
+          ],
+          "visible_size": [
+            144,
+            144
+          ]
+        },
+        {
+          "row": 0,
+          "col": 3,
+          "state": "swirl_3",
+          "visible_bounds": [
+            8,
+            8,
+            152,
+            152
+          ],
+          "visible_size": [
+            144,
+            144
+          ]
+        }
+      ]
+    },
+    "ripple": {
+      "sheet": [
+        256,
+        40
+      ],
+      "cell": [
+        64,
+        40
+      ],
+      "columns": 4,
+      "rows": 1,
+      "gutter": 0,
+      "pivot": [
+        32,
+        20
+      ],
+      "pivot_type": "center",
+      "frame_count": 4,
+      "frames": [
+        {
+          "row": 0,
+          "col": 0,
+          "state": "ring_0",
+          "visible_bounds": [
+            20,
+            15,
+            45,
+            26
+          ],
+          "visible_size": [
+            25,
+            11
+          ]
+        },
+        {
+          "row": 0,
+          "col": 1,
+          "state": "ring_1",
+          "visible_bounds": [
+            11,
+            13,
+            54,
+            28
+          ],
+          "visible_size": [
+            43,
+            15
+          ]
+        },
+        {
+          "row": 0,
+          "col": 2,
+          "state": "ring_2",
+          "visible_bounds": [
+            9,
+            12,
+            56,
+            29
+          ],
+          "visible_size": [
+            47,
+            17
+          ]
+        },
+        {
+          "row": 0,
+          "col": 3,
+          "state": "ring_3",
+          "visible_bounds": [
+            17,
+            15,
+            47,
+            26
+          ],
+          "visible_size": [
+            30,
+            11
+          ]
+        }
+      ]
+    },
+    "splash": {
+      "sheet": [
+        192,
+        40
+      ],
+      "cell": [
+        48,
+        40
+      ],
+      "columns": 4,
+      "rows": 1,
+      "gutter": 0,
+      "pivot": [
+        24,
+        35
+      ],
+      "pivot_type": "base",
+      "frame_count": 4,
+      "frames": [
+        {
+          "row": 0,
+          "col": 0,
+          "state": "splash_0",
+          "visible_bounds": [
+            14,
+            22,
+            35,
+            35
+          ],
+          "visible_size": [
+            21,
+            13
+          ]
+        },
+        {
+          "row": 0,
+          "col": 1,
+          "state": "splash_1",
+          "visible_bounds": [
+            12,
+            11,
+            36,
+            35
+          ],
+          "visible_size": [
+            24,
+            24
+          ]
+        },
+        {
+          "row": 0,
+          "col": 2,
+          "state": "splash_2",
+          "visible_bounds": [
+            11,
+            19,
+            37,
+            35
+          ],
+          "visible_size": [
+            26,
+            16
+          ]
+        },
+        {
+          "row": 0,
+          "col": 3,
+          "state": "splash_3",
+          "visible_bounds": [
+            12,
+            27,
+            36,
+            35
+          ],
+          "visible_size": [
+            24,
+            8
+          ]
+        }
+      ]
+    }
+  }
+}
