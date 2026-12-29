@@ -1,0 +1,473 @@
+{
+  "style": "Original Ceresia 1995\u20132001 anime JRPG",
+  "native_tile": [
+    36,
+    36
+  ],
+  "game_draw_scale": 0.6666666666666666,
+  "sampling": "nearest",
+  "sheets": {
+    "thunder-guardian": {
+      "sheet": [
+        640,
+        384
+      ],
+      "cell": [
+        128,
+        128
+      ],
+      "columns": 5,
+      "rows": 3,
+      "gutter": 0,
+      "pivot": [
+        64,
+        64
+      ],
+      "pivot_type": "fixed ring geometric center",
+      "facing": "S",
+      "frame_count": 15,
+      "frames": [
+        {
+          "row": 0,
+          "col": 0,
+          "state": "calm_0",
+          "visible_bounds": [
+            4,
+            4,
+            124,
+            124
+          ],
+          "visible_size": [
+            120,
+            120
+          ],
+          "layer_visible_size": [
+            65,
+            79
+          ]
+        },
+        {
+          "row": 0,
+          "col": 1,
+          "state": "calm_1",
+          "visible_bounds": [
+            4,
+            4,
+            124,
+            124
+          ],
+          "visible_size": [
+            120,
+            120
+          ],
+          "layer_visible_size": [
+            65,
+            80
+          ]
+        },
+        {
+          "row": 0,
+          "col": 2,
+          "state": "calm_2",
+          "visible_bounds": [
+            4,
+            4,
+            124,
+            124
+          ],
+          "visible_size": [
+            120,
+            120
+          ],
+          "layer_visible_size": [
+            65,
+            80
+          ]
+        },
+        {
+          "row": 0,
+          "col": 3,
+          "state": "calm_3",
+          "visible_bounds": [
+            4,
+            4,
+            124,
+            124
+          ],
+          "visible_size": [
+            120,
+            120
+          ],
+          "layer_visible_size": [
+            68,
+            81
+          ]
+        },
+        {
+          "row": 0,
+          "col": 4,
+          "state": "charge_0",
+          "visible_bounds": [
+            4,
+            4,
+            124,
+            124
+          ],
+          "visible_size": [
+            120,
+            120
+          ],
+          "layer_visible_size": [
+            65,
+            80
+          ]
+        },
+        {
+          "row": 1,
+          "col": 0,
+          "state": "charge_1",
+          "visible_bounds": [
+            4,
+            4,
+            124,
+            124
+          ],
+          "visible_size": [
+            120,
+            120
+          ],
+          "layer_visible_size": [
+            69,
+            86
+          ]
+        },
+        {
+          "row": 1,
+          "col": 1,
+          "state": "charge_2",
+          "visible_bounds": [
+            4,
+            4,
+            124,
+            124
+          ],
+          "visible_size": [
+            120,
+            120
+          ],
+          "layer_visible_size": [
+            75,
+            86
+          ]
+        },
+        {
+          "row": 1,
+          "col": 2,
+          "state": "pulse_0",
+          "visible_bounds": [
+            4,
+            4,
+            124,
+            124
+          ],
+          "visible_size": [
+            120,
+            120
+          ],
+          "layer_visible_size": [
+            71,
+            84
+          ]
+        },
+        {
+          "row": 1,
+          "col": 3,
+          "state": "pulse_1",
+          "visible_bounds": [
+            4,
+            4,
+            124,
+            124
+          ],
+          "visible_size": [
+            120,
+            120
+          ],
+          "layer_visible_size": [
+            73,
+            86
+          ]
+        },
+        {
+          "row": 1,
+          "col": 4,
+          "state": "core_open_0",
+          "visible_bounds": [
+            4,
+            4,
+            124,
+            124
+          ],
+          "visible_size": [
+            120,
+            120
+          ],
+          "layer_visible_size": [
+            71,
+            85
+          ]
+        },
+        {
+          "row": 2,
+          "col": 0,
+          "state": "core_open_1",
+          "visible_bounds": [
+            4,
+            4,
+            124,
+            124
+          ],
+          "visible_size": [
+            120,
+            120
+          ],
+          "layer_visible_size": [
+            71,
+            82
+          ]
+        },
+        {
+          "row": 2,
+          "col": 1,
+          "state": "hurt",
+          "visible_bounds": [
+            4,
+            4,
+            124,
+            124
+          ],
+          "visible_size": [
+            120,
+            120
+          ],
+          "layer_visible_size": [
+            66,
+            82
+          ]
+        },
+        {
+          "row": 2,
+          "col": 2,
+          "state": "beaten_0",
+          "visible_bounds": [
+            4,
+            4,
+            124,
+            124
+          ],
+          "visible_size": [
+            120,
+            120
+          ],
+          "layer_visible_size": [
+            64,
+            81
+          ]
+        },
+        {
+          "row": 2,
+          "col": 3,
+          "state": "beaten_1",
+          "visible_bounds": [
+            4,
+            4,
+            124,
+            124
+          ],
+          "visible_size": [
+            120,
+            120
+          ],
+          "layer_visible_size": [
+            59,
+            79
+          ]
+        },
+        {
+          "row": 2,
+          "col": 4,
+          "state": "beaten_2",
+          "visible_bounds": [
+            4,
+            4,
+            124,
+            124
+          ],
+          "visible_size": [
+            120,
+            120
+          ],
+          "layer_visible_size": [
+            50,
+            67
+          ]
+        }
+      ]
+    },
+    "thunder-guardian-shield": {
+      "sheet": [
+        896,
+        128
+      ],
+      "cell": [
+        128,
+        128
+      ],
+      "columns": 7,
+      "rows": 1,
+      "gutter": 0,
+      "pivot": [
+        64,
+        64
+      ],
+      "pivot_type": "fixed ring geometric center",
+      "facing": "S",
+      "frame_count": 7,
+      "frames": [
+        {
+          "row": 0,
+          "col": 0,
+          "state": "on_0",
+          "visible_bounds": [
+            6,
+            6,
+            122,
+            122
+          ],
+          "visible_size": [
+            116,
+            116
+          ],
+          "layer_visible_size": [
+            116,
+            116
+          ]
+        },
+        {
+          "row": 0,
+          "col": 1,
+          "state": "on_1",
+          "visible_bounds": [
+            7,
+            6,
+            122,
+            122
+          ],
+          "visible_size": [
+            115,
+            116
+          ],
+          "layer_visible_size": [
+            115,
+            116
+          ]
+        },
+        {
+          "row": 0,
+          "col": 2,
+          "state": "on_2",
+          "visible_bounds": [
+            7,
+            6,
+            122,
+            122
+          ],
+          "visible_size": [
+            115,
+            116
+          ],
+          "layer_visible_size": [
+            115,
+            116
+          ]
+        },
+        {
+          "row": 0,
+          "col": 3,
+          "state": "on_3",
+          "visible_bounds": [
+            7,
+            6,
+            122,
+            122
+          ],
+          "visible_size": [
+            115,
+            116
+          ],
+          "layer_visible_size": [
+            115,
+            116
+          ]
+        },
+        {
+          "row": 0,
+          "col": 4,
+          "state": "break_0",
+          "visible_bounds": [
+            9,
+            6,
+            119,
+            122
+          ],
+          "visible_size": [
+            110,
+            116
+          ],
+          "layer_visible_size": [
+            110,
+            116
+          ]
+        },
+        {
+          "row": 0,
+          "col": 5,
+          "state": "break_1",
+          "visible_bounds": [
+            13,
+            10,
+            115,
+            118
+          ],
+          "visible_size": [
+            102,
+            108
+          ],
+          "layer_visible_size": [
+            102,
+            108
+          ]
+        },
+        {
+          "row": 0,
+          "col": 6,
+          "state": "break_2",
+          "visible_bounds": [
+            12,
+            11,
+            116,
+            118
+          ],
+          "visible_size": [
+            104,
+            107
+          ],
+          "layer_visible_size": [
+            104,
+            107
+          ]
+        }
+      ]
+    }
+  }
+}
