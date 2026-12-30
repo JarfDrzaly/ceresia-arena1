@@ -32,8 +32,8 @@ Jared tested and approved the other builds. The beach demo's look is still the v
 
 | Build | What it is | Start it with |
 |---|---|---|
-| **[Stolzar's Labyrinth 1](Ceresia-Labyrinth/)** | **Newest, work from this one.** The final dungeon, plus every dungeon above | `Play Labyrinth.bat` |
-| **[Secret Manor 1.1](Ceresia-Secret-Manor/)** | **Newest.** The secret dungeon, plus every dungeon above | `Play Secret Manor.bat` |
+| **[Stolzar's Labyrinth 1](Ceresia-Labyrinth/)** | **Newest, work from this one.** The final dungeon, plus every earlier dungeon | `Play Labyrinth.bat` |
+| **[Secret Manor 1.1](Ceresia-Secret-Manor/)** | **Newest.** The secret dungeon, plus every earlier dungeon | `Play Secret Manor.bat` |
 | [Bandit Hideout 3.1](Ceresia-Bandit-Hideout/) | Older. The Bandit Hideout, plus the roads and all three dungeons | `Play Bandit Hideout.bat` |
 | [Earth Dungeon 2.3](Ceresia-Earth-Dungeon/) | Older. The Earth Dungeon, plus the roads and the Ice and Fire Dungeons with an extra floor each | `Play Earth Dungeon.bat` |
 | [Fire Dungeon 2](Ceresia-Fire-Dungeon/) | Older. The Fayrock roads, the Ice Dungeon and the Fire Dungeon in one level | `Play Fire Dungeon.bat` |
