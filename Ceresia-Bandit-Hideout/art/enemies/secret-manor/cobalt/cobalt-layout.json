@@ -1,0 +1,924 @@
+{
+  "source_repo": "JarfDrzaly/ceresia-arena1",
+  "variants": {
+    "kilnback-cobalt.png": {
+      "sheet_px": [
+        256,
+        192
+      ],
+      "alpha_sha256": "9ec359b696ab8f58797e7d8909676423eb4922d1f66126be6e494220de2456ad",
+      "changed_pixels": 12753,
+      "nontransparent_pixels": 14232,
+      "unchanged_accent_pixels": 1479
+    },
+    "kilnback-idle-cobalt.png": {
+      "sheet_px": [
+        64,
+        64
+      ],
+      "alpha_sha256": "94c1d86b6ce62902254d4c05f675bb7a9855d144361a97fb07105637a1e18078",
+      "changed_pixels": 1098,
+      "nontransparent_pixels": 1228,
+      "unchanged_accent_pixels": 130
+    },
+    "frost-shell-cobalt.png": {
+      "sheet_px": [
+        256,
+        192
+      ],
+      "alpha_sha256": "7b4cd45c83bfae423925698466f5d44a8ca5650438ce3cfc913e2092ff1f16f2",
+      "changed_pixels": 10200,
+      "nontransparent_pixels": 12277,
+      "unchanged_accent_pixels": 2077
+    },
+    "frost-shell-idle-cobalt.png": {
+      "sheet_px": [
+        64,
+        64
+      ],
+      "alpha_sha256": "e016f876d642981f8d358c18ef2637d0bcbade7d5b9dbb6dce2cf35b8d251d41",
+      "changed_pixels": 858,
+      "nontransparent_pixels": 998,
+      "unchanged_accent_pixels": 140
+    },
+    "shell-sentinel-cobalt.png": {
+      "sheet_px": [
+        320,
+        192
+      ],
+      "alpha_sha256": "e07f0f035e1158fbb69cd3acff9afb055e781d3df1d13b9e0a84798d46868848",
+      "changed_pixels": 10443,
+      "nontransparent_pixels": 20089,
+      "unchanged_accent_pixels": 9646
+    }
+  },
+  "source_provenance": [
+    {
+      "pr": 13,
+      "commit": "d2c7d73ba6ca1ddef08f2790775203d5caf8f3b8",
+      "path": "Ceresia-Fire-Dungeon/art/enemies/fire/kilnback.png",
+      "blob": "9b855ee7b11fb48a5781c9bf652fb7f941e063f4",
+      "encoding": "base64",
+      "len": 61009
+    },
+    {
+      "pr": 13,
+      "commit": "d2c7d73ba6ca1ddef08f2790775203d5caf8f3b8",
+      "path": "Ceresia-Fire-Dungeon/art/enemies/fire/kilnback-idle.png",
+      "blob": "553e691e9a219121c835e40c253250b8650aea8d",
+      "encoding": "base64",
+      "len": 5462
+    },
+    {
+      "pr": 13,
+      "commit": "d2c7d73ba6ca1ddef08f2790775203d5caf8f3b8",
+      "path": "Ceresia-Fire-Dungeon/art/enemies/fire/fire-enemy-layout.json",
+      "blob": "a34374f4f58b44a012026fb9884320f763395164",
+      "encoding": "utf-8",
+      "len": 14339
+    },
+    {
+      "pr": 16,
+      "commit": "ac404e8ef66c94ff696b3fe1fb8313e133412119",
+      "path": "Ceresia-Fire-Dungeon/art/enemies/ice/small/frost-shell.png",
+      "blob": "397e5f71d88f4d9de062332564d9fbf8aaf6d05d",
+      "encoding": "base64",
+      "len": 58357
+    },
+    {
+      "pr": 16,
+      "commit": "ac404e8ef66c94ff696b3fe1fb8313e133412119",
+      "path": "Ceresia-Fire-Dungeon/art/enemies/ice/small/frost-shell-idle.png",
+      "blob": "4b1d6358477c5beaa605fa011d9eb1d2894b2518",
+      "encoding": "base64",
+      "len": 4958
+    },
+    {
+      "pr": 16,
+      "commit": "ac404e8ef66c94ff696b3fe1fb8313e133412119",
+      "path": "Ceresia-Fire-Dungeon/art/enemies/ice/small/frost-shell-layout.json",
+      "blob": "cb43c32832660bdcbdc7c29e95a3520aad556b34",
+      "encoding": "utf-8",
+      "len": 3643
+    },
+    {
+      "pr": 30,
+      "commit": "496379e72beb1b9979d871dd8d51bb28864c3dca",
+      "path": "Ceresia-Bandit-Hideout/art/enemies/water/regular/shell-sentinel.png",
+      "blob": "8217e07cf857614681c8ba55556f93c7d6910ab1",
+      "encoding": "base64",
+      "len": 85937
+    },
+    {
+      "pr": 30,
+      "commit": "496379e72beb1b9979d871dd8d51bb28864c3dca",
+      "path": "Ceresia-Bandit-Hideout/art/enemies/water/regular/shell-sentinel-layout.json",
+      "blob": "5d6e774d2b8ce6e3650471ffc67866bba3a716e4",
+      "encoding": "utf-8",
+      "len": 5382
+    }
+  ],
+  "layout": {
+    "kilnback-cobalt.png": {
+      "sheet": [
+        256,
+        192
+      ],
+      "cell": [
+        64,
+        64
+      ],
+      "pivot": [
+        32,
+        56
+      ],
+      "facing": "E (mirror X for W; current enemy logic uses horizontal facing)",
+      "rows": [
+        "idle_plod",
+        "windup",
+        "slam_stunned"
+      ],
+      "frames": [
+        {
+          "row": 0,
+          "col": 0,
+          "bounds": [
+            10,
+            17,
+            54,
+            56
+          ],
+          "action": "idle_plod"
+        },
+        {
+          "row": 0,
+          "col": 1,
+          "bounds": [
+            10,
+            17,
+            55,
+            56
+          ],
+          "action": "idle_plod"
+        },
+        {
+          "row": 0,
+          "col": 2,
+          "bounds": [
+            9,
+            17,
+            55,
+            56
+          ],
+          "action": "idle_plod"
+        },
+        {
+          "row": 0,
+          "col": 3,
+          "bounds": [
+            10,
+            17,
+            54,
+            56
+          ],
+          "action": "idle_plod"
+        },
+        {
+          "row": 1,
+          "col": 0,
+          "bounds": [
+            10,
+            18,
+            54,
+            56
+          ],
+          "action": "windup"
+        },
+        {
+          "row": 1,
+          "col": 1,
+          "bounds": [
+            10,
+            17,
+            54,
+            56
+          ],
+          "action": "windup"
+        },
+        {
+          "row": 1,
+          "col": 2,
+          "bounds": [
+            10,
+            15,
+            53,
+            56
+          ],
+          "action": "windup"
+        },
+        {
+          "row": 1,
+          "col": 3,
+          "bounds": [
+            10,
+            11,
+            53,
+            56
+          ],
+          "action": "windup"
+        },
+        {
+          "row": 2,
+          "col": 0,
+          "bounds": [
+            8,
+            17,
+            55,
+            56
+          ],
+          "action": "slam_stunned"
+        },
+        {
+          "row": 2,
+          "col": 1,
+          "bounds": [
+            8,
+            21,
+            55,
+            56
+          ],
+          "action": "slam_stunned"
+        },
+        {
+          "row": 2,
+          "col": 2,
+          "bounds": [
+            8,
+            22,
+            56,
+            56
+          ],
+          "action": "slam_stunned"
+        },
+        {
+          "row": 2,
+          "col": 3,
+          "bounds": [
+            8,
+            22,
+            55,
+            56
+          ],
+          "action": "slam_stunned"
+        }
+      ],
+      "state_frames_row_col": {
+        "plod": [
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            2
+          ],
+          [
+            0,
+            3
+          ]
+        ],
+        "windup": [
+          [
+            1,
+            0
+          ],
+          [
+            1,
+            1
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            1,
+            3
+          ]
+        ],
+        "slam": [
+          [
+            2,
+            0
+          ],
+          [
+            2,
+            1
+          ]
+        ],
+        "rest": [
+          [
+            2,
+            1
+          ]
+        ],
+        "stunned": [
+          [
+            2,
+            2
+          ],
+          [
+            2,
+            3
+          ]
+        ]
+      },
+      "frame_ms_suggested": {
+        "walk": 120,
+        "windup": "fit to existing state timer",
+        "attack": "sync to existing projectile/attack event"
+      },
+      "alpha": "binary transparent/opaque, no shadow baked in"
+    },
+    "frost-shell-cobalt.png": {
+      "sheet": [
+        256,
+        192
+      ],
+      "cell": [
+        64,
+        64
+      ],
+      "pivot": [
+        32,
+        60
+      ],
+      "sampling": "nearest",
+      "alpha": "binary transparent, no floor shadows, no effects",
+      "facing": "East action poses; mirror east for west. South and north static views supplied in final row.",
+      "frame_count": 12,
+      "frames": [
+        {
+          "row": 0,
+          "column": 0,
+          "state": "Closed",
+          "visible_bounds": [
+            12,
+            24,
+            52,
+            60
+          ],
+          "visible_size": [
+            40,
+            36
+          ]
+        },
+        {
+          "row": 0,
+          "column": 1,
+          "state": "Tremble",
+          "visible_bounds": [
+            12,
+            25,
+            52,
+            60
+          ],
+          "visible_size": [
+            40,
+            35
+          ]
+        },
+        {
+          "row": 0,
+          "column": 2,
+          "state": "Tremble",
+          "visible_bounds": [
+            11,
+            26,
+            53,
+            60
+          ],
+          "visible_size": [
+            42,
+            34
+          ]
+        },
+        {
+          "row": 0,
+          "column": 3,
+          "state": "Slide",
+          "visible_bounds": [
+            10,
+            26,
+            54,
+            60
+          ],
+          "visible_size": [
+            44,
+            34
+          ]
+        },
+        {
+          "row": 1,
+          "column": 0,
+          "state": "Slide",
+          "visible_bounds": [
+            10,
+            27,
+            54,
+            60
+          ],
+          "visible_size": [
+            44,
+            33
+          ]
+        },
+        {
+          "row": 1,
+          "column": 1,
+          "state": "Opening",
+          "visible_bounds": [
+            10,
+            22,
+            52,
+            60
+          ],
+          "visible_size": [
+            42,
+            38
+          ]
+        },
+        {
+          "row": 1,
+          "column": 2,
+          "state": "Open",
+          "visible_bounds": [
+            10,
+            21,
+            53,
+            60
+          ],
+          "visible_size": [
+            43,
+            39
+          ]
+        },
+        {
+          "row": 1,
+          "column": 3,
+          "state": "Open",
+          "visible_bounds": [
+            10,
+            20,
+            53,
+            60
+          ],
+          "visible_size": [
+            43,
+            40
+          ]
+        },
+        {
+          "row": 2,
+          "column": 0,
+          "state": "South shut",
+          "visible_bounds": [
+            12,
+            22,
+            52,
+            60
+          ],
+          "visible_size": [
+            40,
+            38
+          ]
+        },
+        {
+          "row": 2,
+          "column": 1,
+          "state": "South open",
+          "visible_bounds": [
+            12,
+            22,
+            53,
+            60
+          ],
+          "visible_size": [
+            41,
+            38
+          ]
+        },
+        {
+          "row": 2,
+          "column": 2,
+          "state": "North shut",
+          "visible_bounds": [
+            12,
+            23,
+            52,
+            60
+          ],
+          "visible_size": [
+            40,
+            37
+          ]
+        },
+        {
+          "row": 2,
+          "column": 3,
+          "state": "North open",
+          "visible_bounds": [
+            11,
+            23,
+            53,
+            60
+          ],
+          "visible_size": [
+            42,
+            37
+          ]
+        }
+      ],
+      "states_row_col": {
+        "closed": [
+          [
+            0,
+            0
+          ]
+        ],
+        "tell": [
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            2
+          ]
+        ],
+        "slide": [
+          [
+            0,
+            3
+          ],
+          [
+            1,
+            0
+          ]
+        ],
+        "rest_open": [
+          [
+            1,
+            1
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            1,
+            3
+          ]
+        ],
+        "south_closed": [
+          [
+            2,
+            0
+          ]
+        ],
+        "south_open": [
+          [
+            2,
+            1
+          ]
+        ],
+        "north_closed": [
+          [
+            2,
+            2
+          ]
+        ],
+        "north_open": [
+          [
+            2,
+            3
+          ]
+        ]
+      },
+      "suggested_timing": "fit frames to existing gameplay state timers, idle/rest around 160ms"
+    },
+    "shell-sentinel-cobalt.png": {
+      "character": "shell-sentinel",
+      "image": "shell-sentinel-cobalt.png",
+      "red_image": "shell-sentinel-red.png",
+      "cell_px": [
+        64,
+        64
+      ],
+      "atlas_px": [
+        320,
+        192
+      ],
+      "anchor_px": [
+        32,
+        55
+      ],
+      "scale": 0.6666666666666666,
+      "sampling": "nearest",
+      "bounds_format": "[x,y,width,height] exact nontransparent cell-local coordinates",
+      "animation_clips": [
+        {
+          "action": "shuffle",
+          "facing": "E",
+          "loop": true,
+          "frames": [
+            {
+              "cell": [
+                0,
+                0
+              ],
+              "bounds_xywh": [
+                5,
+                18,
+                55,
+                37
+              ],
+              "fit_scale_adjusted": false,
+              "duration_ms": 145
+            },
+            {
+              "cell": [
+                1,
+                0
+              ],
+              "bounds_xywh": [
+                6,
+                18,
+                53,
+                37
+              ],
+              "fit_scale_adjusted": false,
+              "duration_ms": 130
+            },
+            {
+              "cell": [
+                2,
+                0
+              ],
+              "bounds_xywh": [
+                6,
+                18,
+                52,
+                37
+              ],
+              "fit_scale_adjusted": false,
+              "duration_ms": 145
+            },
+            {
+              "cell": [
+                3,
+                0
+              ],
+              "bounds_xywh": [
+                6,
+                18,
+                53,
+                37
+              ],
+              "fit_scale_adjusted": false,
+              "duration_ms": 130
+            }
+          ]
+        },
+        {
+          "action": "drawback_warning",
+          "facing": "E",
+          "loop": false,
+          "frames": [
+            {
+              "cell": [
+                4,
+                0
+              ],
+              "bounds_xywh": [
+                6,
+                17,
+                52,
+                38
+              ],
+              "fit_scale_adjusted": false,
+              "duration_ms": 190
+            },
+            {
+              "cell": [
+                0,
+                1
+              ],
+              "bounds_xywh": [
+                5,
+                16,
+                54,
+                39
+              ],
+              "fit_scale_adjusted": false,
+              "duration_ms": 250
+            }
+          ]
+        },
+        {
+          "action": "lunge",
+          "facing": "E",
+          "loop": false,
+          "frames": [
+            {
+              "cell": [
+                1,
+                1
+              ],
+              "bounds_xywh": [
+                4,
+                19,
+                57,
+                36
+              ],
+              "fit_scale_adjusted": false,
+              "duration_ms": 85
+            },
+            {
+              "cell": [
+                2,
+                1
+              ],
+              "bounds_xywh": [
+                6,
+                20,
+                53,
+                35
+              ],
+              "fit_scale_adjusted": false,
+              "duration_ms": 130
+            }
+          ]
+        },
+        {
+          "action": "expose_soft_side",
+          "facing": "E",
+          "loop": true,
+          "frames": [
+            {
+              "cell": [
+                3,
+                1
+              ],
+              "bounds_xywh": [
+                5,
+                15,
+                54,
+                40
+              ],
+              "fit_scale_adjusted": false,
+              "duration_ms": 200
+            },
+            {
+              "cell": [
+                4,
+                1
+              ],
+              "bounds_xywh": [
+                4,
+                13,
+                56,
+                42
+              ],
+              "fit_scale_adjusted": false,
+              "duration_ms": 200
+            }
+          ]
+        },
+        {
+          "action": "beaten",
+          "facing": "E",
+          "loop": false,
+          "frames": [
+            {
+              "cell": [
+                0,
+                2
+              ],
+              "bounds_xywh": [
+                5,
+                16,
+                55,
+                39
+              ],
+              "fit_scale_adjusted": false,
+              "duration_ms": 125
+            },
+            {
+              "cell": [
+                1,
+                2
+              ],
+              "bounds_xywh": [
+                5,
+                21,
+                55,
+                34
+              ],
+              "fit_scale_adjusted": false,
+              "duration_ms": 180
+            },
+            {
+              "cell": [
+                2,
+                2
+              ],
+              "bounds_xywh": [
+                4,
+                24,
+                57,
+                31
+              ],
+              "fit_scale_adjusted": false,
+              "duration_ms": 300
+            }
+          ]
+        },
+        {
+          "action": "still",
+          "facing": "S",
+          "loop": false,
+          "frames": [
+            {
+              "cell": [
+                3,
+                2
+              ],
+              "bounds_xywh": [
+                5,
+                15,
+                54,
+                40
+              ],
+              "fit_scale_adjusted": false,
+              "duration_ms": 200
+            }
+          ]
+        },
+        {
+          "action": "still",
+          "facing": "N",
+          "loop": false,
+          "frames": [
+            {
+              "cell": [
+                4,
+                2
+              ],
+              "bounds_xywh": [
+                11,
+                14,
+                43,
+                41
+              ],
+              "fit_scale_adjusted": false,
+              "duration_ms": 200
+            }
+          ]
+        }
+      ],
+      "source": "Jared-approved Ceresia Water Dungeon Enemy Concepts",
+      "red_variant": "Deterministic per-pixel selective hue remap, exact same atlas geometry/alpha/cell frames. No overlay on sprite.",
+      "padding_cells": [],
+      "anchor_note": "Ground contact origin: bottom visible row y54 in each frame.",
+      "used_cells": 15,
+      "visible_bounds_px": {
+        "width_px": [
+          43,
+          57
+        ],
+        "height_px": [
+          31,
+          42
+        ]
+      }
+    }
+  },
+  "existing_cobalt_reuse": {
+    "coil-knight": {
+      "PR": 29,
+      "commit": "4ad4f2cbaf299cb4eb833861c65c3730e1abbc0e",
+      "path": "Ceresia-Bandit-Hideout/art/enemies/windom/cobalt-coil-knight.png"
+    },
+    "Barkback Beetle": "prior PR #33",
+    "Stone Golem": "prior PR #33",
+    "Shade": "prior Dark pack and directional extension"
+  },
+  "held": {
+    "Choir Sentry": "Normal native source not located in repository branch trees, art PRs, local packs, Library title search. Await original Light base.",
+    "Possessed Captain": "Normal native source not located; explicitly hold until normal drawn."
+  }
+}
