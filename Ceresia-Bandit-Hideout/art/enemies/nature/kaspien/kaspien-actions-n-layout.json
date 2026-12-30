@@ -1,0 +1,476 @@
+{
+  "sheet": "kaspien-actions-n.png",
+  "cell_size": [
+    96,
+    96
+  ],
+  "sheet_size": [
+    384,
+    576
+  ],
+  "columns": 4,
+  "rows": 6,
+  "pivot": [
+    48,
+    78
+  ],
+  "frames": [
+    {
+      "index": 0,
+      "state": "standing",
+      "frame": 0,
+      "facing": "N",
+      "duration_ms": 160,
+      "rect_xywh": [
+        0,
+        0,
+        96,
+        96
+      ],
+      "alpha_bounds_xywh": [
+        23,
+        4,
+        50,
+        74
+      ]
+    },
+    {
+      "index": 1,
+      "state": "standing",
+      "frame": 1,
+      "facing": "N",
+      "duration_ms": 160,
+      "rect_xywh": [
+        96,
+        0,
+        96,
+        96
+      ],
+      "alpha_bounds_xywh": [
+        22,
+        4,
+        51,
+        74
+      ]
+    },
+    {
+      "index": 2,
+      "state": "staff-floor-warning",
+      "frame": 0,
+      "facing": "N",
+      "duration_ms": 140,
+      "rect_xywh": [
+        192,
+        0,
+        96,
+        96
+      ],
+      "alpha_bounds_xywh": [
+        16,
+        4,
+        64,
+        74
+      ]
+    },
+    {
+      "index": 3,
+      "state": "staff-floor-warning",
+      "frame": 1,
+      "facing": "N",
+      "duration_ms": 140,
+      "rect_xywh": [
+        288,
+        0,
+        96,
+        96
+      ],
+      "alpha_bounds_xywh": [
+        14,
+        14,
+        67,
+        64
+      ]
+    },
+    {
+      "index": 4,
+      "state": "cast",
+      "frame": 0,
+      "facing": "N",
+      "duration_ms": 125,
+      "rect_xywh": [
+        0,
+        96,
+        96,
+        96
+      ],
+      "alpha_bounds_xywh": [
+        20,
+        6,
+        57,
+        72
+      ]
+    },
+    {
+      "index": 5,
+      "state": "cast",
+      "frame": 1,
+      "facing": "N",
+      "duration_ms": 125,
+      "rect_xywh": [
+        96,
+        96,
+        96,
+        96
+      ],
+      "alpha_bounds_xywh": [
+        16,
+        3,
+        65,
+        75
+      ]
+    },
+    {
+      "index": 6,
+      "state": "cast",
+      "frame": 2,
+      "facing": "N",
+      "duration_ms": 125,
+      "rect_xywh": [
+        192,
+        96,
+        96,
+        96
+      ],
+      "alpha_bounds_xywh": [
+        9,
+        14,
+        78,
+        64
+      ]
+    },
+    {
+      "index": 7,
+      "state": "hop-stone",
+      "frame": 0,
+      "facing": "N",
+      "duration_ms": 100,
+      "rect_xywh": [
+        288,
+        96,
+        96,
+        96
+      ],
+      "alpha_bounds_xywh": [
+        16,
+        10,
+        64,
+        68
+      ]
+    },
+    {
+      "index": 8,
+      "state": "hop-stone",
+      "frame": 1,
+      "facing": "N",
+      "duration_ms": 100,
+      "rect_xywh": [
+        0,
+        192,
+        96,
+        96
+      ],
+      "alpha_bounds_xywh": [
+        12,
+        3,
+        73,
+        65
+      ]
+    },
+    {
+      "index": 9,
+      "state": "hop-stone",
+      "frame": 2,
+      "facing": "N",
+      "duration_ms": 100,
+      "rect_xywh": [
+        96,
+        192,
+        96,
+        96
+      ],
+      "alpha_bounds_xywh": [
+        14,
+        7,
+        69,
+        71
+      ]
+    },
+    {
+      "index": 10,
+      "state": "sink-floor",
+      "frame": 0,
+      "facing": "N",
+      "duration_ms": 100,
+      "rect_xywh": [
+        192,
+        192,
+        96,
+        96
+      ],
+      "alpha_bounds_xywh": [
+        16,
+        23,
+        65,
+        55
+      ]
+    },
+    {
+      "index": 11,
+      "state": "sink-floor",
+      "frame": 1,
+      "facing": "N",
+      "duration_ms": 100,
+      "rect_xywh": [
+        288,
+        192,
+        96,
+        96
+      ],
+      "alpha_bounds_xywh": [
+        19,
+        39,
+        58,
+        39
+      ]
+    },
+    {
+      "index": 12,
+      "state": "sink-floor",
+      "frame": 2,
+      "facing": "N",
+      "duration_ms": 100,
+      "rect_xywh": [
+        0,
+        288,
+        96,
+        96
+      ],
+      "alpha_bounds_xywh": [
+        22,
+        46,
+        53,
+        32
+      ]
+    },
+    {
+      "index": 13,
+      "state": "burst-out",
+      "frame": 0,
+      "facing": "N",
+      "duration_ms": 100,
+      "rect_xywh": [
+        96,
+        288,
+        96,
+        96
+      ],
+      "alpha_bounds_xywh": [
+        19,
+        29,
+        58,
+        49
+      ]
+    },
+    {
+      "index": 14,
+      "state": "burst-out",
+      "frame": 1,
+      "facing": "N",
+      "duration_ms": 100,
+      "rect_xywh": [
+        192,
+        288,
+        96,
+        96
+      ],
+      "alpha_bounds_xywh": [
+        17,
+        16,
+        62,
+        60
+      ]
+    },
+    {
+      "index": 15,
+      "state": "burst-out",
+      "frame": 2,
+      "facing": "N",
+      "duration_ms": 100,
+      "rect_xywh": [
+        288,
+        288,
+        96,
+        96
+      ],
+      "alpha_bounds_xywh": [
+        20,
+        2,
+        57,
+        67
+      ]
+    },
+    {
+      "index": 16,
+      "state": "thrown-out",
+      "frame": 0,
+      "facing": "N",
+      "duration_ms": 140,
+      "rect_xywh": [
+        0,
+        384,
+        96,
+        96
+      ],
+      "alpha_bounds_xywh": [
+        16,
+        8,
+        63,
+        60
+      ]
+    },
+    {
+      "index": 17,
+      "state": "thrown-out",
+      "frame": 1,
+      "facing": "N",
+      "duration_ms": 140,
+      "rect_xywh": [
+        96,
+        384,
+        96,
+        96
+      ],
+      "alpha_bounds_xywh": [
+        18,
+        25,
+        61,
+        53
+      ]
+    },
+    {
+      "index": 18,
+      "state": "dazed-hands-knees",
+      "frame": 0,
+      "facing": "N",
+      "duration_ms": 220,
+      "rect_xywh": [
+        192,
+        384,
+        96,
+        96
+      ],
+      "alpha_bounds_xywh": [
+        12,
+        36,
+        71,
+        42
+      ]
+    },
+    {
+      "index": 19,
+      "state": "dazed-hands-knees",
+      "frame": 1,
+      "facing": "N",
+      "duration_ms": 220,
+      "rect_xywh": [
+        288,
+        384,
+        96,
+        96
+      ],
+      "alpha_bounds_xywh": [
+        12,
+        29,
+        72,
+        49
+      ]
+    },
+    {
+      "index": 20,
+      "state": "hurt",
+      "frame": 0,
+      "facing": "N",
+      "duration_ms": 120,
+      "rect_xywh": [
+        0,
+        480,
+        96,
+        96
+      ],
+      "alpha_bounds_xywh": [
+        20,
+        14,
+        57,
+        64
+      ]
+    },
+    {
+      "index": 21,
+      "state": "beaten",
+      "frame": 0,
+      "facing": "N",
+      "duration_ms": 180,
+      "rect_xywh": [
+        96,
+        480,
+        96,
+        96
+      ],
+      "alpha_bounds_xywh": [
+        20,
+        19,
+        56,
+        59
+      ]
+    },
+    {
+      "index": 22,
+      "state": "beaten",
+      "frame": 1,
+      "facing": "N",
+      "duration_ms": 180,
+      "rect_xywh": [
+        192,
+        480,
+        96,
+        96
+      ],
+      "alpha_bounds_xywh": [
+        12,
+        35,
+        71,
+        43
+      ]
+    },
+    {
+      "index": 23,
+      "state": "beaten",
+      "frame": 2,
+      "facing": "N",
+      "duration_ms": 180,
+      "rect_xywh": [
+        288,
+        480,
+        96,
+        96
+      ],
+      "alpha_bounds_xywh": [
+        12,
+        46,
+        72,
+        32
+      ]
+    }
+  ],
+  "notes": "Art-only; independently rendered directional poses. Fixed visual anchor, no baked floor/ground shadow or magic."
+}
