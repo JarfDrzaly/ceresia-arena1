@@ -1,0 +1,476 @@
+{
+  "sheet": "kaspien-actions.png",
+  "cell_size": [
+    96,
+    96
+  ],
+  "sheet_size": [
+    384,
+    576
+  ],
+  "columns": 4,
+  "rows": 6,
+  "pivot": [
+    48,
+    78
+  ],
+  "frames": [
+    {
+      "index": 0,
+      "state": "standing",
+      "frame": 0,
+      "facing": "S",
+      "duration_ms": 160,
+      "rect_xywh": [
+        0,
+        0,
+        96,
+        96
+      ],
+      "alpha_bounds_xywh": [
+        22,
+        4,
+        53,
+        74
+      ]
+    },
+    {
+      "index": 1,
+      "state": "standing",
+      "frame": 1,
+      "facing": "S",
+      "duration_ms": 160,
+      "rect_xywh": [
+        96,
+        0,
+        96,
+        96
+      ],
+      "alpha_bounds_xywh": [
+        20,
+        4,
+        57,
+        74
+      ]
+    },
+    {
+      "index": 2,
+      "state": "staff-floor-warning",
+      "frame": 0,
+      "facing": "S",
+      "duration_ms": 140,
+      "rect_xywh": [
+        192,
+        0,
+        96,
+        96
+      ],
+      "alpha_bounds_xywh": [
+        12,
+        4,
+        71,
+        74
+      ]
+    },
+    {
+      "index": 3,
+      "state": "staff-floor-warning",
+      "frame": 1,
+      "facing": "S",
+      "duration_ms": 140,
+      "rect_xywh": [
+        288,
+        0,
+        96,
+        96
+      ],
+      "alpha_bounds_xywh": [
+        15,
+        12,
+        66,
+        66
+      ]
+    },
+    {
+      "index": 4,
+      "state": "cast",
+      "frame": 0,
+      "facing": "S",
+      "duration_ms": 125,
+      "rect_xywh": [
+        0,
+        96,
+        96,
+        96
+      ],
+      "alpha_bounds_xywh": [
+        20,
+        8,
+        56,
+        70
+      ]
+    },
+    {
+      "index": 5,
+      "state": "cast",
+      "frame": 1,
+      "facing": "S",
+      "duration_ms": 125,
+      "rect_xywh": [
+        96,
+        96,
+        96,
+        96
+      ],
+      "alpha_bounds_xywh": [
+        16,
+        2,
+        64,
+        76
+      ]
+    },
+    {
+      "index": 6,
+      "state": "cast",
+      "frame": 2,
+      "facing": "S",
+      "duration_ms": 125,
+      "rect_xywh": [
+        192,
+        96,
+        96,
+        96
+      ],
+      "alpha_bounds_xywh": [
+        6,
+        13,
+        84,
+        65
+      ]
+    },
+    {
+      "index": 7,
+      "state": "hop-stone",
+      "frame": 0,
+      "facing": "S",
+      "duration_ms": 100,
+      "rect_xywh": [
+        288,
+        96,
+        96,
+        96
+      ],
+      "alpha_bounds_xywh": [
+        12,
+        15,
+        72,
+        63
+      ]
+    },
+    {
+      "index": 8,
+      "state": "hop-stone",
+      "frame": 1,
+      "facing": "S",
+      "duration_ms": 100,
+      "rect_xywh": [
+        0,
+        192,
+        96,
+        96
+      ],
+      "alpha_bounds_xywh": [
+        16,
+        5,
+        65,
+        63
+      ]
+    },
+    {
+      "index": 9,
+      "state": "hop-stone",
+      "frame": 2,
+      "facing": "S",
+      "duration_ms": 100,
+      "rect_xywh": [
+        96,
+        192,
+        96,
+        96
+      ],
+      "alpha_bounds_xywh": [
+        12,
+        12,
+        71,
+        66
+      ]
+    },
+    {
+      "index": 10,
+      "state": "sink-floor",
+      "frame": 0,
+      "facing": "S",
+      "duration_ms": 100,
+      "rect_xywh": [
+        192,
+        192,
+        96,
+        96
+      ],
+      "alpha_bounds_xywh": [
+        16,
+        25,
+        64,
+        53
+      ]
+    },
+    {
+      "index": 11,
+      "state": "sink-floor",
+      "frame": 1,
+      "facing": "S",
+      "duration_ms": 100,
+      "rect_xywh": [
+        288,
+        192,
+        96,
+        96
+      ],
+      "alpha_bounds_xywh": [
+        19,
+        42,
+        58,
+        36
+      ]
+    },
+    {
+      "index": 12,
+      "state": "sink-floor",
+      "frame": 2,
+      "facing": "S",
+      "duration_ms": 100,
+      "rect_xywh": [
+        0,
+        288,
+        96,
+        96
+      ],
+      "alpha_bounds_xywh": [
+        20,
+        48,
+        56,
+        30
+      ]
+    },
+    {
+      "index": 13,
+      "state": "burst-out",
+      "frame": 0,
+      "facing": "S",
+      "duration_ms": 100,
+      "rect_xywh": [
+        96,
+        288,
+        96,
+        96
+      ],
+      "alpha_bounds_xywh": [
+        16,
+        28,
+        63,
+        50
+      ]
+    },
+    {
+      "index": 14,
+      "state": "burst-out",
+      "frame": 1,
+      "facing": "S",
+      "duration_ms": 100,
+      "rect_xywh": [
+        192,
+        288,
+        96,
+        96
+      ],
+      "alpha_bounds_xywh": [
+        16,
+        12,
+        64,
+        64
+      ]
+    },
+    {
+      "index": 15,
+      "state": "burst-out",
+      "frame": 2,
+      "facing": "S",
+      "duration_ms": 100,
+      "rect_xywh": [
+        288,
+        288,
+        96,
+        96
+      ],
+      "alpha_bounds_xywh": [
+        18,
+        2,
+        61,
+        67
+      ]
+    },
+    {
+      "index": 16,
+      "state": "thrown-out",
+      "frame": 0,
+      "facing": "S",
+      "duration_ms": 140,
+      "rect_xywh": [
+        0,
+        384,
+        96,
+        96
+      ],
+      "alpha_bounds_xywh": [
+        14,
+        7,
+        69,
+        61
+      ]
+    },
+    {
+      "index": 17,
+      "state": "thrown-out",
+      "frame": 1,
+      "facing": "S",
+      "duration_ms": 140,
+      "rect_xywh": [
+        96,
+        384,
+        96,
+        96
+      ],
+      "alpha_bounds_xywh": [
+        14,
+        24,
+        67,
+        54
+      ]
+    },
+    {
+      "index": 18,
+      "state": "dazed-hands-knees",
+      "frame": 0,
+      "facing": "S",
+      "duration_ms": 220,
+      "rect_xywh": [
+        192,
+        384,
+        96,
+        96
+      ],
+      "alpha_bounds_xywh": [
+        12,
+        34,
+        71,
+        44
+      ]
+    },
+    {
+      "index": 19,
+      "state": "dazed-hands-knees",
+      "frame": 1,
+      "facing": "S",
+      "duration_ms": 220,
+      "rect_xywh": [
+        288,
+        384,
+        96,
+        96
+      ],
+      "alpha_bounds_xywh": [
+        12,
+        28,
+        72,
+        50
+      ]
+    },
+    {
+      "index": 20,
+      "state": "hurt",
+      "frame": 0,
+      "facing": "S",
+      "duration_ms": 120,
+      "rect_xywh": [
+        0,
+        480,
+        96,
+        96
+      ],
+      "alpha_bounds_xywh": [
+        19,
+        13,
+        58,
+        65
+      ]
+    },
+    {
+      "index": 21,
+      "state": "beaten",
+      "frame": 0,
+      "facing": "S",
+      "duration_ms": 180,
+      "rect_xywh": [
+        96,
+        480,
+        96,
+        96
+      ],
+      "alpha_bounds_xywh": [
+        20,
+        19,
+        57,
+        59
+      ]
+    },
+    {
+      "index": 22,
+      "state": "beaten",
+      "frame": 1,
+      "facing": "S",
+      "duration_ms": 180,
+      "rect_xywh": [
+        192,
+        480,
+        96,
+        96
+      ],
+      "alpha_bounds_xywh": [
+        12,
+        39,
+        73,
+        39
+      ]
+    },
+    {
+      "index": 23,
+      "state": "beaten",
+      "frame": 2,
+      "facing": "S",
+      "duration_ms": 180,
+      "rect_xywh": [
+        288,
+        480,
+        96,
+        96
+      ],
+      "alpha_bounds_xywh": [
+        10,
+        49,
+        75,
+        29
+      ]
+    }
+  ],
+  "notes": "Art-only; sink/burst poses change visible height; no baked floor/ground shadow or magic. All authored facing front 3/4."
+}
