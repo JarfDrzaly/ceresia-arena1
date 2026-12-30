@@ -1,0 +1,855 @@
+{
+  "version": 1,
+  "tile_px": 36,
+  "gameplay_scale": 0.6666666666666666,
+  "notes": "RGBA, no gutter; fixed anchors; bounds are exclusive [l,t,r,b]. No cast shadows, reflections or glow overlays.",
+  "atlases": {
+    "manor-front": {
+      "file": "manor-front.png",
+      "cell_size": [
+        360,
+        288
+      ],
+      "columns": 1,
+      "rows": 1,
+      "pivot": [
+        180,
+        285
+      ],
+      "repeat": null,
+      "frames": [
+        {
+          "state": "still",
+          "index": 0,
+          "cell": [
+            0,
+            0
+          ],
+          "rect": [
+            0,
+            0,
+            360,
+            288
+          ],
+          "bounds": [
+            4,
+            28,
+            356,
+            285
+          ],
+          "pivot": [
+            180,
+            285
+          ]
+        }
+      ],
+      "placement_note": "10 tiles wide, center-bottom anchor. Lake reflect/rise handled by game. Alpha outside facade is transparent."
+    },
+    "stone-crown": {
+      "file": "stone-crown.png",
+      "cell_size": [
+        72,
+        72
+      ],
+      "columns": 1,
+      "rows": 1,
+      "pivot": [
+        36,
+        69
+      ],
+      "repeat": null,
+      "frames": [
+        {
+          "state": "empty",
+          "index": 0,
+          "cell": [
+            0,
+            0
+          ],
+          "rect": [
+            0,
+            0,
+            72,
+            72
+          ],
+          "bounds": [
+            2,
+            2,
+            70,
+            70
+          ],
+          "pivot": [
+            36,
+            69
+          ]
+        }
+      ],
+      "piece_sockets": [
+        {
+          "piece_index": 1,
+          "center": [
+            11,
+            32
+          ]
+        },
+        {
+          "piece_index": 2,
+          "center": [
+            21,
+            32
+          ]
+        },
+        {
+          "piece_index": 3,
+          "center": [
+            31,
+            32
+          ]
+        },
+        {
+          "piece_index": 4,
+          "center": [
+            41,
+            32
+          ]
+        },
+        {
+          "piece_index": 5,
+          "center": [
+            51,
+            32
+          ]
+        },
+        {
+          "piece_index": 6,
+          "center": [
+            61,
+            32
+          ]
+        },
+        {
+          "piece_index": 7,
+          "center": [
+            11,
+            38
+          ]
+        },
+        {
+          "piece_index": 8,
+          "center": [
+            21,
+            38
+          ]
+        },
+        {
+          "piece_index": 9,
+          "center": [
+            31,
+            38
+          ]
+        },
+        {
+          "piece_index": 10,
+          "center": [
+            41,
+            38
+          ]
+        },
+        {
+          "piece_index": 11,
+          "center": [
+            51,
+            38
+          ]
+        },
+        {
+          "piece_index": 12,
+          "center": [
+            61,
+            38
+          ]
+        },
+        {
+          "piece_index": 13,
+          "center": [
+            11,
+            44
+          ]
+        },
+        {
+          "piece_index": 14,
+          "center": [
+            21,
+            44
+          ]
+        },
+        {
+          "piece_index": 15,
+          "center": [
+            31,
+            44
+          ]
+        },
+        {
+          "piece_index": 16,
+          "center": [
+            41,
+            44
+          ]
+        },
+        {
+          "piece_index": 17,
+          "center": [
+            51,
+            44
+          ]
+        },
+        {
+          "piece_index": 18,
+          "center": [
+            61,
+            44
+          ]
+        },
+        {
+          "piece_index": 19,
+          "center": [
+            11,
+            50
+          ]
+        },
+        {
+          "piece_index": 20,
+          "center": [
+            21,
+            50
+          ]
+        },
+        {
+          "piece_index": 21,
+          "center": [
+            31,
+            50
+          ]
+        },
+        {
+          "piece_index": 22,
+          "center": [
+            41,
+            50
+          ]
+        },
+        {
+          "piece_index": 23,
+          "center": [
+            51,
+            50
+          ]
+        },
+        {
+          "piece_index": 24,
+          "center": [
+            61,
+            50
+          ]
+        },
+        {
+          "piece_index": 25,
+          "center": [
+            11,
+            56
+          ]
+        },
+        {
+          "piece_index": 26,
+          "center": [
+            21,
+            56
+          ]
+        },
+        {
+          "piece_index": 27,
+          "center": [
+            31,
+            56
+          ]
+        },
+        {
+          "piece_index": 28,
+          "center": [
+            41,
+            56
+          ]
+        },
+        {
+          "piece_index": 29,
+          "center": [
+            51,
+            56
+          ]
+        },
+        {
+          "piece_index": 30,
+          "center": [
+            61,
+            56
+          ]
+        }
+      ]
+    },
+    "picture-doors": {
+      "file": "picture-doors.png",
+      "cell_size": [
+        72,
+        72
+      ],
+      "columns": 5,
+      "rows": 2,
+      "pivot": [
+        36,
+        70
+      ],
+      "repeat": null,
+      "frames": [
+        {
+          "state": "roots",
+          "index": 0,
+          "cell": [
+            0,
+            0
+          ],
+          "rect": [
+            0,
+            0,
+            72,
+            72
+          ],
+          "bounds": [
+            2,
+            2,
+            70,
+            70
+          ],
+          "pivot": [
+            36,
+            70
+          ]
+        },
+        {
+          "state": "ice",
+          "index": 0,
+          "cell": [
+            1,
+            0
+          ],
+          "rect": [
+            72,
+            0,
+            72,
+            72
+          ],
+          "bounds": [
+            2,
+            2,
+            70,
+            70
+          ],
+          "pivot": [
+            36,
+            70
+          ]
+        },
+        {
+          "state": "kiln",
+          "index": 0,
+          "cell": [
+            2,
+            0
+          ],
+          "rect": [
+            144,
+            0,
+            72,
+            72
+          ],
+          "bounds": [
+            2,
+            2,
+            70,
+            70
+          ],
+          "pivot": [
+            36,
+            70
+          ]
+        },
+        {
+          "state": "prison",
+          "index": 0,
+          "cell": [
+            3,
+            0
+          ],
+          "rect": [
+            216,
+            0,
+            72,
+            72
+          ],
+          "bounds": [
+            2,
+            2,
+            70,
+            70
+          ],
+          "pivot": [
+            36,
+            70
+          ]
+        },
+        {
+          "state": "tide",
+          "index": 0,
+          "cell": [
+            4,
+            0
+          ],
+          "rect": [
+            288,
+            0,
+            72,
+            72
+          ],
+          "bounds": [
+            2,
+            2,
+            70,
+            70
+          ],
+          "pivot": [
+            36,
+            70
+          ]
+        },
+        {
+          "state": "clouds",
+          "index": 0,
+          "cell": [
+            0,
+            1
+          ],
+          "rect": [
+            0,
+            72,
+            72,
+            72
+          ],
+          "bounds": [
+            2,
+            2,
+            70,
+            70
+          ],
+          "pivot": [
+            36,
+            70
+          ]
+        },
+        {
+          "state": "storm",
+          "index": 0,
+          "cell": [
+            1,
+            1
+          ],
+          "rect": [
+            72,
+            72,
+            72,
+            72
+          ],
+          "bounds": [
+            2,
+            2,
+            70,
+            70
+          ],
+          "pivot": [
+            36,
+            70
+          ]
+        },
+        {
+          "state": "golem",
+          "index": 0,
+          "cell": [
+            2,
+            1
+          ],
+          "rect": [
+            144,
+            72,
+            72,
+            72
+          ],
+          "bounds": [
+            2,
+            2,
+            70,
+            70
+          ],
+          "pivot": [
+            36,
+            70
+          ]
+        },
+        {
+          "state": "lamp",
+          "index": 0,
+          "cell": [
+            3,
+            1
+          ],
+          "rect": [
+            216,
+            72,
+            72,
+            72
+          ],
+          "bounds": [
+            2,
+            2,
+            70,
+            70
+          ],
+          "pivot": [
+            36,
+            70
+          ]
+        },
+        {
+          "state": "blank",
+          "index": 0,
+          "cell": [
+            4,
+            1
+          ],
+          "rect": [
+            288,
+            72,
+            72,
+            72
+          ],
+          "bounds": [
+            2,
+            2,
+            70,
+            70
+          ],
+          "pivot": [
+            36,
+            70
+          ]
+        }
+      ],
+      "placement_note": "Identical 72px frames; blank canvas is state blank, all loading and door behavior handled by game. No overlays."
+    },
+    "portrait-dani-angela": {
+      "file": "portrait-dani-angela.png",
+      "cell_size": [
+        72,
+        72
+      ],
+      "columns": 1,
+      "rows": 1,
+      "pivot": [
+        36,
+        70
+      ],
+      "repeat": null,
+      "frames": [
+        {
+          "state": "still",
+          "index": 0,
+          "cell": [
+            0,
+            0
+          ],
+          "rect": [
+            0,
+            0,
+            72,
+            72
+          ],
+          "bounds": [
+            2,
+            2,
+            70,
+            70
+          ],
+          "pivot": [
+            36,
+            70
+          ]
+        }
+      ]
+    },
+    "silver-crystal-key": {
+      "file": "silver-crystal-key.png",
+      "cell_size": [
+        24,
+        24
+      ],
+      "columns": 1,
+      "rows": 1,
+      "pivot": [
+        12,
+        12
+      ],
+      "repeat": null,
+      "frames": [
+        {
+          "state": "still",
+          "index": 0,
+          "cell": [
+            0,
+            0
+          ],
+          "rect": [
+            0,
+            0,
+            24,
+            24
+          ],
+          "bounds": [
+            2,
+            2,
+            23,
+            23
+          ],
+          "pivot": [
+            12,
+            12
+          ]
+        }
+      ]
+    },
+    "stair-gate": {
+      "file": "stair-gate.png",
+      "cell_size": [
+        108,
+        108
+      ],
+      "columns": 4,
+      "rows": 1,
+      "pivot": [
+        54,
+        104
+      ],
+      "repeat": null,
+      "frames": [
+        {
+          "state": "shut",
+          "index": 0,
+          "cell": [
+            0,
+            0
+          ],
+          "rect": [
+            0,
+            0,
+            108,
+            108
+          ],
+          "bounds": [
+            5,
+            4,
+            103,
+            105
+          ],
+          "pivot": [
+            54,
+            104
+          ]
+        },
+        {
+          "state": "opening",
+          "index": 0,
+          "cell": [
+            1,
+            0
+          ],
+          "rect": [
+            108,
+            0,
+            108,
+            108
+          ],
+          "bounds": [
+            5,
+            4,
+            103,
+            105
+          ],
+          "pivot": [
+            54,
+            104
+          ]
+        },
+        {
+          "state": "opening",
+          "index": 1,
+          "cell": [
+            2,
+            0
+          ],
+          "rect": [
+            216,
+            0,
+            108,
+            108
+          ],
+          "bounds": [
+            5,
+            4,
+            103,
+            105
+          ],
+          "pivot": [
+            54,
+            104
+          ]
+        },
+        {
+          "state": "open",
+          "index": 0,
+          "cell": [
+            3,
+            0
+          ],
+          "rect": [
+            324,
+            0,
+            108,
+            108
+          ],
+          "bounds": [
+            5,
+            4,
+            103,
+            105
+          ],
+          "pivot": [
+            54,
+            104
+          ]
+        }
+      ],
+      "placement_note": "Three-lock staged art: shut (0), opening 0 one lock open, opening 1 all locks open, open removes bars. Game lock state authoritative."
+    },
+    "mirror-wall": {
+      "file": "mirror-wall.png",
+      "cell_size": [
+        36,
+        36
+      ],
+      "columns": 1,
+      "rows": 1,
+      "pivot": [
+        18,
+        18
+      ],
+      "repeat": "y",
+      "frames": [
+        {
+          "state": "still",
+          "index": 0,
+          "cell": [
+            0,
+            0
+          ],
+          "rect": [
+            0,
+            0,
+            36,
+            36
+          ],
+          "bounds": [
+            0,
+            0,
+            36,
+            36
+          ],
+          "pivot": [
+            18,
+            18
+          ]
+        }
+      ]
+    },
+    "roof-lamp": {
+      "file": "roof-lamp.png",
+      "cell_size": [
+        36,
+        36
+      ],
+      "columns": 2,
+      "rows": 1,
+      "pivot": [
+        18,
+        33
+      ],
+      "repeat": null,
+      "frames": [
+        {
+          "state": "dark",
+          "index": 0,
+          "cell": [
+            0,
+            0
+          ],
+          "rect": [
+            0,
+            0,
+            36,
+            36
+          ],
+          "bounds": [
+            8,
+            1,
+            29,
+            34
+          ],
+          "pivot": [
+            18,
+            33
+          ]
+        },
+        {
+          "state": "lit",
+          "index": 0,
+          "cell": [
+            1,
+            0
+          ],
+          "rect": [
+            36,
+            0,
+            36,
+            36
+          ],
+          "bounds": [
+            8,
+            1,
+            29,
+            34
+          ],
+          "pivot": [
+            18,
+            33
+          ]
+        }
+      ]
+    }
+  }
+}

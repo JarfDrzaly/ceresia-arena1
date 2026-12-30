@@ -1,0 +1,88 @@
+{
+  "sheet": "lady-aurora-portraits.png",
+  "sheet_size": [
+    256,
+    64
+  ],
+  "cell_size": [
+    64,
+    64
+  ],
+  "columns": 4,
+  "rows": 1,
+  "pivot": [
+    32,
+    32
+  ],
+  "frames": [
+    {
+      "index": 0,
+      "expression": "calm",
+      "rect_xywh": [
+        0,
+        0,
+        64,
+        64
+      ],
+      "alpha_bounds_xywh": [
+        3,
+        1,
+        57,
+        62
+      ],
+      "file": "lady-aurora-calm.png"
+    },
+    {
+      "index": 1,
+      "expression": "amused",
+      "rect_xywh": [
+        64,
+        0,
+        64,
+        64
+      ],
+      "alpha_bounds_xywh": [
+        3,
+        1,
+        57,
+        62
+      ],
+      "file": "lady-aurora-amused.png"
+    },
+    {
+      "index": 2,
+      "expression": "impressed",
+      "rect_xywh": [
+        128,
+        0,
+        64,
+        64
+      ],
+      "alpha_bounds_xywh": [
+        3,
+        1,
+        57,
+        62
+      ],
+      "file": "lady-aurora-impressed.png"
+    },
+    {
+      "index": 3,
+      "expression": "radiant",
+      "rect_xywh": [
+        192,
+        0,
+        64,
+        64
+      ],
+      "alpha_bounds_xywh": [
+        3,
+        1,
+        57,
+        62
+      ],
+      "file": "lady-aurora-radiant.png"
+    }
+  ],
+  "notes": "Independently authored transparent portrait busts. Four expressions ordered calm, amused, impressed, radiant. No gutters, shadows or baked UI."
+}

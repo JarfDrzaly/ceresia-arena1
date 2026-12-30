@@ -1,0 +1,1646 @@
+{
+  "cell": [
+    160,
+    160
+  ],
+  "floor_pivot": [
+    80,
+    144
+  ],
+  "nominal_height_px": 110,
+  "reference": "Lady Aurora approved turnaround 2026-12-30",
+  "scale": 0.6666666666666666,
+  "directions": {
+    "south": {
+      "sheet": "aurora-south.png",
+      "tint_sheet": "aurora-south-tint.png",
+      "animations": {
+        "floating": {
+          "start": 0,
+          "count": 4
+        },
+        "gliding": {
+          "start": 4,
+          "count": 4
+        },
+        "warning": {
+          "start": 8,
+          "count": 3
+        },
+        "casting": {
+          "start": 11,
+          "count": 3
+        },
+        "wide_attack": {
+          "start": 14,
+          "count": 3
+        },
+        "spin": {
+          "start": 17,
+          "count": 6
+        },
+        "vulnerable": {
+          "start": 23,
+          "count": 3
+        },
+        "hurt": {
+          "start": 26,
+          "count": 1
+        },
+        "beaten": {
+          "start": 27,
+          "count": 6
+        }
+      },
+      "frames": [
+        {
+          "index": 0,
+          "action": "floating",
+          "frame": 0,
+          "xy": [
+            0,
+            0
+          ],
+          "bounds": [
+            46,
+            24,
+            113,
+            134
+          ]
+        },
+        {
+          "index": 1,
+          "action": "floating",
+          "frame": 1,
+          "xy": [
+            160,
+            0
+          ],
+          "bounds": [
+            37,
+            23,
+            117,
+            132
+          ]
+        },
+        {
+          "index": 2,
+          "action": "floating",
+          "frame": 2,
+          "xy": [
+            320,
+            0
+          ],
+          "bounds": [
+            37,
+            21,
+            117,
+            130
+          ]
+        },
+        {
+          "index": 3,
+          "action": "floating",
+          "frame": 3,
+          "xy": [
+            480,
+            0
+          ],
+          "bounds": [
+            46,
+            22,
+            113,
+            132
+          ]
+        },
+        {
+          "index": 4,
+          "action": "gliding",
+          "frame": 0,
+          "xy": [
+            640,
+            0
+          ],
+          "bounds": [
+            37,
+            25,
+            117,
+            134
+          ]
+        },
+        {
+          "index": 5,
+          "action": "gliding",
+          "frame": 1,
+          "xy": [
+            800,
+            0
+          ],
+          "bounds": [
+            38,
+            21,
+            115,
+            132
+          ]
+        },
+        {
+          "index": 6,
+          "action": "gliding",
+          "frame": 2,
+          "xy": [
+            0,
+            160
+          ],
+          "bounds": [
+            38,
+            20,
+            115,
+            131
+          ]
+        },
+        {
+          "index": 7,
+          "action": "gliding",
+          "frame": 3,
+          "xy": [
+            160,
+            160
+          ],
+          "bounds": [
+            37,
+            23,
+            117,
+            132
+          ]
+        },
+        {
+          "index": 8,
+          "action": "warning",
+          "frame": 0,
+          "xy": [
+            320,
+            160
+          ],
+          "bounds": [
+            42,
+            24,
+            116,
+            134
+          ]
+        },
+        {
+          "index": 9,
+          "action": "warning",
+          "frame": 1,
+          "xy": [
+            480,
+            160
+          ],
+          "bounds": [
+            41,
+            22,
+            115,
+            133
+          ]
+        },
+        {
+          "index": 10,
+          "action": "warning",
+          "frame": 2,
+          "xy": [
+            640,
+            160
+          ],
+          "bounds": [
+            41,
+            20,
+            115,
+            131
+          ]
+        },
+        {
+          "index": 11,
+          "action": "casting",
+          "frame": 0,
+          "xy": [
+            800,
+            160
+          ],
+          "bounds": [
+            42,
+            22,
+            116,
+            132
+          ]
+        },
+        {
+          "index": 12,
+          "action": "casting",
+          "frame": 1,
+          "xy": [
+            0,
+            320
+          ],
+          "bounds": [
+            36,
+            20,
+            121,
+            130
+          ]
+        },
+        {
+          "index": 13,
+          "action": "casting",
+          "frame": 2,
+          "xy": [
+            160,
+            320
+          ],
+          "bounds": [
+            36,
+            22,
+            121,
+            132
+          ]
+        },
+        {
+          "index": 14,
+          "action": "wide_attack",
+          "frame": 0,
+          "xy": [
+            320,
+            320
+          ],
+          "bounds": [
+            37,
+            23,
+            119,
+            134
+          ]
+        },
+        {
+          "index": 15,
+          "action": "wide_attack",
+          "frame": 1,
+          "xy": [
+            480,
+            320
+          ],
+          "bounds": [
+            31,
+            20,
+            131,
+            131
+          ]
+        },
+        {
+          "index": 16,
+          "action": "wide_attack",
+          "frame": 2,
+          "xy": [
+            640,
+            320
+          ],
+          "bounds": [
+            31,
+            22,
+            131,
+            133
+          ]
+        },
+        {
+          "index": 17,
+          "action": "spin",
+          "frame": 0,
+          "xy": [
+            800,
+            320
+          ],
+          "bounds": [
+            48,
+            23,
+            113,
+            133
+          ]
+        },
+        {
+          "index": 18,
+          "action": "spin",
+          "frame": 1,
+          "xy": [
+            0,
+            480
+          ],
+          "bounds": [
+            47,
+            22,
+            114,
+            132
+          ]
+        },
+        {
+          "index": 19,
+          "action": "spin",
+          "frame": 2,
+          "xy": [
+            160,
+            480
+          ],
+          "bounds": [
+            47,
+            22,
+            113,
+            132
+          ]
+        },
+        {
+          "index": 20,
+          "action": "spin",
+          "frame": 3,
+          "xy": [
+            320,
+            480
+          ],
+          "bounds": [
+            47,
+            23,
+            113,
+            133
+          ]
+        },
+        {
+          "index": 21,
+          "action": "spin",
+          "frame": 4,
+          "xy": [
+            480,
+            480
+          ],
+          "bounds": [
+            48,
+            22,
+            113,
+            132
+          ]
+        },
+        {
+          "index": 22,
+          "action": "spin",
+          "frame": 5,
+          "xy": [
+            640,
+            480
+          ],
+          "bounds": [
+            43,
+            21,
+            117,
+            132
+          ]
+        },
+        {
+          "index": 23,
+          "action": "vulnerable",
+          "frame": 0,
+          "xy": [
+            800,
+            480
+          ],
+          "bounds": [
+            40,
+            38,
+            111,
+            141
+          ]
+        },
+        {
+          "index": 24,
+          "action": "vulnerable",
+          "frame": 1,
+          "xy": [
+            0,
+            640
+          ],
+          "bounds": [
+            40,
+            43,
+            111,
+            144
+          ]
+        },
+        {
+          "index": 25,
+          "action": "vulnerable",
+          "frame": 2,
+          "xy": [
+            160,
+            640
+          ],
+          "bounds": [
+            40,
+            41,
+            111,
+            144
+          ]
+        },
+        {
+          "index": 26,
+          "action": "hurt",
+          "frame": 0,
+          "xy": [
+            320,
+            640
+          ],
+          "bounds": [
+            36,
+            23,
+            113,
+            134
+          ]
+        },
+        {
+          "index": 27,
+          "action": "beaten",
+          "frame": 0,
+          "xy": [
+            480,
+            640
+          ],
+          "bounds": [
+            36,
+            46,
+            123,
+            144
+          ]
+        },
+        {
+          "index": 28,
+          "action": "beaten",
+          "frame": 1,
+          "xy": [
+            640,
+            640
+          ],
+          "bounds": [
+            36,
+            48,
+            123,
+            144
+          ]
+        },
+        {
+          "index": 29,
+          "action": "beaten",
+          "frame": 2,
+          "xy": [
+            800,
+            640
+          ],
+          "bounds": [
+            40,
+            41,
+            111,
+            144
+          ]
+        },
+        {
+          "index": 30,
+          "action": "beaten",
+          "frame": 3,
+          "xy": [
+            0,
+            800
+          ],
+          "bounds": [
+            46,
+            30,
+            113,
+            140
+          ]
+        },
+        {
+          "index": 31,
+          "action": "beaten",
+          "frame": 4,
+          "xy": [
+            160,
+            800
+          ],
+          "bounds": [
+            43,
+            37,
+            118,
+            144
+          ]
+        },
+        {
+          "index": 32,
+          "action": "beaten",
+          "frame": 5,
+          "xy": [
+            320,
+            800
+          ],
+          "bounds": [
+            43,
+            39,
+            118,
+            144
+          ]
+        }
+      ]
+    },
+    "east": {
+      "sheet": "aurora-east.png",
+      "tint_sheet": "aurora-east-tint.png",
+      "animations": {
+        "floating": {
+          "start": 0,
+          "count": 4
+        },
+        "gliding": {
+          "start": 4,
+          "count": 4
+        },
+        "warning": {
+          "start": 8,
+          "count": 3
+        },
+        "casting": {
+          "start": 11,
+          "count": 3
+        },
+        "wide_attack": {
+          "start": 14,
+          "count": 3
+        },
+        "spin": {
+          "start": 17,
+          "count": 6
+        },
+        "vulnerable": {
+          "start": 23,
+          "count": 3
+        },
+        "hurt": {
+          "start": 26,
+          "count": 1
+        },
+        "beaten": {
+          "start": 27,
+          "count": 6
+        }
+      },
+      "frames": [
+        {
+          "index": 0,
+          "action": "floating",
+          "frame": 0,
+          "xy": [
+            0,
+            0
+          ],
+          "bounds": [
+            39,
+            26,
+            94,
+            134
+          ]
+        },
+        {
+          "index": 1,
+          "action": "floating",
+          "frame": 1,
+          "xy": [
+            160,
+            0
+          ],
+          "bounds": [
+            32,
+            24,
+            97,
+            132
+          ]
+        },
+        {
+          "index": 2,
+          "action": "floating",
+          "frame": 2,
+          "xy": [
+            320,
+            0
+          ],
+          "bounds": [
+            32,
+            22,
+            97,
+            130
+          ]
+        },
+        {
+          "index": 3,
+          "action": "floating",
+          "frame": 3,
+          "xy": [
+            480,
+            0
+          ],
+          "bounds": [
+            39,
+            24,
+            94,
+            132
+          ]
+        },
+        {
+          "index": 4,
+          "action": "gliding",
+          "frame": 0,
+          "xy": [
+            640,
+            0
+          ],
+          "bounds": [
+            32,
+            26,
+            97,
+            134
+          ]
+        },
+        {
+          "index": 5,
+          "action": "gliding",
+          "frame": 1,
+          "xy": [
+            800,
+            0
+          ],
+          "bounds": [
+            24,
+            25,
+            96,
+            132
+          ]
+        },
+        {
+          "index": 6,
+          "action": "gliding",
+          "frame": 2,
+          "xy": [
+            0,
+            160
+          ],
+          "bounds": [
+            24,
+            24,
+            96,
+            131
+          ]
+        },
+        {
+          "index": 7,
+          "action": "gliding",
+          "frame": 3,
+          "xy": [
+            160,
+            160
+          ],
+          "bounds": [
+            32,
+            24,
+            97,
+            132
+          ]
+        },
+        {
+          "index": 8,
+          "action": "warning",
+          "frame": 0,
+          "xy": [
+            320,
+            160
+          ],
+          "bounds": [
+            29,
+            25,
+            95,
+            134
+          ]
+        },
+        {
+          "index": 9,
+          "action": "warning",
+          "frame": 1,
+          "xy": [
+            480,
+            160
+          ],
+          "bounds": [
+            35,
+            23,
+            99,
+            133
+          ]
+        },
+        {
+          "index": 10,
+          "action": "warning",
+          "frame": 2,
+          "xy": [
+            640,
+            160
+          ],
+          "bounds": [
+            35,
+            21,
+            99,
+            131
+          ]
+        },
+        {
+          "index": 11,
+          "action": "casting",
+          "frame": 0,
+          "xy": [
+            800,
+            160
+          ],
+          "bounds": [
+            29,
+            23,
+            95,
+            132
+          ]
+        },
+        {
+          "index": 12,
+          "action": "casting",
+          "frame": 1,
+          "xy": [
+            0,
+            320
+          ],
+          "bounds": [
+            20,
+            20,
+            101,
+            130
+          ]
+        },
+        {
+          "index": 13,
+          "action": "casting",
+          "frame": 2,
+          "xy": [
+            160,
+            320
+          ],
+          "bounds": [
+            20,
+            22,
+            101,
+            132
+          ]
+        },
+        {
+          "index": 14,
+          "action": "wide_attack",
+          "frame": 0,
+          "xy": [
+            320,
+            320
+          ],
+          "bounds": [
+            27,
+            22,
+            103,
+            134
+          ]
+        },
+        {
+          "index": 15,
+          "action": "wide_attack",
+          "frame": 1,
+          "xy": [
+            480,
+            320
+          ],
+          "bounds": [
+            25,
+            20,
+            116,
+            131
+          ]
+        },
+        {
+          "index": 16,
+          "action": "wide_attack",
+          "frame": 2,
+          "xy": [
+            640,
+            320
+          ],
+          "bounds": [
+            25,
+            22,
+            116,
+            133
+          ]
+        },
+        {
+          "index": 17,
+          "action": "spin",
+          "frame": 0,
+          "xy": [
+            800,
+            320
+          ],
+          "bounds": [
+            48,
+            23,
+            113,
+            133
+          ]
+        },
+        {
+          "index": 18,
+          "action": "spin",
+          "frame": 1,
+          "xy": [
+            0,
+            480
+          ],
+          "bounds": [
+            47,
+            22,
+            114,
+            132
+          ]
+        },
+        {
+          "index": 19,
+          "action": "spin",
+          "frame": 2,
+          "xy": [
+            160,
+            480
+          ],
+          "bounds": [
+            47,
+            22,
+            113,
+            132
+          ]
+        },
+        {
+          "index": 20,
+          "action": "spin",
+          "frame": 3,
+          "xy": [
+            320,
+            480
+          ],
+          "bounds": [
+            47,
+            23,
+            113,
+            133
+          ]
+        },
+        {
+          "index": 21,
+          "action": "spin",
+          "frame": 4,
+          "xy": [
+            480,
+            480
+          ],
+          "bounds": [
+            48,
+            22,
+            113,
+            132
+          ]
+        },
+        {
+          "index": 22,
+          "action": "spin",
+          "frame": 5,
+          "xy": [
+            640,
+            480
+          ],
+          "bounds": [
+            43,
+            21,
+            117,
+            132
+          ]
+        },
+        {
+          "index": 23,
+          "action": "vulnerable",
+          "frame": 0,
+          "xy": [
+            800,
+            480
+          ],
+          "bounds": [
+            38,
+            33,
+            102,
+            141
+          ]
+        },
+        {
+          "index": 24,
+          "action": "vulnerable",
+          "frame": 1,
+          "xy": [
+            0,
+            640
+          ],
+          "bounds": [
+            38,
+            38,
+            102,
+            144
+          ]
+        },
+        {
+          "index": 25,
+          "action": "vulnerable",
+          "frame": 2,
+          "xy": [
+            160,
+            640
+          ],
+          "bounds": [
+            38,
+            36,
+            102,
+            144
+          ]
+        },
+        {
+          "index": 26,
+          "action": "hurt",
+          "frame": 0,
+          "xy": [
+            320,
+            640
+          ],
+          "bounds": [
+            29,
+            24,
+            102,
+            134
+          ]
+        },
+        {
+          "index": 27,
+          "action": "beaten",
+          "frame": 0,
+          "xy": [
+            480,
+            640
+          ],
+          "bounds": [
+            29,
+            50,
+            116,
+            144
+          ]
+        },
+        {
+          "index": 28,
+          "action": "beaten",
+          "frame": 1,
+          "xy": [
+            640,
+            640
+          ],
+          "bounds": [
+            29,
+            52,
+            116,
+            144
+          ]
+        },
+        {
+          "index": 29,
+          "action": "beaten",
+          "frame": 2,
+          "xy": [
+            800,
+            640
+          ],
+          "bounds": [
+            38,
+            36,
+            102,
+            144
+          ]
+        },
+        {
+          "index": 30,
+          "action": "beaten",
+          "frame": 3,
+          "xy": [
+            0,
+            800
+          ],
+          "bounds": [
+            39,
+            32,
+            94,
+            140
+          ]
+        },
+        {
+          "index": 31,
+          "action": "beaten",
+          "frame": 4,
+          "xy": [
+            160,
+            800
+          ],
+          "bounds": [
+            42,
+            36,
+            112,
+            144
+          ]
+        },
+        {
+          "index": 32,
+          "action": "beaten",
+          "frame": 5,
+          "xy": [
+            320,
+            800
+          ],
+          "bounds": [
+            42,
+            38,
+            112,
+            144
+          ]
+        }
+      ]
+    },
+    "north": {
+      "sheet": "aurora-north.png",
+      "tint_sheet": "aurora-north-tint.png",
+      "animations": {
+        "floating": {
+          "start": 0,
+          "count": 4
+        },
+        "gliding": {
+          "start": 4,
+          "count": 4
+        },
+        "warning": {
+          "start": 8,
+          "count": 3
+        },
+        "casting": {
+          "start": 11,
+          "count": 3
+        },
+        "wide_attack": {
+          "start": 14,
+          "count": 3
+        },
+        "spin": {
+          "start": 17,
+          "count": 6
+        },
+        "vulnerable": {
+          "start": 23,
+          "count": 3
+        },
+        "hurt": {
+          "start": 26,
+          "count": 1
+        },
+        "beaten": {
+          "start": 27,
+          "count": 6
+        }
+      },
+      "frames": [
+        {
+          "index": 0,
+          "action": "floating",
+          "frame": 0,
+          "xy": [
+            0,
+            0
+          ],
+          "bounds": [
+            52,
+            24,
+            109,
+            134
+          ]
+        },
+        {
+          "index": 1,
+          "action": "floating",
+          "frame": 1,
+          "xy": [
+            160,
+            0
+          ],
+          "bounds": [
+            43,
+            23,
+            118,
+            132
+          ]
+        },
+        {
+          "index": 2,
+          "action": "floating",
+          "frame": 2,
+          "xy": [
+            320,
+            0
+          ],
+          "bounds": [
+            43,
+            21,
+            118,
+            130
+          ]
+        },
+        {
+          "index": 3,
+          "action": "floating",
+          "frame": 3,
+          "xy": [
+            480,
+            0
+          ],
+          "bounds": [
+            52,
+            22,
+            109,
+            132
+          ]
+        },
+        {
+          "index": 4,
+          "action": "gliding",
+          "frame": 0,
+          "xy": [
+            640,
+            0
+          ],
+          "bounds": [
+            43,
+            25,
+            118,
+            134
+          ]
+        },
+        {
+          "index": 5,
+          "action": "gliding",
+          "frame": 1,
+          "xy": [
+            800,
+            0
+          ],
+          "bounds": [
+            41,
+            22,
+            119,
+            132
+          ]
+        },
+        {
+          "index": 6,
+          "action": "gliding",
+          "frame": 2,
+          "xy": [
+            0,
+            160
+          ],
+          "bounds": [
+            41,
+            21,
+            119,
+            131
+          ]
+        },
+        {
+          "index": 7,
+          "action": "gliding",
+          "frame": 3,
+          "xy": [
+            160,
+            160
+          ],
+          "bounds": [
+            43,
+            23,
+            118,
+            132
+          ]
+        },
+        {
+          "index": 8,
+          "action": "warning",
+          "frame": 0,
+          "xy": [
+            320,
+            160
+          ],
+          "bounds": [
+            47,
+            24,
+            113,
+            134
+          ]
+        },
+        {
+          "index": 9,
+          "action": "warning",
+          "frame": 1,
+          "xy": [
+            480,
+            160
+          ],
+          "bounds": [
+            49,
+            22,
+            111,
+            133
+          ]
+        },
+        {
+          "index": 10,
+          "action": "warning",
+          "frame": 2,
+          "xy": [
+            640,
+            160
+          ],
+          "bounds": [
+            49,
+            20,
+            111,
+            131
+          ]
+        },
+        {
+          "index": 11,
+          "action": "casting",
+          "frame": 0,
+          "xy": [
+            800,
+            160
+          ],
+          "bounds": [
+            47,
+            22,
+            113,
+            132
+          ]
+        },
+        {
+          "index": 12,
+          "action": "casting",
+          "frame": 1,
+          "xy": [
+            0,
+            320
+          ],
+          "bounds": [
+            42,
+            20,
+            119,
+            130
+          ]
+        },
+        {
+          "index": 13,
+          "action": "casting",
+          "frame": 2,
+          "xy": [
+            160,
+            320
+          ],
+          "bounds": [
+            42,
+            22,
+            119,
+            132
+          ]
+        },
+        {
+          "index": 14,
+          "action": "wide_attack",
+          "frame": 0,
+          "xy": [
+            320,
+            320
+          ],
+          "bounds": [
+            40,
+            26,
+            121,
+            134
+          ]
+        },
+        {
+          "index": 15,
+          "action": "wide_attack",
+          "frame": 1,
+          "xy": [
+            480,
+            320
+          ],
+          "bounds": [
+            31,
+            21,
+            129,
+            131
+          ]
+        },
+        {
+          "index": 16,
+          "action": "wide_attack",
+          "frame": 2,
+          "xy": [
+            640,
+            320
+          ],
+          "bounds": [
+            31,
+            23,
+            129,
+            133
+          ]
+        },
+        {
+          "index": 17,
+          "action": "spin",
+          "frame": 0,
+          "xy": [
+            800,
+            320
+          ],
+          "bounds": [
+            48,
+            23,
+            113,
+            133
+          ]
+        },
+        {
+          "index": 18,
+          "action": "spin",
+          "frame": 1,
+          "xy": [
+            0,
+            480
+          ],
+          "bounds": [
+            47,
+            22,
+            114,
+            132
+          ]
+        },
+        {
+          "index": 19,
+          "action": "spin",
+          "frame": 2,
+          "xy": [
+            160,
+            480
+          ],
+          "bounds": [
+            47,
+            22,
+            113,
+            132
+          ]
+        },
+        {
+          "index": 20,
+          "action": "spin",
+          "frame": 3,
+          "xy": [
+            320,
+            480
+          ],
+          "bounds": [
+            47,
+            23,
+            113,
+            133
+          ]
+        },
+        {
+          "index": 21,
+          "action": "spin",
+          "frame": 4,
+          "xy": [
+            480,
+            480
+          ],
+          "bounds": [
+            48,
+            22,
+            113,
+            132
+          ]
+        },
+        {
+          "index": 22,
+          "action": "spin",
+          "frame": 5,
+          "xy": [
+            640,
+            480
+          ],
+          "bounds": [
+            43,
+            21,
+            117,
+            132
+          ]
+        },
+        {
+          "index": 23,
+          "action": "vulnerable",
+          "frame": 0,
+          "xy": [
+            800,
+            480
+          ],
+          "bounds": [
+            49,
+            35,
+            112,
+            141
+          ]
+        },
+        {
+          "index": 24,
+          "action": "vulnerable",
+          "frame": 1,
+          "xy": [
+            0,
+            640
+          ],
+          "bounds": [
+            49,
+            40,
+            112,
+            144
+          ]
+        },
+        {
+          "index": 25,
+          "action": "vulnerable",
+          "frame": 2,
+          "xy": [
+            160,
+            640
+          ],
+          "bounds": [
+            49,
+            38,
+            112,
+            144
+          ]
+        },
+        {
+          "index": 26,
+          "action": "hurt",
+          "frame": 0,
+          "xy": [
+            320,
+            640
+          ],
+          "bounds": [
+            40,
+            25,
+            121,
+            134
+          ]
+        },
+        {
+          "index": 27,
+          "action": "beaten",
+          "frame": 0,
+          "xy": [
+            480,
+            640
+          ],
+          "bounds": [
+            36,
+            44,
+            124,
+            144
+          ]
+        },
+        {
+          "index": 28,
+          "action": "beaten",
+          "frame": 1,
+          "xy": [
+            640,
+            640
+          ],
+          "bounds": [
+            36,
+            46,
+            124,
+            144
+          ]
+        },
+        {
+          "index": 29,
+          "action": "beaten",
+          "frame": 2,
+          "xy": [
+            800,
+            640
+          ],
+          "bounds": [
+            49,
+            38,
+            112,
+            144
+          ]
+        },
+        {
+          "index": 30,
+          "action": "beaten",
+          "frame": 3,
+          "xy": [
+            0,
+            800
+          ],
+          "bounds": [
+            52,
+            30,
+            109,
+            140
+          ]
+        },
+        {
+          "index": 31,
+          "action": "beaten",
+          "frame": 4,
+          "xy": [
+            160,
+            800
+          ],
+          "bounds": [
+            47,
+            37,
+            113,
+            144
+          ]
+        },
+        {
+          "index": 32,
+          "action": "beaten",
+          "frame": 5,
+          "xy": [
+            320,
+            800
+          ],
+          "bounds": [
+            47,
+            39,
+            113,
+            144
+          ]
+        }
+      ]
+    }
+  },
+  "tint_layer": {
+    "material": "hair and lavender/pink hem",
+    "method": "tint overlay with assigned elemental color, retain original underlying sprite; grayscale alpha only on changeable materials; do not tint whole sprite",
+    "pivot": [
+      80,
+      144
+    ]
+  },
+  "notes": [
+    "Six spin poses shared across directions; start facing south then full turn.",
+    "Left-facing east may be mirrored.",
+    "No baked reflection, shadow, warning or impact flash.",
+    "Runtime determines animation speed and movement."
+  ]
+}
