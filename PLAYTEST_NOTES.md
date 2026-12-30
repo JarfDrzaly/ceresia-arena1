@@ -16,6 +16,19 @@ The [Prison Dungeon 1](Ceresia-Prison-Dungeon/) is a new independent copy of the
 - Labyrinth and Prison copies share new Stolzar ghost/physical action sprites, articulated upper-half wyvern, Stone Golem S/N strides, Stone Colossus E/N movement, Coil Knight and Volt Hare S/N movement. Existing game rules and attack geometry are unchanged.
 - Godot 4.8: prison mechanics **140/140** and continuous route **27/27** on the prison implementation, plus targeted cleanup suites: Windom 33/33, Nature 11/11, Stolzar gameplay 22/22 and visual selection 31/31, wyvern 2/2. The route test isolates stealth AI and replenishes HP in combat; survival balance, physical controller feel and the Windows launcher still need Jared's hands-on playtest.
 
+## Jared's Prison Dungeon playtest feedback — Saturday, January 2, 2027
+
+Recorded after his hands-on test on December 30. The overall dungeon layout is approved; the following six changes are **pending** for the next joint Claude/ChatGPT work session. No gameplay changes have been made for this feedback yet.
+
+- [ ] **Fair guard placement / stealth:** Some guards, especially around the key in the Laundry (Start at 149), catch the player automatically. Adjust spawn positions, facing, patrol routes and approach space so the player can reach the key by timing a fair stealth route. Test from the normal doorway with live guard AI, not only with patrols held.
+- [ ] **Amethyst arenas and rematch:** The boss fight space is too large. Review the Audience Hall (151) and Paper Maze (161) and shrink the oversized arena space. Make Amethyst more aggressive in the second encounter while keeping it fair in the smaller arena; retain the two distinct encounters.
+- [ ] **Mayor story scene:** Include the NPC in the scene with the mayor, establishing that the mayor is under Amethyst's vixen control. Coordinate dialogue and scene staging with Jared's story; don't replace his plot with a new one.
+- [ ] **Latchline unlock presentation / HUD:** When the Latchline is unlocked in the Chain Vault (156), play its item-acquisition animation/shine-get and display the newly unlocked tool in the HUD. Check selection and use immediately afterward. Jared expects this integration to be straightforward for Claude.
+- [ ] **Prison enemy variety:** Make hounds more common alongside the guards and add rats throughout appropriate dungeon rooms. Preserve the stealth rules and avoid unavoidable detection or damage at room entrances.
+- [ ] **Magic Amulet placement:** In the four-Latchline-point T formation, move the Magic Amulet behind the wall on the right side. Confirm the intended room and reachable route in the live map, and remove the old duplicate pickup if relocating it.
+
+Keep the approved dungeon topology unless these adjustments require a local change. Re-test the key route with live patrols, both boss encounters, Latchline acquisition and HUD, enemy placement, and the new amulet route on Saturday. See [Prison Dungeon notes](Ceresia-Prison-Dungeon/PRISON_DUNGEON_NOTES.md) for room numbers and the current implementation.
+
 ## Original Claude handoff (completed in this branch)
 
 ### 1. The Prison Dungeon
