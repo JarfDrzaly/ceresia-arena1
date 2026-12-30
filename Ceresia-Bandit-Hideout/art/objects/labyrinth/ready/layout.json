@@ -1,0 +1,421 @@
+{
+  "native_tile": 36,
+  "format": "RGBA8888; alpha 0/255; no padding between cells",
+  "bounds_convention": "local alpha bbox [left,top,rightExclusive,bottomExclusive]",
+  "sheets": {
+    "umbragen-imp-approval.png": {
+      "cell": [
+        64,
+        64
+      ],
+      "sheet": [
+        64,
+        64
+      ],
+      "frame_count": 1,
+      "pivot": [
+        32,
+        53
+      ],
+      "notes": "Revised approved-direction concept only; stocky purple imp, swept dark hair, small wings, broad potbelly. Drawn height 43 px, fixed foot pivot [32,53]. No animation pending Labyrinth map.",
+      "frames": [
+        {
+          "state": "approval_still",
+          "rect": [
+            0,
+            0,
+            64,
+            64
+          ],
+          "alpha_bounds": [
+            13,
+            11,
+            52,
+            54
+          ],
+          "pivot": [
+            32,
+            53
+          ]
+        }
+      ]
+    },
+    "shock-orb.png": {
+      "cell": [
+        32,
+        32
+      ],
+      "sheet": [
+        224,
+        32
+      ],
+      "frame_count": 7,
+      "pivot": [
+        16,
+        16
+      ],
+      "notes": "Floating magenta ball, then one-shot burst. Rendered without shadow.",
+      "frames": [
+        {
+          "state": "float_0",
+          "rect": [
+            0,
+            0,
+            32,
+            32
+          ],
+          "alpha_bounds": [
+            4,
+            6,
+            30,
+            26
+          ],
+          "pivot": [
+            16,
+            16
+          ]
+        },
+        {
+          "state": "float_1",
+          "rect": [
+            32,
+            0,
+            32,
+            32
+          ],
+          "alpha_bounds": [
+            6,
+            2,
+            28,
+            28
+          ],
+          "pivot": [
+            16,
+            16
+          ]
+        },
+        {
+          "state": "float_2",
+          "rect": [
+            64,
+            0,
+            32,
+            32
+          ],
+          "alpha_bounds": [
+            4,
+            3,
+            30,
+            29
+          ],
+          "pivot": [
+            16,
+            16
+          ]
+        },
+        {
+          "state": "float_3",
+          "rect": [
+            96,
+            0,
+            32,
+            32
+          ],
+          "alpha_bounds": [
+            4,
+            7,
+            30,
+            27
+          ],
+          "pivot": [
+            16,
+            16
+          ]
+        },
+        {
+          "state": "burst_0",
+          "rect": [
+            128,
+            0,
+            32,
+            32
+          ],
+          "alpha_bounds": [
+            0,
+            1,
+            32,
+            32
+          ],
+          "pivot": [
+            16,
+            16
+          ]
+        },
+        {
+          "state": "burst_1",
+          "rect": [
+            160,
+            0,
+            32,
+            32
+          ],
+          "alpha_bounds": [
+            1,
+            1,
+            31,
+            31
+          ],
+          "pivot": [
+            16,
+            16
+          ]
+        },
+        {
+          "state": "burst_2",
+          "rect": [
+            192,
+            0,
+            32,
+            32
+          ],
+          "alpha_bounds": [
+            1,
+            3,
+            30,
+            30
+          ],
+          "pivot": [
+            16,
+            16
+          ]
+        }
+      ]
+    },
+    "shock-line-h.png": {
+      "cell": [
+        36,
+        36
+      ],
+      "sheet": [
+        180,
+        36
+      ],
+      "frame_count": 5,
+      "pivot": [
+        18,
+        18
+      ],
+      "notes": "Repeat horizontally; exact outer columns match. One orb mote per tile.",
+      "frames": [
+        {
+          "state": "warning_0",
+          "rect": [
+            0,
+            0,
+            36,
+            36
+          ],
+          "alpha_bounds": [
+            0,
+            15,
+            36,
+            22
+          ],
+          "pivot": [
+            18,
+            18
+          ]
+        },
+        {
+          "state": "warning_1",
+          "rect": [
+            36,
+            0,
+            36,
+            36
+          ],
+          "alpha_bounds": [
+            0,
+            14,
+            36,
+            23
+          ],
+          "pivot": [
+            18,
+            18
+          ]
+        },
+        {
+          "state": "crackle_0",
+          "rect": [
+            72,
+            0,
+            36,
+            36
+          ],
+          "alpha_bounds": [
+            0,
+            11,
+            36,
+            27
+          ],
+          "pivot": [
+            18,
+            18
+          ]
+        },
+        {
+          "state": "crackle_1",
+          "rect": [
+            108,
+            0,
+            36,
+            36
+          ],
+          "alpha_bounds": [
+            0,
+            12,
+            36,
+            26
+          ],
+          "pivot": [
+            18,
+            18
+          ]
+        },
+        {
+          "state": "crackle_2",
+          "rect": [
+            144,
+            0,
+            36,
+            36
+          ],
+          "alpha_bounds": [
+            0,
+            10,
+            36,
+            27
+          ],
+          "pivot": [
+            18,
+            18
+          ]
+        }
+      ]
+    },
+    "shock-line-v.png": {
+      "cell": [
+        36,
+        36
+      ],
+      "sheet": [
+        180,
+        36
+      ],
+      "frame_count": 5,
+      "pivot": [
+        18,
+        18
+      ],
+      "notes": "Repeat vertically; exact outer rows match. One orb mote per tile.",
+      "frames": [
+        {
+          "state": "warning_0",
+          "rect": [
+            0,
+            0,
+            36,
+            36
+          ],
+          "alpha_bounds": [
+            15,
+            0,
+            22,
+            36
+          ],
+          "pivot": [
+            18,
+            18
+          ]
+        },
+        {
+          "state": "warning_1",
+          "rect": [
+            36,
+            0,
+            36,
+            36
+          ],
+          "alpha_bounds": [
+            14,
+            0,
+            23,
+            36
+          ],
+          "pivot": [
+            18,
+            18
+          ]
+        },
+        {
+          "state": "crackle_0",
+          "rect": [
+            72,
+            0,
+            36,
+            36
+          ],
+          "alpha_bounds": [
+            11,
+            0,
+            27,
+            36
+          ],
+          "pivot": [
+            18,
+            18
+          ]
+        },
+        {
+          "state": "crackle_1",
+          "rect": [
+            108,
+            0,
+            36,
+            36
+          ],
+          "alpha_bounds": [
+            12,
+            0,
+            26,
+            36
+          ],
+          "pivot": [
+            18,
+            18
+          ]
+        },
+        {
+          "state": "crackle_2",
+          "rect": [
+            144,
+            0,
+            36,
+            36
+          ],
+          "alpha_bounds": [
+            10,
+            0,
+            27,
+            36
+          ],
+          "pivot": [
+            18,
+            18
+          ]
+        }
+      ]
+    }
+  }
+}

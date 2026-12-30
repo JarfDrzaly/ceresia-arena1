@@ -1,0 +1,77 @@
+{
+  "sheet": "stolzar-human-facings.png",
+  "cell_size": [
+    128,
+    128
+  ],
+  "sheet_size": [
+    384,
+    128
+  ],
+  "columns": 3,
+  "rows": 1,
+  "pivot": [
+    64,
+    121
+  ],
+  "frames": [
+    {
+      "index": 0,
+      "state": "standing",
+      "frame": 0,
+      "facing": "S",
+      "duration_ms": 160,
+      "rect_xywh": [
+        0,
+        0,
+        128,
+        128
+      ],
+      "alpha_bounds_xywh": [
+        21,
+        7,
+        85,
+        114
+      ]
+    },
+    {
+      "index": 1,
+      "state": "standing",
+      "frame": 0,
+      "facing": "E",
+      "duration_ms": 160,
+      "rect_xywh": [
+        128,
+        0,
+        128,
+        128
+      ],
+      "alpha_bounds_xywh": [
+        27,
+        7,
+        73,
+        114
+      ]
+    },
+    {
+      "index": 2,
+      "state": "standing",
+      "frame": 0,
+      "facing": "N",
+      "duration_ms": 160,
+      "rect_xywh": [
+        256,
+        0,
+        128,
+        128
+      ],
+      "alpha_bounds_xywh": [
+        21,
+        7,
+        85,
+        114
+      ]
+    }
+  ],
+  "notes": "Three approved directional stills, no animation. Human form only."
+}
