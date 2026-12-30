@@ -20,6 +20,10 @@ var sink := 0.0
 var ghost_told := false
 var was_late := false
 
+# Visual timing only. Attack durations and vulnerability still use state_t.
+var visual_since := 0.0
+var walk_moving := false
+
 
 func _ready() -> void:
 	full = int(F.n("stol_hp"))
@@ -27,6 +31,12 @@ func _ready() -> void:
 	no_hook = true
 	goal = position
 	_enter("glide", 1.0)
+
+
+func _enter(next: String, time: float) -> void:
+	super._enter(next, time)
+	visual_since = life_t
+	walk_moving = false
 
 
 func busy() -> bool:
@@ -61,7 +71,8 @@ func tick(dt: float) -> void:
 	if ai_off:
 		return
 	ghost = move_toward(ghost, 0.0 if open() else 1.0, dt * 3.5)
-	trail.append(position)
+	var trail_pose := _pose()
+	trail.append([position, trail_pose[0], trail_pose[1], _visual_frame()])
 	if trail.size() > 26:
 		trail.pop_front()
 	state_t -= dt
@@ -85,7 +96,8 @@ func _act(hero: Node2D, dt: float) -> void:
 		"walk":
 			# On his own feet, toward the throne.
 			var home_at: Vector2 = arena._tiles(12.5, 4)
-			if position.distance_to(home_at) > 4.0:
+			walk_moving = position.distance_to(home_at) > 4.0
+			if walk_moving:
 				look_dir = position.direction_to(home_at)
 				position += look_dir * WALK * dt
 			else:
@@ -199,6 +211,36 @@ func _pose() -> Array:
 	return [0 if look_dir.y >= 0.0 else 2, 1.0]
 
 
+## Keep the original direction order S/E/N. West mirrors the independently drawn E profile.
+func _sheet(direction: int) -> String:
+	return ["stolzar-action-s", "stolzar-action-e", "stolzar-action-n"][direction]
+
+
+## All frames are on the opaque native atlases. The ghost fade/trails remain a separate
+## runtime effect, so switching to the vulnerable phase does not swap to different geometry.
+func _visual_frame() -> int:
+	var age := maxf(0.0, life_t - visual_since)
+	match state:
+		"glide":
+			if ghost > 0.1:
+				return floori(age * 5.0) % 2
+		"cast":
+			var first := 2
+			match PATTERN[step_i]:
+				"orbs":
+					first = 4
+				"meteor":
+					first = 6
+			# _enter is also called for each additional late-phase cast: replay its tell.
+			return first + (1 if age >= 0.18 else 0)
+		"walk":
+			if walk_moving:
+				return 8 + floori(age * 7.0) % 4
+		"reel":
+			return 12 + (1 if age >= 0.18 else 0)
+	return 14 + floori(age * 2.5) % 2
+
+
 func _draw() -> void:
 	var pose := _pose()
 	if state == "kneel":
@@ -206,30 +248,29 @@ func _draw() -> void:
 		if sink >= 1.0:
 			return
 		_shadow(14.0 * small)
-		show_art("stolzar", 0, Vector2(0, 2 + sink * 26.0), 1.0, Color.WHITE.lerp(Color(0.2, 0.15, 0.35), sink), sink * 0.8, Vector2(1.04, 0.84) * small)
+		var kneel_frame := 2 if sink > 0.32 else (1 if life_t - visual_since > 0.35 else 0)
+		var kneel_tint := Color.WHITE.lerp(Color(0.2, 0.15, 0.35), sink)
+		show_art("stolzar-kneel", kneel_frame, Vector2(0, 2 + sink * 26.0), 1.0, kneel_tint, sink * 0.8, Vector2.ONE * small)
 		return
 	var lift := 6.0 * ghost + sin(life_t * 3.0) * 2.5 * ghost
 	if ghost > 0.1:
 		for i in 3:
 			var n := trail.size() - 1 - (i + 1) * 7
 			if n >= 0:
-				show_art("stolzar", pose[0], trail[n] - position + Vector2(sin(life_t * 2.0 + i * 2.0) * 3.0, -lift), pose[1], Color(0.75, 0.55, 1.25, 0.3 * ghost * (1.0 - i * 0.25)))
+				var past: Array = trail[n]
+				var past_at: Vector2 = past[0] - position + Vector2(sin(life_t * 2.0 + i * 2.0) * 3.0, -lift)
+				show_art(_sheet(past[1]), past[3], past_at, past[2], Color(0.75, 0.55, 1.25, 0.3 * ghost * (1.0 - i * 0.25)))
 	_shadow(13.0)
 	var tint := Color.WHITE.lerp(Color(0.8, 0.7, 1.3, 0.45), ghost)
 	if state == "cast":
 		var k := 0.5 + 0.5 * sin(life_t * 14.0)
 		draw_circle(Vector2(pose[1] * 10.0, -44.0 - lift), 9.0 + 4.0 * k, Color(0.85, 0.5, 1, 0.35))
 		draw_circle(Vector2(pose[1] * 10.0, -44.0 - lift), 4.0 + 2.0 * k, Color(1, 0.9, 1, 0.9))
-	var lean := 0.0
-	var bob := 0.0
 	if state == "reel":
-		lean = 0.14 * sin(life_t * 9.0)
 		for n in 3:
 			var a := life_t * 5.0 + n * TAU / 3.0
 			draw_circle(Vector2(cos(a) * 14.0, -80.0 + sin(a) * 4.0), 2.6, Color("ffe27a"))
-	elif state == "walk":
-		bob = absf(sin(life_t * 7.0)) * 2.0
-	show_art("stolzar", pose[0], Vector2(0, 2 - lift - bob), pose[1], tint, lean)
+	show_art(_sheet(pose[0]), _visual_frame(), Vector2(0, 2 - lift), pose[1], tint)
 
 
 func fallen_look() -> Array:

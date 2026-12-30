@@ -1,4 +1,7 @@
 extends Node2D
+const WyvernParts = preload("res://scripts/wyvern_parts.gd")
+const WYVERN_ARM = preload("res://art/enemies/labyrinth/wyvern-rig/arm-link.png")
+const WYVERN_CLAW = preload("res://art/enemies/labyrinth/wyvern-rig/claw.png")
 ## One attack on the floor: it shows where it will come, comes, and goes. All of the labyrinth's
 ## bosses share these. Everything is in the world's own pixels, and `at` is where it starts.
 ##
@@ -276,30 +279,23 @@ func _draw_claw(mid: Vector2) -> void:
 		var tip := mid + Vector2(16 * turn, y)
 		var trail := tip - Vector2(130 * turn, 0)
 		draw_colored_polygon(PackedVector2Array([tip, tip.lerp(trail, 0.3) + Vector2(0, -8), trail, tip.lerp(trail, 0.3) + Vector2(0, 8)]), Color(0.85, 0.6, 1, 0.45))
-	# The arm reaches over the broken edge.
+	# Preserve the original hazard position, hit tests, sweep direction and motion trail.
+	# Use articulated upper arm and claw sprites rather than the flat procedural polygons.
 	var arm := Vector2(mid.x - 34.0 * turn, box.position.y - 200.0)
-	var top: float = arena.level.screen_box(arena.screen).position.y - 4.0
-	arm.y = top
-	draw_line(arm, mid + Vector2(-16 * turn, -8), Color("0d0e1e"), 39.0)
-	draw_line(arm, mid + Vector2(-16 * turn, -8), Color("22328f"), 34.0)
-	draw_line(arm + Vector2(-5, 0), mid + Vector2(-16 * turn - 5, -8), Color("3a51c4"), 14.0)
-	for i in 5:
-		var ring := arm.lerp(mid + Vector2(-16 * turn, -8), (i + 0.5) / 5.0)
-		draw_line(ring + Vector2(-16, 4), ring + Vector2(16, -2), Color("e8b04a"), 2.5)
-	draw_circle(mid + Vector2(-12 * turn, 0), 31.0, Color("0d0e1e"))
-	draw_circle(mid + Vector2(-12 * turn, 0), 28.0, Color("2b3fa8"))
-	draw_circle(mid + Vector2(-14 * turn, -5), 20.0, Color("4a63d8"))
-	for i in 3:
-		var y := (i - 1) * 23.0
-		var knob := Vector2(10, y)
-		draw_colored_polygon(_mirror(PackedVector2Array([knob + Vector2(0, -9), knob + Vector2(20, -6), knob + Vector2(38, 7), knob + Vector2(17, 5), knob + Vector2(0, 10)]), mid), Color("0d0e1e"))
-		draw_colored_polygon(_mirror(PackedVector2Array([knob + Vector2(0, -6), knob + Vector2(19, -4), knob + Vector2(33, 5), knob + Vector2(17, 2), knob + Vector2(0, 7)]), mid), Color("f0c063"))
-		draw_circle(mid + Vector2(8 * turn, y), 11.0, Color("0d0e1e"))
-		draw_circle(mid + Vector2(8 * turn, y), 9.0, Color("3a51c4"))
-
+	arm.y = arena.level.screen_box(arena.screen).position.y - 4.0
+	var wrist := mid + Vector2(-27.0 * turn, -4.0)
+	var count := clampi(int(ceil(arm.distance_to(wrist) / 19.0)), 3, 20)
+	for i in count:
+		var a := arm.lerp(wrist, i / float(count))
+		var b := arm.lerp(wrist, (i + 1) / float(count))
+		WyvernParts.link(self, WYVERN_ARM, a, b, lerpf(39.0, 34.0, i / float(count)), 10.0, Color.WHITE)
+	draw_set_transform(wrist, 0.0, Vector2(turn, 1.0))
+	draw_texture_rect(WYVERN_CLAW, Rect2(Vector2(-12, -33), Vector2(96, 60)), false)
+	draw_set_transform(Vector2.ZERO)
 
 func _mirror(pts: PackedVector2Array, mid: Vector2) -> PackedVector2Array:
 	var out := PackedVector2Array()
 	for p in pts:
 		out.append(mid + Vector2(p.x * turn, p.y))
 	return out
+

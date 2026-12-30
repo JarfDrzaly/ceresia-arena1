@@ -1,0 +1,78 @@
+{
+  "sheet": "stolzar-human-kneel.png",
+  "sheet_size": [
+    384,
+    128
+  ],
+  "cell_size": [
+    128,
+    128
+  ],
+  "columns": 3,
+  "rows": 1,
+  "pivot": [
+    64,
+    121
+  ],
+  "frames": [
+    {
+      "index": 0,
+      "state": "kneel",
+      "frame": 0,
+      "duration_ms_visual_suggestion": 350,
+      "facing": "S",
+      "rect_xywh": [
+        0,
+        0,
+        128,
+        128
+      ],
+      "alpha_bounds_xywh": [
+        13,
+        8,
+        101,
+        113
+      ]
+    },
+    {
+      "index": 1,
+      "state": "kneel",
+      "frame": 1,
+      "duration_ms_visual_suggestion": 400,
+      "facing": "S",
+      "rect_xywh": [
+        128,
+        0,
+        128,
+        128
+      ],
+      "alpha_bounds_xywh": [
+        15,
+        42,
+        111,
+        79
+      ]
+    },
+    {
+      "index": 2,
+      "state": "sink",
+      "frame": 0,
+      "duration_ms_visual_suggestion": 180,
+      "facing": "S",
+      "rect_xywh": [
+        256,
+        0,
+        128,
+        128
+      ],
+      "alpha_bounds_xywh": [
+        19,
+        39,
+        101,
+        82
+      ]
+    }
+  ],
+  "render_scale": "2/3",
+  "notes": "S-only cutscene poses: one knee, both knees, cut-off falling torso. Runtime sink handles further scaling and dark tint."
+}
