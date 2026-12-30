@@ -1,0 +1,2344 @@
+{
+  "theme": "nature",
+  "tile_px": 36,
+  "gameplay_scale": 0.6666666666666666,
+  "format": "RGBA; no gutters; alpha bounds [left,top,right,bottom] exclusive",
+  "atlases": {
+    "beat-stone-orange-2x2": {
+      "file": "beat-stone-orange-2x2.png",
+      "cell_size": [
+        72,
+        72
+      ],
+      "columns": 7,
+      "rows": 1,
+      "pivot": [
+        36,
+        71
+      ],
+      "repeat": null,
+      "frames": [
+        {
+          "state": "down",
+          "index": 0,
+          "cell": [
+            0,
+            0
+          ],
+          "rect": [
+            0,
+            0,
+            72,
+            72
+          ],
+          "bounds": [
+            2,
+            20,
+            70,
+            60
+          ],
+          "pivot": [
+            36,
+            71
+          ]
+        },
+        {
+          "state": "rise",
+          "index": 0,
+          "cell": [
+            1,
+            0
+          ],
+          "rect": [
+            72,
+            0,
+            72,
+            72
+          ],
+          "bounds": [
+            2,
+            15,
+            70,
+            69
+          ],
+          "pivot": [
+            36,
+            71
+          ]
+        },
+        {
+          "state": "rise",
+          "index": 1,
+          "cell": [
+            2,
+            0
+          ],
+          "rect": [
+            144,
+            0,
+            72,
+            72
+          ],
+          "bounds": [
+            2,
+            11,
+            70,
+            69
+          ],
+          "pivot": [
+            36,
+            71
+          ]
+        },
+        {
+          "state": "rise",
+          "index": 2,
+          "cell": [
+            3,
+            0
+          ],
+          "rect": [
+            216,
+            0,
+            72,
+            72
+          ],
+          "bounds": [
+            2,
+            6,
+            70,
+            69
+          ],
+          "pivot": [
+            36,
+            71
+          ]
+        },
+        {
+          "state": "up",
+          "index": 0,
+          "cell": [
+            4,
+            0
+          ],
+          "rect": [
+            288,
+            0,
+            72,
+            72
+          ],
+          "bounds": [
+            2,
+            3,
+            70,
+            69
+          ],
+          "pivot": [
+            36,
+            71
+          ]
+        },
+        {
+          "state": "shake",
+          "index": 0,
+          "cell": [
+            5,
+            0
+          ],
+          "rect": [
+            360,
+            0,
+            72,
+            72
+          ],
+          "bounds": [
+            1,
+            3,
+            69,
+            69
+          ],
+          "pivot": [
+            36,
+            71
+          ]
+        },
+        {
+          "state": "shake",
+          "index": 1,
+          "cell": [
+            6,
+            0
+          ],
+          "rect": [
+            432,
+            0,
+            72,
+            72
+          ],
+          "bounds": [
+            3,
+            3,
+            71,
+            69
+          ],
+          "pivot": [
+            36,
+            71
+          ]
+        }
+      ]
+    },
+    "beat-stone-orange-3x3": {
+      "file": "beat-stone-orange-3x3.png",
+      "cell_size": [
+        108,
+        108
+      ],
+      "columns": 7,
+      "rows": 1,
+      "pivot": [
+        54,
+        107
+      ],
+      "repeat": null,
+      "frames": [
+        {
+          "state": "down",
+          "index": 0,
+          "cell": [
+            0,
+            0
+          ],
+          "rect": [
+            0,
+            0,
+            108,
+            108
+          ],
+          "bounds": [
+            3,
+            31,
+            105,
+            90
+          ],
+          "pivot": [
+            54,
+            107
+          ]
+        },
+        {
+          "state": "rise",
+          "index": 0,
+          "cell": [
+            1,
+            0
+          ],
+          "rect": [
+            108,
+            0,
+            108,
+            108
+          ],
+          "bounds": [
+            3,
+            23,
+            105,
+            104
+          ],
+          "pivot": [
+            54,
+            107
+          ]
+        },
+        {
+          "state": "rise",
+          "index": 1,
+          "cell": [
+            2,
+            0
+          ],
+          "rect": [
+            216,
+            0,
+            108,
+            108
+          ],
+          "bounds": [
+            3,
+            18,
+            105,
+            104
+          ],
+          "pivot": [
+            54,
+            107
+          ]
+        },
+        {
+          "state": "rise",
+          "index": 2,
+          "cell": [
+            3,
+            0
+          ],
+          "rect": [
+            324,
+            0,
+            108,
+            108
+          ],
+          "bounds": [
+            3,
+            10,
+            105,
+            104
+          ],
+          "pivot": [
+            54,
+            107
+          ]
+        },
+        {
+          "state": "up",
+          "index": 0,
+          "cell": [
+            4,
+            0
+          ],
+          "rect": [
+            432,
+            0,
+            108,
+            108
+          ],
+          "bounds": [
+            3,
+            4,
+            105,
+            104
+          ],
+          "pivot": [
+            54,
+            107
+          ]
+        },
+        {
+          "state": "shake",
+          "index": 0,
+          "cell": [
+            5,
+            0
+          ],
+          "rect": [
+            540,
+            0,
+            108,
+            108
+          ],
+          "bounds": [
+            2,
+            4,
+            104,
+            104
+          ],
+          "pivot": [
+            54,
+            107
+          ]
+        },
+        {
+          "state": "shake",
+          "index": 1,
+          "cell": [
+            6,
+            0
+          ],
+          "rect": [
+            648,
+            0,
+            108,
+            108
+          ],
+          "bounds": [
+            4,
+            4,
+            106,
+            104
+          ],
+          "pivot": [
+            54,
+            107
+          ]
+        }
+      ]
+    },
+    "beat-stone-teal-2x2": {
+      "file": "beat-stone-teal-2x2.png",
+      "cell_size": [
+        72,
+        72
+      ],
+      "columns": 7,
+      "rows": 1,
+      "pivot": [
+        36,
+        71
+      ],
+      "repeat": null,
+      "frames": [
+        {
+          "state": "down",
+          "index": 0,
+          "cell": [
+            0,
+            0
+          ],
+          "rect": [
+            0,
+            0,
+            72,
+            72
+          ],
+          "bounds": [
+            2,
+            20,
+            70,
+            60
+          ],
+          "pivot": [
+            36,
+            71
+          ]
+        },
+        {
+          "state": "rise",
+          "index": 0,
+          "cell": [
+            1,
+            0
+          ],
+          "rect": [
+            72,
+            0,
+            72,
+            72
+          ],
+          "bounds": [
+            2,
+            15,
+            70,
+            69
+          ],
+          "pivot": [
+            36,
+            71
+          ]
+        },
+        {
+          "state": "rise",
+          "index": 1,
+          "cell": [
+            2,
+            0
+          ],
+          "rect": [
+            144,
+            0,
+            72,
+            72
+          ],
+          "bounds": [
+            2,
+            11,
+            70,
+            69
+          ],
+          "pivot": [
+            36,
+            71
+          ]
+        },
+        {
+          "state": "rise",
+          "index": 2,
+          "cell": [
+            3,
+            0
+          ],
+          "rect": [
+            216,
+            0,
+            72,
+            72
+          ],
+          "bounds": [
+            2,
+            6,
+            70,
+            69
+          ],
+          "pivot": [
+            36,
+            71
+          ]
+        },
+        {
+          "state": "up",
+          "index": 0,
+          "cell": [
+            4,
+            0
+          ],
+          "rect": [
+            288,
+            0,
+            72,
+            72
+          ],
+          "bounds": [
+            2,
+            3,
+            70,
+            69
+          ],
+          "pivot": [
+            36,
+            71
+          ]
+        },
+        {
+          "state": "shake",
+          "index": 0,
+          "cell": [
+            5,
+            0
+          ],
+          "rect": [
+            360,
+            0,
+            72,
+            72
+          ],
+          "bounds": [
+            1,
+            3,
+            69,
+            69
+          ],
+          "pivot": [
+            36,
+            71
+          ]
+        },
+        {
+          "state": "shake",
+          "index": 1,
+          "cell": [
+            6,
+            0
+          ],
+          "rect": [
+            432,
+            0,
+            72,
+            72
+          ],
+          "bounds": [
+            3,
+            3,
+            71,
+            69
+          ],
+          "pivot": [
+            36,
+            71
+          ]
+        }
+      ]
+    },
+    "beat-stone-teal-3x3": {
+      "file": "beat-stone-teal-3x3.png",
+      "cell_size": [
+        108,
+        108
+      ],
+      "columns": 7,
+      "rows": 1,
+      "pivot": [
+        54,
+        107
+      ],
+      "repeat": null,
+      "frames": [
+        {
+          "state": "down",
+          "index": 0,
+          "cell": [
+            0,
+            0
+          ],
+          "rect": [
+            0,
+            0,
+            108,
+            108
+          ],
+          "bounds": [
+            3,
+            31,
+            105,
+            90
+          ],
+          "pivot": [
+            54,
+            107
+          ]
+        },
+        {
+          "state": "rise",
+          "index": 0,
+          "cell": [
+            1,
+            0
+          ],
+          "rect": [
+            108,
+            0,
+            108,
+            108
+          ],
+          "bounds": [
+            3,
+            23,
+            105,
+            104
+          ],
+          "pivot": [
+            54,
+            107
+          ]
+        },
+        {
+          "state": "rise",
+          "index": 1,
+          "cell": [
+            2,
+            0
+          ],
+          "rect": [
+            216,
+            0,
+            108,
+            108
+          ],
+          "bounds": [
+            3,
+            18,
+            105,
+            104
+          ],
+          "pivot": [
+            54,
+            107
+          ]
+        },
+        {
+          "state": "rise",
+          "index": 2,
+          "cell": [
+            3,
+            0
+          ],
+          "rect": [
+            324,
+            0,
+            108,
+            108
+          ],
+          "bounds": [
+            3,
+            10,
+            105,
+            104
+          ],
+          "pivot": [
+            54,
+            107
+          ]
+        },
+        {
+          "state": "up",
+          "index": 0,
+          "cell": [
+            4,
+            0
+          ],
+          "rect": [
+            432,
+            0,
+            108,
+            108
+          ],
+          "bounds": [
+            3,
+            4,
+            105,
+            104
+          ],
+          "pivot": [
+            54,
+            107
+          ]
+        },
+        {
+          "state": "shake",
+          "index": 0,
+          "cell": [
+            5,
+            0
+          ],
+          "rect": [
+            540,
+            0,
+            108,
+            108
+          ],
+          "bounds": [
+            2,
+            4,
+            104,
+            104
+          ],
+          "pivot": [
+            54,
+            107
+          ]
+        },
+        {
+          "state": "shake",
+          "index": 1,
+          "cell": [
+            6,
+            0
+          ],
+          "rect": [
+            648,
+            0,
+            108,
+            108
+          ],
+          "bounds": [
+            4,
+            4,
+            106,
+            104
+          ],
+          "pivot": [
+            54,
+            107
+          ]
+        }
+      ]
+    },
+    "star-stone-1x1": {
+      "file": "star-stone-1x1.png",
+      "cell_size": [
+        36,
+        36
+      ],
+      "columns": 8,
+      "rows": 1,
+      "pivot": [
+        18,
+        18
+      ],
+      "repeat": "xy",
+      "frames": [
+        {
+          "state": "asleep",
+          "index": 0,
+          "cell": [
+            0,
+            0
+          ],
+          "rect": [
+            0,
+            0,
+            36,
+            36
+          ],
+          "bounds": [
+            0,
+            0,
+            36,
+            36
+          ],
+          "pivot": [
+            18,
+            18
+          ]
+        },
+        {
+          "state": "rise",
+          "index": 0,
+          "cell": [
+            1,
+            0
+          ],
+          "rect": [
+            36,
+            0,
+            36,
+            36
+          ],
+          "bounds": [
+            0,
+            0,
+            36,
+            36
+          ],
+          "pivot": [
+            18,
+            18
+          ]
+        },
+        {
+          "state": "rise",
+          "index": 1,
+          "cell": [
+            2,
+            0
+          ],
+          "rect": [
+            72,
+            0,
+            36,
+            36
+          ],
+          "bounds": [
+            0,
+            0,
+            36,
+            36
+          ],
+          "pivot": [
+            18,
+            18
+          ]
+        },
+        {
+          "state": "rise",
+          "index": 2,
+          "cell": [
+            3,
+            0
+          ],
+          "rect": [
+            108,
+            0,
+            36,
+            36
+          ],
+          "bounds": [
+            0,
+            0,
+            36,
+            36
+          ],
+          "pivot": [
+            18,
+            18
+          ]
+        },
+        {
+          "state": "up",
+          "index": 0,
+          "cell": [
+            4,
+            0
+          ],
+          "rect": [
+            144,
+            0,
+            36,
+            36
+          ],
+          "bounds": [
+            0,
+            0,
+            36,
+            36
+          ],
+          "pivot": [
+            18,
+            18
+          ]
+        },
+        {
+          "state": "up",
+          "index": 1,
+          "cell": [
+            5,
+            0
+          ],
+          "rect": [
+            180,
+            0,
+            36,
+            36
+          ],
+          "bounds": [
+            0,
+            0,
+            36,
+            36
+          ],
+          "pivot": [
+            18,
+            18
+          ]
+        },
+        {
+          "state": "flicker",
+          "index": 0,
+          "cell": [
+            6,
+            0
+          ],
+          "rect": [
+            216,
+            0,
+            36,
+            36
+          ],
+          "bounds": [
+            0,
+            0,
+            36,
+            36
+          ],
+          "pivot": [
+            18,
+            18
+          ]
+        },
+        {
+          "state": "flicker",
+          "index": 1,
+          "cell": [
+            7,
+            0
+          ],
+          "rect": [
+            252,
+            0,
+            36,
+            36
+          ],
+          "bounds": [
+            0,
+            0,
+            36,
+            36
+          ],
+          "pivot": [
+            18,
+            18
+          ]
+        }
+      ]
+    },
+    "star-stone-2x2": {
+      "file": "star-stone-2x2.png",
+      "cell_size": [
+        72,
+        72
+      ],
+      "columns": 8,
+      "rows": 1,
+      "pivot": [
+        36,
+        36
+      ],
+      "repeat": "xy",
+      "frames": [
+        {
+          "state": "asleep",
+          "index": 0,
+          "cell": [
+            0,
+            0
+          ],
+          "rect": [
+            0,
+            0,
+            72,
+            72
+          ],
+          "bounds": [
+            0,
+            0,
+            72,
+            72
+          ],
+          "pivot": [
+            36,
+            36
+          ]
+        },
+        {
+          "state": "rise",
+          "index": 0,
+          "cell": [
+            1,
+            0
+          ],
+          "rect": [
+            72,
+            0,
+            72,
+            72
+          ],
+          "bounds": [
+            0,
+            0,
+            72,
+            72
+          ],
+          "pivot": [
+            36,
+            36
+          ]
+        },
+        {
+          "state": "rise",
+          "index": 1,
+          "cell": [
+            2,
+            0
+          ],
+          "rect": [
+            144,
+            0,
+            72,
+            72
+          ],
+          "bounds": [
+            0,
+            0,
+            72,
+            72
+          ],
+          "pivot": [
+            36,
+            36
+          ]
+        },
+        {
+          "state": "rise",
+          "index": 2,
+          "cell": [
+            3,
+            0
+          ],
+          "rect": [
+            216,
+            0,
+            72,
+            72
+          ],
+          "bounds": [
+            0,
+            0,
+            72,
+            72
+          ],
+          "pivot": [
+            36,
+            36
+          ]
+        },
+        {
+          "state": "up",
+          "index": 0,
+          "cell": [
+            4,
+            0
+          ],
+          "rect": [
+            288,
+            0,
+            72,
+            72
+          ],
+          "bounds": [
+            0,
+            0,
+            72,
+            72
+          ],
+          "pivot": [
+            36,
+            36
+          ]
+        },
+        {
+          "state": "up",
+          "index": 1,
+          "cell": [
+            5,
+            0
+          ],
+          "rect": [
+            360,
+            0,
+            72,
+            72
+          ],
+          "bounds": [
+            0,
+            0,
+            72,
+            72
+          ],
+          "pivot": [
+            36,
+            36
+          ]
+        },
+        {
+          "state": "flicker",
+          "index": 0,
+          "cell": [
+            6,
+            0
+          ],
+          "rect": [
+            432,
+            0,
+            72,
+            72
+          ],
+          "bounds": [
+            0,
+            0,
+            72,
+            72
+          ],
+          "pivot": [
+            36,
+            36
+          ]
+        },
+        {
+          "state": "flicker",
+          "index": 1,
+          "cell": [
+            7,
+            0
+          ],
+          "rect": [
+            504,
+            0,
+            72,
+            72
+          ],
+          "bounds": [
+            0,
+            0,
+            72,
+            72
+          ],
+          "pivot": [
+            36,
+            36
+          ]
+        }
+      ]
+    },
+    "breaking-ground-3x3": {
+      "file": "breaking-ground-3x3.png",
+      "cell_size": [
+        108,
+        108
+      ],
+      "columns": 6,
+      "rows": 1,
+      "pivot": [
+        54,
+        54
+      ],
+      "repeat": null,
+      "frames": [
+        {
+          "state": "hairline",
+          "index": 0,
+          "cell": [
+            0,
+            0
+          ],
+          "rect": [
+            0,
+            0,
+            108,
+            108
+          ],
+          "bounds": [
+            0,
+            0,
+            108,
+            108
+          ],
+          "pivot": [
+            54,
+            54
+          ]
+        },
+        {
+          "state": "cracking",
+          "index": 0,
+          "cell": [
+            1,
+            0
+          ],
+          "rect": [
+            108,
+            0,
+            108,
+            108
+          ],
+          "bounds": [
+            0,
+            0,
+            108,
+            108
+          ],
+          "pivot": [
+            54,
+            54
+          ]
+        },
+        {
+          "state": "cracking",
+          "index": 1,
+          "cell": [
+            2,
+            0
+          ],
+          "rect": [
+            216,
+            0,
+            108,
+            108
+          ],
+          "bounds": [
+            0,
+            0,
+            108,
+            108
+          ],
+          "pivot": [
+            54,
+            54
+          ]
+        },
+        {
+          "state": "cracking",
+          "index": 2,
+          "cell": [
+            3,
+            0
+          ],
+          "rect": [
+            324,
+            0,
+            108,
+            108
+          ],
+          "bounds": [
+            0,
+            0,
+            108,
+            108
+          ],
+          "pivot": [
+            54,
+            54
+          ]
+        },
+        {
+          "state": "hole",
+          "index": 0,
+          "cell": [
+            4,
+            0
+          ],
+          "rect": [
+            432,
+            0,
+            108,
+            108
+          ],
+          "bounds": [
+            0,
+            0,
+            108,
+            108
+          ],
+          "pivot": [
+            54,
+            54
+          ]
+        },
+        {
+          "state": "hole",
+          "index": 1,
+          "cell": [
+            5,
+            0
+          ],
+          "rect": [
+            540,
+            0,
+            108,
+            108
+          ],
+          "bounds": [
+            0,
+            0,
+            108,
+            108
+          ],
+          "pivot": [
+            54,
+            54
+          ]
+        }
+      ]
+    },
+    "hand-switch": {
+      "file": "hand-switch.png",
+      "cell_size": [
+        36,
+        36
+      ],
+      "columns": 2,
+      "rows": 1,
+      "pivot": [
+        18,
+        18
+      ],
+      "repeat": null,
+      "frames": [
+        {
+          "state": "up",
+          "index": 0,
+          "cell": [
+            0,
+            0
+          ],
+          "rect": [
+            0,
+            0,
+            36,
+            36
+          ],
+          "bounds": [
+            2,
+            5,
+            35,
+            34
+          ],
+          "pivot": [
+            18,
+            18
+          ]
+        },
+        {
+          "state": "pressed",
+          "index": 0,
+          "cell": [
+            1,
+            0
+          ],
+          "rect": [
+            36,
+            0,
+            36,
+            36
+          ],
+          "bounds": [
+            2,
+            6,
+            35,
+            34
+          ],
+          "pivot": [
+            18,
+            18
+          ]
+        }
+      ]
+    },
+    "star-volcano-stand": {
+      "file": "star-volcano-stand.png",
+      "cell_size": [
+        64,
+        64
+      ],
+      "columns": 2,
+      "rows": 1,
+      "pivot": [
+        32,
+        63
+      ],
+      "repeat": null,
+      "frames": [
+        {
+          "state": "with",
+          "index": 0,
+          "cell": [
+            0,
+            0
+          ],
+          "rect": [
+            0,
+            0,
+            64,
+            64
+          ],
+          "bounds": [
+            9,
+            2,
+            56,
+            60
+          ],
+          "pivot": [
+            32,
+            63
+          ]
+        },
+        {
+          "state": "empty",
+          "index": 0,
+          "cell": [
+            1,
+            0
+          ],
+          "rect": [
+            64,
+            0,
+            64,
+            64
+          ],
+          "bounds": [
+            14,
+            43,
+            50,
+            60
+          ],
+          "pivot": [
+            32,
+            63
+          ]
+        }
+      ]
+    },
+    "star-seal": {
+      "file": "star-seal.png",
+      "cell_size": [
+        36,
+        36
+      ],
+      "columns": 5,
+      "rows": 1,
+      "pivot": [
+        18,
+        18
+      ],
+      "repeat": "xy",
+      "frames": [
+        {
+          "state": "whole",
+          "index": 0,
+          "cell": [
+            0,
+            0
+          ],
+          "rect": [
+            0,
+            0,
+            36,
+            36
+          ],
+          "bounds": [
+            0,
+            0,
+            36,
+            36
+          ],
+          "pivot": [
+            18,
+            18
+          ]
+        },
+        {
+          "state": "burn",
+          "index": 0,
+          "cell": [
+            1,
+            0
+          ],
+          "rect": [
+            36,
+            0,
+            36,
+            36
+          ],
+          "bounds": [
+            0,
+            0,
+            36,
+            36
+          ],
+          "pivot": [
+            18,
+            18
+          ]
+        },
+        {
+          "state": "burn",
+          "index": 1,
+          "cell": [
+            2,
+            0
+          ],
+          "rect": [
+            72,
+            0,
+            36,
+            36
+          ],
+          "bounds": [
+            0,
+            0,
+            36,
+            36
+          ],
+          "pivot": [
+            18,
+            18
+          ]
+        },
+        {
+          "state": "burn",
+          "index": 2,
+          "cell": [
+            3,
+            0
+          ],
+          "rect": [
+            108,
+            0,
+            36,
+            36
+          ],
+          "bounds": [
+            0,
+            0,
+            36,
+            36
+          ],
+          "pivot": [
+            18,
+            18
+          ]
+        },
+        {
+          "state": "burn",
+          "index": 3,
+          "cell": [
+            4,
+            0
+          ],
+          "rect": [
+            144,
+            0,
+            36,
+            36
+          ],
+          "bounds": [
+            0,
+            0,
+            36,
+            36
+          ],
+          "pivot": [
+            18,
+            18
+          ]
+        }
+      ]
+    },
+    "tan-door": {
+      "file": "tan-door.png",
+      "cell_size": [
+        72,
+        108
+      ],
+      "columns": 2,
+      "rows": 1,
+      "pivot": [
+        36,
+        104
+      ],
+      "repeat": null,
+      "frames": [
+        {
+          "state": "shut",
+          "index": 0,
+          "cell": [
+            0,
+            0
+          ],
+          "rect": [
+            0,
+            0,
+            72,
+            108
+          ],
+          "bounds": [
+            2,
+            6,
+            70,
+            104
+          ],
+          "pivot": [
+            36,
+            104
+          ]
+        },
+        {
+          "state": "open",
+          "index": 0,
+          "cell": [
+            1,
+            0
+          ],
+          "rect": [
+            72,
+            0,
+            72,
+            108
+          ],
+          "bounds": [
+            2,
+            6,
+            70,
+            104
+          ],
+          "pivot": [
+            36,
+            104
+          ]
+        }
+      ]
+    },
+    "tan-boss-door": {
+      "file": "tan-boss-door.png",
+      "cell_size": [
+        72,
+        108
+      ],
+      "columns": 2,
+      "rows": 1,
+      "pivot": [
+        36,
+        104
+      ],
+      "repeat": null,
+      "frames": [
+        {
+          "state": "shut",
+          "index": 0,
+          "cell": [
+            0,
+            0
+          ],
+          "rect": [
+            0,
+            0,
+            72,
+            108
+          ],
+          "bounds": [
+            2,
+            0,
+            70,
+            104
+          ],
+          "pivot": [
+            36,
+            104
+          ]
+        },
+        {
+          "state": "open",
+          "index": 0,
+          "cell": [
+            1,
+            0
+          ],
+          "rect": [
+            72,
+            0,
+            72,
+            108
+          ],
+          "bounds": [
+            2,
+            0,
+            70,
+            104
+          ],
+          "pivot": [
+            36,
+            104
+          ]
+        }
+      ]
+    },
+    "stone-spike": {
+      "file": "stone-spike.png",
+      "cell_size": [
+        36,
+        54
+      ],
+      "columns": 6,
+      "rows": 1,
+      "pivot": [
+        18,
+        53
+      ],
+      "repeat": null,
+      "frames": [
+        {
+          "state": "crack",
+          "index": 0,
+          "cell": [
+            0,
+            0
+          ],
+          "rect": [
+            0,
+            0,
+            36,
+            54
+          ],
+          "bounds": [
+            6,
+            42,
+            31,
+            50
+          ],
+          "pivot": [
+            18,
+            53
+          ]
+        },
+        {
+          "state": "crack",
+          "index": 1,
+          "cell": [
+            1,
+            0
+          ],
+          "rect": [
+            36,
+            0,
+            36,
+            54
+          ],
+          "bounds": [
+            5,
+            42,
+            32,
+            52
+          ],
+          "pivot": [
+            18,
+            53
+          ]
+        },
+        {
+          "state": "out",
+          "index": 0,
+          "cell": [
+            2,
+            0
+          ],
+          "rect": [
+            72,
+            0,
+            36,
+            54
+          ],
+          "bounds": [
+            3,
+            13,
+            34,
+            54
+          ],
+          "pivot": [
+            18,
+            53
+          ]
+        },
+        {
+          "state": "out",
+          "index": 1,
+          "cell": [
+            3,
+            0
+          ],
+          "rect": [
+            108,
+            0,
+            36,
+            54
+          ],
+          "bounds": [
+            3,
+            1,
+            34,
+            54
+          ],
+          "pivot": [
+            18,
+            53
+          ]
+        },
+        {
+          "state": "crumble",
+          "index": 0,
+          "cell": [
+            4,
+            0
+          ],
+          "rect": [
+            144,
+            0,
+            36,
+            54
+          ],
+          "bounds": [
+            3,
+            25,
+            36,
+            54
+          ],
+          "pivot": [
+            18,
+            53
+          ]
+        },
+        {
+          "state": "crumble",
+          "index": 1,
+          "cell": [
+            5,
+            0
+          ],
+          "rect": [
+            180,
+            0,
+            36,
+            54
+          ],
+          "bounds": [
+            3,
+            29,
+            36,
+            54
+          ],
+          "pivot": [
+            18,
+            53
+          ]
+        }
+      ]
+    },
+    "green-skull": {
+      "file": "green-skull.png",
+      "cell_size": [
+        24,
+        24
+      ],
+      "columns": 6,
+      "rows": 1,
+      "pivot": [
+        12,
+        12
+      ],
+      "repeat": null,
+      "frames": [
+        {
+          "state": "fly",
+          "index": 0,
+          "cell": [
+            0,
+            0
+          ],
+          "rect": [
+            0,
+            0,
+            24,
+            24
+          ],
+          "bounds": [
+            2,
+            1,
+            23,
+            23
+          ],
+          "pivot": [
+            12,
+            12
+          ]
+        },
+        {
+          "state": "fly",
+          "index": 1,
+          "cell": [
+            1,
+            0
+          ],
+          "rect": [
+            24,
+            0,
+            24,
+            24
+          ],
+          "bounds": [
+            2,
+            1,
+            23,
+            23
+          ],
+          "pivot": [
+            12,
+            12
+          ]
+        },
+        {
+          "state": "fly",
+          "index": 2,
+          "cell": [
+            2,
+            0
+          ],
+          "rect": [
+            48,
+            0,
+            24,
+            24
+          ],
+          "bounds": [
+            2,
+            1,
+            23,
+            23
+          ],
+          "pivot": [
+            12,
+            12
+          ]
+        },
+        {
+          "state": "burst",
+          "index": 0,
+          "cell": [
+            3,
+            0
+          ],
+          "rect": [
+            72,
+            0,
+            24,
+            24
+          ],
+          "bounds": [
+            5,
+            5,
+            19,
+            20
+          ],
+          "pivot": [
+            12,
+            12
+          ]
+        },
+        {
+          "state": "burst",
+          "index": 1,
+          "cell": [
+            4,
+            0
+          ],
+          "rect": [
+            96,
+            0,
+            24,
+            24
+          ],
+          "bounds": [
+            1,
+            1,
+            23,
+            24
+          ],
+          "pivot": [
+            12,
+            12
+          ]
+        },
+        {
+          "state": "burst",
+          "index": 2,
+          "cell": [
+            5,
+            0
+          ],
+          "rect": [
+            120,
+            0,
+            24,
+            24
+          ],
+          "bounds": [
+            0,
+            0,
+            24,
+            24
+          ],
+          "pivot": [
+            12,
+            12
+          ]
+        }
+      ]
+    },
+    "digging-mound": {
+      "file": "digging-mound.png",
+      "cell_size": [
+        36,
+        36
+      ],
+      "columns": 4,
+      "rows": 1,
+      "pivot": [
+        18,
+        31
+      ],
+      "repeat": null,
+      "frames": [
+        {
+          "state": "dig",
+          "index": 0,
+          "cell": [
+            0,
+            0
+          ],
+          "rect": [
+            0,
+            0,
+            36,
+            36
+          ],
+          "bounds": [
+            3,
+            18,
+            34,
+            34
+          ],
+          "pivot": [
+            18,
+            31
+          ]
+        },
+        {
+          "state": "dig",
+          "index": 1,
+          "cell": [
+            1,
+            0
+          ],
+          "rect": [
+            36,
+            0,
+            36,
+            36
+          ],
+          "bounds": [
+            3,
+            19,
+            34,
+            35
+          ],
+          "pivot": [
+            18,
+            31
+          ]
+        },
+        {
+          "state": "dig",
+          "index": 2,
+          "cell": [
+            2,
+            0
+          ],
+          "rect": [
+            72,
+            0,
+            36,
+            36
+          ],
+          "bounds": [
+            3,
+            17,
+            34,
+            34
+          ],
+          "pivot": [
+            18,
+            31
+          ]
+        },
+        {
+          "state": "dig",
+          "index": 3,
+          "cell": [
+            3,
+            0
+          ],
+          "rect": [
+            108,
+            0,
+            36,
+            36
+          ],
+          "bounds": [
+            3,
+            15,
+            34,
+            36
+          ],
+          "pivot": [
+            18,
+            31
+          ]
+        }
+      ]
+    },
+    "digging-burst": {
+      "file": "digging-burst.png",
+      "cell_size": [
+        72,
+        72
+      ],
+      "columns": 3,
+      "rows": 1,
+      "pivot": [
+        36,
+        36
+      ],
+      "repeat": null,
+      "frames": [
+        {
+          "state": "burst",
+          "index": 0,
+          "cell": [
+            0,
+            0
+          ],
+          "rect": [
+            0,
+            0,
+            72,
+            72
+          ],
+          "bounds": [
+            17,
+            24,
+            55,
+            49
+          ],
+          "pivot": [
+            36,
+            36
+          ]
+        },
+        {
+          "state": "burst",
+          "index": 1,
+          "cell": [
+            1,
+            0
+          ],
+          "rect": [
+            72,
+            0,
+            72,
+            72
+          ],
+          "bounds": [
+            12,
+            22,
+            61,
+            52
+          ],
+          "pivot": [
+            36,
+            36
+          ]
+        },
+        {
+          "state": "burst",
+          "index": 2,
+          "cell": [
+            2,
+            0
+          ],
+          "rect": [
+            144,
+            0,
+            72,
+            72
+          ],
+          "bounds": [
+            11,
+            13,
+            57,
+            45
+          ],
+          "pivot": [
+            36,
+            36
+          ]
+        }
+      ]
+    },
+    "dust-ring": {
+      "file": "dust-ring.png",
+      "cell_size": [
+        72,
+        72
+      ],
+      "columns": 4,
+      "rows": 1,
+      "pivot": [
+        36,
+        36
+      ],
+      "repeat": null,
+      "frames": [
+        {
+          "state": "expand",
+          "index": 0,
+          "cell": [
+            0,
+            0
+          ],
+          "rect": [
+            0,
+            0,
+            72,
+            72
+          ],
+          "bounds": [
+            23,
+            27,
+            49,
+            44
+          ],
+          "pivot": [
+            36,
+            36
+          ]
+        },
+        {
+          "state": "expand",
+          "index": 1,
+          "cell": [
+            1,
+            0
+          ],
+          "rect": [
+            72,
+            0,
+            72,
+            72
+          ],
+          "bounds": [
+            16,
+            22,
+            56,
+            49
+          ],
+          "pivot": [
+            36,
+            36
+          ]
+        },
+        {
+          "state": "expand",
+          "index": 2,
+          "cell": [
+            2,
+            0
+          ],
+          "rect": [
+            144,
+            0,
+            72,
+            72
+          ],
+          "bounds": [
+            9,
+            18,
+            63,
+            54
+          ],
+          "pivot": [
+            36,
+            36
+          ]
+        },
+        {
+          "state": "expand",
+          "index": 3,
+          "cell": [
+            3,
+            0
+          ],
+          "rect": [
+            216,
+            0,
+            72,
+            72
+          ],
+          "bounds": [
+            3,
+            14,
+            69,
+            58
+          ],
+          "pivot": [
+            36,
+            36
+          ]
+        }
+      ]
+    }
+  }
+}
