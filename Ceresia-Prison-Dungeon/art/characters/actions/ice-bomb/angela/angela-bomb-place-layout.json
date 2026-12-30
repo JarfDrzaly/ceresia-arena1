@@ -1,0 +1,188 @@
+{
+  "image": "angela-bomb-place.png",
+  "cell_px": [
+    96,
+    96
+  ],
+  "size_px": [
+    288,
+    288
+  ],
+  "pivot_xy": [
+    48,
+    78
+  ],
+  "hero_scale": 0.6666666666666666,
+  "frames_per_row": 3,
+  "row_order": [
+    "S",
+    "E",
+    "N"
+  ],
+  "sampling": "nearest",
+  "rows": [
+    {
+      "row": 0,
+      "action": "set_down_bomb",
+      "facing": "S",
+      "loop": false,
+      "frames": [
+        {
+          "column": 0,
+          "phase": "lower from hands",
+          "duration_ms": 85,
+          "prop_anchor_xy": [
+            48,
+            51
+          ],
+          "spawn_floor_at_end_of_frame": false,
+          "bounds_xywh": [
+            33,
+            22,
+            36,
+            56
+          ]
+        },
+        {
+          "column": 1,
+          "phase": "plant at floor",
+          "duration_ms": 100,
+          "prop_anchor_xy": [
+            48,
+            70
+          ],
+          "spawn_floor_at_end_of_frame": true,
+          "bounds_xywh": [
+            33,
+            26,
+            37,
+            52
+          ]
+        },
+        {
+          "column": 2,
+          "phase": "recover",
+          "duration_ms": 100,
+          "prop_anchor_xy": null,
+          "spawn_floor_at_end_of_frame": false,
+          "bounds_xywh": [
+            30,
+            21,
+            35,
+            57
+          ]
+        }
+      ]
+    },
+    {
+      "row": 1,
+      "action": "set_down_bomb",
+      "facing": "E",
+      "loop": false,
+      "frames": [
+        {
+          "column": 0,
+          "phase": "lower from hands",
+          "duration_ms": 85,
+          "prop_anchor_xy": [
+            58,
+            51
+          ],
+          "spawn_floor_at_end_of_frame": false,
+          "bounds_xywh": [
+            31,
+            21,
+            38,
+            57
+          ]
+        },
+        {
+          "column": 1,
+          "phase": "plant at floor",
+          "duration_ms": 100,
+          "prop_anchor_xy": [
+            58,
+            70
+          ],
+          "spawn_floor_at_end_of_frame": true,
+          "bounds_xywh": [
+            34,
+            29,
+            38,
+            49
+          ]
+        },
+        {
+          "column": 2,
+          "phase": "recover",
+          "duration_ms": 100,
+          "prop_anchor_xy": null,
+          "spawn_floor_at_end_of_frame": false,
+          "bounds_xywh": [
+            26,
+            21,
+            34,
+            57
+          ]
+        }
+      ]
+    },
+    {
+      "row": 2,
+      "action": "set_down_bomb",
+      "facing": "N",
+      "loop": false,
+      "frames": [
+        {
+          "column": 0,
+          "phase": "lower from hands",
+          "duration_ms": 85,
+          "prop_anchor_xy": [
+            48,
+            51
+          ],
+          "spawn_floor_at_end_of_frame": false,
+          "bounds_xywh": [
+            27,
+            21,
+            41,
+            57
+          ]
+        },
+        {
+          "column": 1,
+          "phase": "plant at floor",
+          "duration_ms": 100,
+          "prop_anchor_xy": [
+            48,
+            70
+          ],
+          "spawn_floor_at_end_of_frame": true,
+          "bounds_xywh": [
+            26,
+            27,
+            38,
+            51
+          ]
+        },
+        {
+          "column": 2,
+          "phase": "recover",
+          "duration_ms": 100,
+          "prop_anchor_xy": null,
+          "spawn_floor_at_end_of_frame": false,
+          "bounds_xywh": [
+            33,
+            21,
+            30,
+            57
+          ]
+        }
+      ]
+    }
+  ],
+  "mirror_for_W": true,
+  "diagonals": "Use nearest cardinal; SE/NE may use E and SW/NW may use mirrored E",
+  "prop_anchor": "Bottom of separately drawn optional visual bomb while in hand; null means no attached prop. Mirror x as 96-x for W. The bomb itself comes from existing gameplay state, not from this sprite sequence. No prop baked.",
+  "source": "Exact source Angela-carry.png, set_down rows S/E/N and columns 1,2,3, branch commit 9d65f684ece6a4a83b60d88bd465cd00c6a23a84, on claude/project-thread-s6ofzb."
+}

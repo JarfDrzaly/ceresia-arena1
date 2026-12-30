@@ -8,7 +8,15 @@ New this time: **[Stolzar's Labyrinth](Ceresia-Labyrinth/)**, the final dungeon,
 
 [LABYRINTH_NOTES.md](Ceresia-Labyrinth/LABYRINTH_NOTES.md) and [SECRET_MANOR_NOTES.md](Ceresia-Secret-Manor/SECRET_MANOR_NOTES.md) explain the rooms, the bosses and the "Start at" slider (View / F1).
 
-## Next for ChatGPT
+## ChatGPT follow-up — December 30, 2026
+
+The [Prison Dungeon 1](Ceresia-Prison-Dungeon/) is a new independent copy of the Labyrinth build with both visits from the December 27 Draft 7 maps (16 distinct room instances, Start at 146–161). Launch **Play Prison Dungeon.bat**. See [PRISON_DUNGEON_NOTES.md](Ceresia-Prison-Dungeon/PRISON_DUNGEON_NOTES.md) for routes, equipment recovery, music, signs and testing. The old Labyrinth launcher and Secret Manor folder are preserved separately.
+
+- Prison: stealth and gear recovery, both Amethyst encounters, guard dogs and guards, Latchline route, ring and lever puzzles, optional amulets. Original approved music loop, Amethyst and guard sprites. Placeholder stage art and a test-only story bridge remain.
+- Labyrinth and Prison copies share new Stolzar ghost/physical action sprites, articulated upper-half wyvern, Stone Golem S/N strides, Stone Colossus E/N movement, Coil Knight and Volt Hare S/N movement. Existing game rules and attack geometry are unchanged.
+- Godot 4.8: prison mechanics **140/140** and continuous route **27/27** on the prison implementation, plus targeted cleanup suites: Windom 33/33, Nature 11/11, Stolzar gameplay 22/22 and visual selection 31/31, wyvern 2/2. The route test isolates stealth AI and replenishes HP in combat; survival balance, physical controller feel and the Windows launcher still need Jared's hands-on playtest.
+
+## Original Claude handoff (completed in this branch)
 
 ### 1. The Prison Dungeon
 Build it in a copy of **Ceresia-Labyrinth**, in a new folder. Jared has the room layouts. These points keep the later merge with the manor small:
@@ -32,6 +40,7 @@ Jared tested and approved the other builds. The beach demo's look is still the v
 
 | Build | What it is | Start it with |
 |---|---|---|
+| **[Prison Dungeon 1](Ceresia-Prison-Dungeon/)** | Newest separate playtest: both prison visits and animation cleanup | `Play Prison Dungeon.bat` |
 | **[Stolzar's Labyrinth 1](Ceresia-Labyrinth/)** | **Newest, work from this one.** The final dungeon, plus every earlier dungeon | `Play Labyrinth.bat` |
 | **[Secret Manor 1.1](Ceresia-Secret-Manor/)** | **Newest.** The secret dungeon, plus every earlier dungeon | `Play Secret Manor.bat` |
 | [Bandit Hideout 3.1](Ceresia-Bandit-Hideout/) | Older. The Bandit Hideout, plus the roads and all three dungeons | `Play Bandit Hideout.bat` |

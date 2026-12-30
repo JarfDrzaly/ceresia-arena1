@@ -1,0 +1,157 @@
+{
+  "source_commit": "1213536e934b6c6bc4b275696bfa05440ad56b0e",
+  "design": "Original approved PR34 deep cobalt and purple wyvern / gold edging / magenta gems; no lower half. Existing head preserved unchanged.",
+  "scale": 0.667,
+  "native_body_height_legacy": 324,
+  "native_neck_base_legacy": [
+    512,
+    282
+  ],
+  "parts": {
+    "wing-l": {
+      "file": "wing-l.png",
+      "size": [
+        430,
+        445
+      ],
+      "pivot": [
+        400,
+        229
+      ],
+      "bounds": [
+        0,
+        0,
+        430,
+        445
+      ],
+      "sha256": "2c45235a6547c50006759dd28452bfaa90a310d58388777c301cea7efb4c2d2f"
+    },
+    "wing-r": {
+      "file": "wing-r.png",
+      "size": [
+        380,
+        429
+      ],
+      "pivot": [
+        24,
+        197
+      ],
+      "bounds": [
+        0,
+        0,
+        380,
+        427
+      ],
+      "sha256": "826cc715790f97d9c29b52d793fe1c4912010e858f02f7a7719b6330cb18e91c"
+    },
+    "chest": {
+      "file": "chest.png",
+      "size": [
+        290,
+        169
+      ],
+      "pivot": [
+        145,
+        70
+      ],
+      "bounds": [
+        0,
+        0,
+        290,
+        169
+      ],
+      "sha256": "52b0c0884bc9f7612e399939fa554a020249214db423a04c23cc58bfd2985547"
+    },
+    "neck-link": {
+      "file": "neck-link.png",
+      "size": [
+        84,
+        59
+      ],
+      "pivot": [
+        42,
+        29
+      ],
+      "bounds": [
+        0,
+        0,
+        84,
+        59
+      ],
+      "sha256": "b288eb3d23a9073e9c6524d48fe79f0365e9def17804c5b92a06a7f8fa770fb1"
+    },
+    "arm-link": {
+      "file": "arm-link.png",
+      "size": [
+        52,
+        80
+      ],
+      "pivot": [
+        26,
+        40
+      ],
+      "bounds": [
+        0,
+        0,
+        52,
+        80
+      ],
+      "sha256": "daa89f8f665bebd030382601d0c28573a913e33c6738cf1203378d610af35915"
+    },
+    "claw": {
+      "file": "claw.png",
+      "size": [
+        144,
+        81
+      ],
+      "pivot": [
+        6,
+        45
+      ],
+      "bounds": [
+        0,
+        0,
+        144,
+        80
+      ],
+      "sha256": "1df196fab355a0067ad52ca480ae4218b2de64f383ad1ac2a3dbbebc343df03b"
+    },
+    "head": {
+      "file": "head.png",
+      "size": [
+        309,
+        181
+      ],
+      "pivot": [
+        205,
+        160
+      ],
+      "bounds": [
+        8,
+        2,
+        303,
+        174
+      ],
+      "sha256": "21800d542e98775686b8a21b8e14fd1f7cf6d1e3b689b9df932a6fa4086d4399"
+    }
+  },
+  "anchors": {
+    "coordinate_system": "Original neck_base() world position; other body offsets in native source pixels before global 0.667 scaling",
+    "wing_l": [
+      -126,
+      -36
+    ],
+    "wing_r": [
+      110,
+      -36
+    ],
+    "chest": [
+      0,
+      0
+    ],
+    "head": "Existing world hit target; JAW(205,160), original scale, mirror and lean",
+    "neck_link": "Repeat and rotate along original quadratic bow path. Preserve thickness envelope.",
+    "arm_link": "Overlay original claw-hazard arm path; wrist at mid + (-27 * turn, -4).",
+    "claw": "Attach left wrist, mirror with original hazard turn. Draw rect (-12,-33,96,60) relative to wrist."
+  }
+}

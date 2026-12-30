@@ -1,0 +1,862 @@
+{
+  "style": "Ceresia original 1995\u20132001 anime JRPG pixel art",
+  "native_tile": [
+    36,
+    36
+  ],
+  "game_draw_scale": 0.6666666666666666,
+  "sampling": "nearest",
+  "alpha": "binary RGBA, no floor shadows, no gutters",
+  "objects": {
+    "ice-crystal": {
+      "sheet": [
+        256,
+        64
+      ],
+      "cell": [
+        64,
+        64
+      ],
+      "columns": 4,
+      "rows": 1,
+      "pivot": [
+        32,
+        60
+      ],
+      "pivot_type": "base",
+      "frame_count": 4,
+      "frames": [
+        {
+          "row": 0,
+          "col": 0,
+          "name": "shimmer_0",
+          "visible_bounds": [
+            14,
+            6,
+            50,
+            60
+          ],
+          "visible_size": [
+            36,
+            54
+          ]
+        },
+        {
+          "row": 0,
+          "col": 1,
+          "name": "shimmer_1",
+          "visible_bounds": [
+            14,
+            6,
+            50,
+            60
+          ],
+          "visible_size": [
+            36,
+            54
+          ]
+        },
+        {
+          "row": 0,
+          "col": 2,
+          "name": "shimmer_2",
+          "visible_bounds": [
+            14,
+            6,
+            50,
+            60
+          ],
+          "visible_size": [
+            36,
+            54
+          ]
+        },
+        {
+          "row": 0,
+          "col": 3,
+          "name": "shimmer_3",
+          "visible_bounds": [
+            14,
+            6,
+            50,
+            60
+          ],
+          "visible_size": [
+            36,
+            54
+          ]
+        }
+      ]
+    },
+    "heart-amulet": {
+      "sheet": [
+        32,
+        32
+      ],
+      "cell": [
+        32,
+        32
+      ],
+      "columns": 1,
+      "rows": 1,
+      "pivot": [
+        16,
+        16
+      ],
+      "pivot_type": "center",
+      "frame_count": 1,
+      "frames": [
+        {
+          "row": 0,
+          "col": 0,
+          "name": "pickup",
+          "visible_bounds": [
+            6,
+            4,
+            26,
+            28
+          ],
+          "visible_size": [
+            20,
+            24
+          ]
+        }
+      ]
+    },
+    "magic-amulet": {
+      "sheet": [
+        32,
+        32
+      ],
+      "cell": [
+        32,
+        32
+      ],
+      "columns": 1,
+      "rows": 1,
+      "pivot": [
+        16,
+        16
+      ],
+      "pivot_type": "center",
+      "frame_count": 1,
+      "frames": [
+        {
+          "row": 0,
+          "col": 0,
+          "name": "pickup",
+          "visible_bounds": [
+            10,
+            4,
+            23,
+            28
+          ],
+          "visible_size": [
+            13,
+            24
+          ]
+        }
+      ]
+    },
+    "sliding-ice-block": {
+      "sheet": [
+        48,
+        48
+      ],
+      "cell": [
+        48,
+        48
+      ],
+      "columns": 1,
+      "rows": 1,
+      "pivot": [
+        24,
+        44
+      ],
+      "pivot_type": "base",
+      "frame_count": 1,
+      "frames": [
+        {
+          "row": 0,
+          "col": 0,
+          "name": "whole",
+          "visible_bounds": [
+            6,
+            8,
+            42,
+            44
+          ],
+          "visible_size": [
+            36,
+            36
+          ]
+        }
+      ]
+    },
+    "ice-floe": {
+      "sheet": [
+        96,
+        72
+      ],
+      "cell": [
+        96,
+        72
+      ],
+      "columns": 1,
+      "rows": 1,
+      "pivot": [
+        48,
+        36
+      ],
+      "pivot_type": "center",
+      "frame_count": 1,
+      "frames": [
+        {
+          "row": 0,
+          "col": 0,
+          "name": "whole",
+          "visible_bounds": [
+            12,
+            9,
+            84,
+            63
+          ],
+          "visible_size": [
+            72,
+            54
+          ]
+        }
+      ]
+    },
+    "low-brazier": {
+      "sheet": [
+        320,
+        64
+      ],
+      "cell": [
+        64,
+        64
+      ],
+      "columns": 5,
+      "rows": 1,
+      "pivot": [
+        32,
+        60
+      ],
+      "pivot_type": "base",
+      "frame_count": 5,
+      "frames": [
+        {
+          "row": 0,
+          "col": 0,
+          "name": "unlit",
+          "visible_bounds": [
+            14,
+            32,
+            50,
+            60
+          ],
+          "visible_size": [
+            36,
+            28
+          ]
+        },
+        {
+          "row": 0,
+          "col": 1,
+          "name": "lit_0",
+          "visible_bounds": [
+            14,
+            27,
+            50,
+            60
+          ],
+          "visible_size": [
+            36,
+            33
+          ]
+        },
+        {
+          "row": 0,
+          "col": 2,
+          "name": "lit_1",
+          "visible_bounds": [
+            14,
+            24,
+            50,
+            60
+          ],
+          "visible_size": [
+            36,
+            36
+          ]
+        },
+        {
+          "row": 0,
+          "col": 3,
+          "name": "lit_2",
+          "visible_bounds": [
+            14,
+            21,
+            50,
+            60
+          ],
+          "visible_size": [
+            36,
+            39
+          ]
+        },
+        {
+          "row": 0,
+          "col": 4,
+          "name": "lit_3",
+          "visible_bounds": [
+            14,
+            21,
+            50,
+            60
+          ],
+          "visible_size": [
+            36,
+            39
+          ]
+        }
+      ]
+    },
+    "flame-arrow": {
+      "sheet": [
+        96,
+        32
+      ],
+      "cell": [
+        48,
+        32
+      ],
+      "columns": 2,
+      "rows": 1,
+      "pivot": [
+        24,
+        16
+      ],
+      "pivot_type": "center",
+      "frame_count": 2,
+      "frames": [
+        {
+          "row": 0,
+          "col": 0,
+          "name": "fly_0",
+          "visible_bounds": [
+            6,
+            11,
+            42,
+            21
+          ],
+          "visible_size": [
+            36,
+            10
+          ]
+        },
+        {
+          "row": 0,
+          "col": 1,
+          "name": "fly_1",
+          "visible_bounds": [
+            7,
+            12,
+            41,
+            21
+          ],
+          "visible_size": [
+            34,
+            9
+          ]
+        }
+      ]
+    },
+    "flame-arrow-stand": {
+      "sheet": [
+        64,
+        64
+      ],
+      "cell": [
+        64,
+        64
+      ],
+      "columns": 1,
+      "rows": 1,
+      "pivot": [
+        32,
+        60
+      ],
+      "pivot_type": "base",
+      "frame_count": 1,
+      "frames": [
+        {
+          "row": 0,
+          "col": 0,
+          "name": "three_arrows",
+          "visible_bounds": [
+            14,
+            25,
+            50,
+            60
+          ],
+          "visible_size": [
+            36,
+            35
+          ]
+        }
+      ]
+    },
+    "entrance-ice-wall": {
+      "sheet": [
+        480,
+        64
+      ],
+      "cell": [
+        96,
+        64
+      ],
+      "columns": 5,
+      "rows": 1,
+      "pivot": [
+        48,
+        60
+      ],
+      "pivot_type": "base",
+      "frame_count": 5,
+      "frames": [
+        {
+          "row": 0,
+          "col": 0,
+          "name": "whole",
+          "visible_bounds": [
+            12,
+            18,
+            84,
+            60
+          ],
+          "visible_size": [
+            72,
+            42
+          ]
+        },
+        {
+          "row": 0,
+          "col": 1,
+          "name": "melt_0",
+          "visible_bounds": [
+            15,
+            20,
+            82,
+            60
+          ],
+          "visible_size": [
+            67,
+            40
+          ]
+        },
+        {
+          "row": 0,
+          "col": 2,
+          "name": "melt_1",
+          "visible_bounds": [
+            13,
+            29,
+            83,
+            60
+          ],
+          "visible_size": [
+            70,
+            31
+          ]
+        },
+        {
+          "row": 0,
+          "col": 3,
+          "name": "melt_2",
+          "visible_bounds": [
+            15,
+            42,
+            82,
+            60
+          ],
+          "visible_size": [
+            67,
+            18
+          ]
+        },
+        {
+          "row": 0,
+          "col": 4,
+          "name": "melt_3",
+          "visible_bounds": [
+            17,
+            46,
+            79,
+            60
+          ],
+          "visible_size": [
+            62,
+            14
+          ]
+        }
+      ]
+    },
+    "clear-ice-block": {
+      "sheet": [
+        240,
+        48
+      ],
+      "cell": [
+        48,
+        48
+      ],
+      "columns": 5,
+      "rows": 1,
+      "pivot": [
+        24,
+        44
+      ],
+      "pivot_type": "base",
+      "frame_count": 5,
+      "frames": [
+        {
+          "row": 0,
+          "col": 0,
+          "name": "whole",
+          "visible_bounds": [
+            6,
+            8,
+            42,
+            44
+          ],
+          "visible_size": [
+            36,
+            36
+          ]
+        },
+        {
+          "row": 0,
+          "col": 1,
+          "name": "melt_0",
+          "visible_bounds": [
+            4,
+            13,
+            44,
+            44
+          ],
+          "visible_size": [
+            40,
+            31
+          ]
+        },
+        {
+          "row": 0,
+          "col": 2,
+          "name": "melt_1",
+          "visible_bounds": [
+            2,
+            20,
+            46,
+            44
+          ],
+          "visible_size": [
+            44,
+            24
+          ]
+        },
+        {
+          "row": 0,
+          "col": 3,
+          "name": "melt_2",
+          "visible_bounds": [
+            1,
+            26,
+            47,
+            44
+          ],
+          "visible_size": [
+            46,
+            18
+          ]
+        },
+        {
+          "row": 0,
+          "col": 4,
+          "name": "melt_3",
+          "visible_bounds": [
+            3,
+            31,
+            46,
+            44
+          ],
+          "visible_size": [
+            43,
+            13
+          ]
+        }
+      ]
+    },
+    "ice-bridge": {
+      "sheet": [
+        240,
+        48
+      ],
+      "cell": [
+        48,
+        48
+      ],
+      "columns": 5,
+      "rows": 1,
+      "pivot": [
+        24,
+        44
+      ],
+      "pivot_type": "base",
+      "frame_count": 5,
+      "frames": [
+        {
+          "row": 0,
+          "col": 0,
+          "name": "whole",
+          "visible_bounds": [
+            6,
+            8,
+            42,
+            44
+          ],
+          "visible_size": [
+            36,
+            36
+          ]
+        },
+        {
+          "row": 0,
+          "col": 1,
+          "name": "melt_0",
+          "visible_bounds": [
+            6,
+            9,
+            42,
+            44
+          ],
+          "visible_size": [
+            36,
+            35
+          ]
+        },
+        {
+          "row": 0,
+          "col": 2,
+          "name": "melt_1",
+          "visible_bounds": [
+            4,
+            16,
+            45,
+            44
+          ],
+          "visible_size": [
+            41,
+            28
+          ]
+        },
+        {
+          "row": 0,
+          "col": 3,
+          "name": "melt_2",
+          "visible_bounds": [
+            4,
+            23,
+            44,
+            44
+          ],
+          "visible_size": [
+            40,
+            21
+          ]
+        },
+        {
+          "row": 0,
+          "col": 4,
+          "name": "melt_3",
+          "visible_bounds": [
+            6,
+            30,
+            42,
+            44
+          ],
+          "visible_size": [
+            36,
+            14
+          ]
+        }
+      ]
+    },
+    "icicle": {
+      "sheet": [
+        192,
+        32
+      ],
+      "cell": [
+        48,
+        32
+      ],
+      "columns": 4,
+      "rows": 1,
+      "pivot": [
+        24,
+        16
+      ],
+      "pivot_type": "center",
+      "frame_count": 4,
+      "frames": [
+        {
+          "row": 0,
+          "col": 0,
+          "name": "flying",
+          "visible_bounds": [
+            9,
+            10,
+            39,
+            22
+          ],
+          "visible_size": [
+            30,
+            12
+          ]
+        },
+        {
+          "row": 0,
+          "col": 1,
+          "name": "break_0",
+          "visible_bounds": [
+            9,
+            11,
+            39,
+            22
+          ],
+          "visible_size": [
+            30,
+            11
+          ]
+        },
+        {
+          "row": 0,
+          "col": 2,
+          "name": "break_1",
+          "visible_bounds": [
+            10,
+            9,
+            38,
+            24
+          ],
+          "visible_size": [
+            28,
+            15
+          ]
+        },
+        {
+          "row": 0,
+          "col": 3,
+          "name": "break_2",
+          "visible_bounds": [
+            16,
+            12,
+            33,
+            21
+          ],
+          "visible_size": [
+            17,
+            9
+          ]
+        }
+      ]
+    },
+    "ice-door": {
+      "sheet": [
+        128,
+        64
+      ],
+      "cell": [
+        64,
+        64
+      ],
+      "columns": 2,
+      "rows": 1,
+      "pivot": [
+        32,
+        60
+      ],
+      "pivot_type": "base",
+      "frame_count": 2,
+      "frames": [
+        {
+          "row": 0,
+          "col": 0,
+          "name": "shut",
+          "visible_bounds": [
+            14,
+            25,
+            50,
+            60
+          ],
+          "visible_size": [
+            36,
+            35
+          ]
+        },
+        {
+          "row": 0,
+          "col": 1,
+          "name": "open",
+          "visible_bounds": [
+            14,
+            25,
+            50,
+            60
+          ],
+          "visible_size": [
+            36,
+            35
+          ]
+        }
+      ]
+    },
+    "ice-boss-door": {
+      "sheet": [
+        96,
+        96
+      ],
+      "cell": [
+        96,
+        96
+      ],
+      "columns": 1,
+      "rows": 1,
+      "pivot": [
+        48,
+        92
+      ],
+      "pivot_type": "base",
+      "frame_count": 1,
+      "frames": [
+        {
+          "row": 0,
+          "col": 0,
+          "name": "shut",
+          "visible_bounds": [
+            12,
+            23,
+            84,
+            92
+          ],
+          "visible_size": [
+            72,
+            69
+          ]
+        }
+      ]
+    }
+  }
+}

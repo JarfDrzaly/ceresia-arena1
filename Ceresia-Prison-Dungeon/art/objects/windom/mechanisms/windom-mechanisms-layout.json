@@ -1,0 +1,808 @@
+{
+  "style": "Original Ceresia 1995\u20132001 JRPG",
+  "status": "art-only, prospective map-approved Windom dungeon mechanisms",
+  "native_floor_tile": [
+    36,
+    36
+  ],
+  "game_draw_scale": 0.6666666666666666,
+  "sampling": "nearest",
+  "alpha": "binary RGBA, no scene shadows",
+  "objects": {
+    "safe-pad": {
+      "sheet": [
+        72,
+        72
+      ],
+      "cell": [
+        72,
+        72
+      ],
+      "columns": 1,
+      "rows": 1,
+      "gutter": 0,
+      "pivot": [
+        36,
+        36
+      ],
+      "pivot_type": "tile",
+      "frame_count": 1,
+      "frames": [
+        {
+          "row": 0,
+          "col": 0,
+          "state": "calm",
+          "visible_bounds": [
+            0,
+            0,
+            72,
+            72
+          ],
+          "visible_size": [
+            72,
+            72
+          ]
+        }
+      ]
+    },
+    "storm-floor": {
+      "sheet": [
+        216,
+        36
+      ],
+      "cell": [
+        36,
+        36
+      ],
+      "columns": 6,
+      "rows": 1,
+      "gutter": 0,
+      "pivot": [
+        18,
+        18
+      ],
+      "pivot_type": "tile",
+      "frame_count": 6,
+      "frames": [
+        {
+          "row": 0,
+          "col": 0,
+          "state": "calm",
+          "visible_bounds": [
+            0,
+            0,
+            36,
+            36
+          ],
+          "visible_size": [
+            36,
+            36
+          ]
+        },
+        {
+          "row": 0,
+          "col": 1,
+          "state": "hum_0",
+          "visible_bounds": [
+            0,
+            0,
+            36,
+            36
+          ],
+          "visible_size": [
+            36,
+            36
+          ]
+        },
+        {
+          "row": 0,
+          "col": 2,
+          "state": "hum_1",
+          "visible_bounds": [
+            0,
+            0,
+            36,
+            36
+          ],
+          "visible_size": [
+            36,
+            36
+          ]
+        },
+        {
+          "row": 0,
+          "col": 3,
+          "state": "hum_2",
+          "visible_bounds": [
+            0,
+            0,
+            36,
+            36
+          ],
+          "visible_size": [
+            36,
+            36
+          ]
+        },
+        {
+          "row": 0,
+          "col": 4,
+          "state": "struck_0",
+          "visible_bounds": [
+            0,
+            0,
+            36,
+            36
+          ],
+          "visible_size": [
+            36,
+            36
+          ]
+        },
+        {
+          "row": 0,
+          "col": 5,
+          "state": "struck_1",
+          "visible_bounds": [
+            0,
+            0,
+            36,
+            36
+          ],
+          "visible_size": [
+            36,
+            36
+          ]
+        }
+      ]
+    },
+    "live-floor": {
+      "sheet": [
+        180,
+        36
+      ],
+      "cell": [
+        36,
+        36
+      ],
+      "columns": 5,
+      "rows": 1,
+      "gutter": 0,
+      "pivot": [
+        18,
+        18
+      ],
+      "pivot_type": "tile",
+      "frame_count": 5,
+      "frames": [
+        {
+          "row": 0,
+          "col": 0,
+          "state": "live_0",
+          "visible_bounds": [
+            0,
+            0,
+            36,
+            36
+          ],
+          "visible_size": [
+            36,
+            36
+          ]
+        },
+        {
+          "row": 0,
+          "col": 1,
+          "state": "live_1",
+          "visible_bounds": [
+            0,
+            0,
+            36,
+            36
+          ],
+          "visible_size": [
+            36,
+            36
+          ]
+        },
+        {
+          "row": 0,
+          "col": 2,
+          "state": "live_2",
+          "visible_bounds": [
+            0,
+            0,
+            36,
+            36
+          ],
+          "visible_size": [
+            36,
+            36
+          ]
+        },
+        {
+          "row": 0,
+          "col": 3,
+          "state": "live_3",
+          "visible_bounds": [
+            0,
+            0,
+            36,
+            36
+          ],
+          "visible_size": [
+            36,
+            36
+          ]
+        },
+        {
+          "row": 0,
+          "col": 4,
+          "state": "frozen",
+          "visible_bounds": [
+            0,
+            0,
+            36,
+            36
+          ],
+          "visible_size": [
+            36,
+            36
+          ]
+        }
+      ]
+    },
+    "lightning-rod": {
+      "sheet": [
+        256,
+        84
+      ],
+      "cell": [
+        64,
+        84
+      ],
+      "columns": 4,
+      "rows": 1,
+      "gutter": 0,
+      "pivot": [
+        32,
+        80
+      ],
+      "pivot_type": "base",
+      "frame_count": 4,
+      "frames": [
+        {
+          "row": 0,
+          "col": 0,
+          "state": "plain",
+          "visible_bounds": [
+            18,
+            26,
+            46,
+            80
+          ],
+          "visible_size": [
+            28,
+            54
+          ]
+        },
+        {
+          "row": 0,
+          "col": 1,
+          "state": "strike_0",
+          "visible_bounds": [
+            18,
+            25,
+            47,
+            80
+          ],
+          "visible_size": [
+            29,
+            55
+          ]
+        },
+        {
+          "row": 0,
+          "col": 2,
+          "state": "strike_1",
+          "visible_bounds": [
+            13,
+            21,
+            51,
+            80
+          ],
+          "visible_size": [
+            38,
+            59
+          ]
+        },
+        {
+          "row": 0,
+          "col": 3,
+          "state": "strike_2",
+          "visible_bounds": [
+            10,
+            16,
+            55,
+            80
+          ],
+          "visible_size": [
+            45,
+            64
+          ]
+        }
+      ]
+    },
+    "lightning-rod-socket": {
+      "sheet": [
+        112,
+        88
+      ],
+      "cell": [
+        56,
+        88
+      ],
+      "columns": 2,
+      "rows": 1,
+      "gutter": 0,
+      "pivot": [
+        28,
+        84
+      ],
+      "pivot_type": "base",
+      "frame_count": 2,
+      "frames": [
+        {
+          "row": 0,
+          "col": 0,
+          "state": "empty",
+          "visible_bounds": [
+            11,
+            62,
+            46,
+            84
+          ],
+          "visible_size": [
+            35,
+            22
+          ]
+        },
+        {
+          "row": 0,
+          "col": 1,
+          "state": "filled",
+          "visible_bounds": [
+            10,
+            16,
+            46,
+            84
+          ],
+          "visible_size": [
+            36,
+            68
+          ]
+        }
+      ]
+    },
+    "frost-post": {
+      "sheet": [
+        192,
+        48
+      ],
+      "cell": [
+        48,
+        48
+      ],
+      "columns": 4,
+      "rows": 1,
+      "gutter": 0,
+      "pivot": [
+        24,
+        44
+      ],
+      "pivot_type": "base",
+      "frame_count": 4,
+      "frames": [
+        {
+          "row": 0,
+          "col": 0,
+          "state": "spark_0",
+          "visible_bounds": [
+            13,
+            13,
+            36,
+            44
+          ],
+          "visible_size": [
+            23,
+            31
+          ]
+        },
+        {
+          "row": 0,
+          "col": 1,
+          "state": "spark_1",
+          "visible_bounds": [
+            10,
+            15,
+            38,
+            44
+          ],
+          "visible_size": [
+            28,
+            29
+          ]
+        },
+        {
+          "row": 0,
+          "col": 2,
+          "state": "spark_2",
+          "visible_bounds": [
+            7,
+            8,
+            41,
+            44
+          ],
+          "visible_size": [
+            34,
+            36
+          ]
+        },
+        {
+          "row": 0,
+          "col": 3,
+          "state": "frozen",
+          "visible_bounds": [
+            9,
+            11,
+            39,
+            44
+          ],
+          "visible_size": [
+            30,
+            33
+          ]
+        }
+      ]
+    },
+    "power-cable-straight": {
+      "sheet": [
+        144,
+        36
+      ],
+      "cell": [
+        36,
+        36
+      ],
+      "columns": 4,
+      "rows": 1,
+      "gutter": 0,
+      "pivot": [
+        18,
+        18
+      ],
+      "pivot_type": "tile",
+      "frame_count": 4,
+      "frames": [
+        {
+          "row": 0,
+          "col": 0,
+          "state": "dark",
+          "visible_bounds": [
+            15,
+            0,
+            21,
+            36
+          ],
+          "visible_size": [
+            6,
+            36
+          ]
+        },
+        {
+          "row": 0,
+          "col": 1,
+          "state": "lit_0",
+          "visible_bounds": [
+            15,
+            0,
+            21,
+            36
+          ],
+          "visible_size": [
+            6,
+            36
+          ]
+        },
+        {
+          "row": 0,
+          "col": 2,
+          "state": "lit_1",
+          "visible_bounds": [
+            15,
+            0,
+            21,
+            36
+          ],
+          "visible_size": [
+            6,
+            36
+          ]
+        },
+        {
+          "row": 0,
+          "col": 3,
+          "state": "lit_2",
+          "visible_bounds": [
+            15,
+            0,
+            21,
+            36
+          ],
+          "visible_size": [
+            6,
+            36
+          ]
+        }
+      ]
+    },
+    "power-cable-corner": {
+      "sheet": [
+        144,
+        36
+      ],
+      "cell": [
+        36,
+        36
+      ],
+      "columns": 4,
+      "rows": 1,
+      "gutter": 0,
+      "pivot": [
+        18,
+        18
+      ],
+      "pivot_type": "tile",
+      "frame_count": 4,
+      "frames": [
+        {
+          "row": 0,
+          "col": 0,
+          "state": "dark",
+          "visible_bounds": [
+            15,
+            0,
+            36,
+            21
+          ],
+          "visible_size": [
+            21,
+            21
+          ]
+        },
+        {
+          "row": 0,
+          "col": 1,
+          "state": "lit_0",
+          "visible_bounds": [
+            15,
+            0,
+            36,
+            21
+          ],
+          "visible_size": [
+            21,
+            21
+          ]
+        },
+        {
+          "row": 0,
+          "col": 2,
+          "state": "lit_1",
+          "visible_bounds": [
+            15,
+            0,
+            36,
+            21
+          ],
+          "visible_size": [
+            21,
+            21
+          ]
+        },
+        {
+          "row": 0,
+          "col": 3,
+          "state": "lit_2",
+          "visible_bounds": [
+            15,
+            0,
+            36,
+            21
+          ],
+          "visible_size": [
+            21,
+            21
+          ]
+        }
+      ]
+    },
+    "lift": {
+      "sheet": [
+        432,
+        108
+      ],
+      "cell": [
+        108,
+        108
+      ],
+      "columns": 4,
+      "rows": 1,
+      "gutter": 0,
+      "pivot": [
+        54,
+        54
+      ],
+      "pivot_type": "tile",
+      "frame_count": 4,
+      "frames": [
+        {
+          "row": 0,
+          "col": 0,
+          "state": "dark",
+          "visible_bounds": [
+            0,
+            0,
+            108,
+            108
+          ],
+          "visible_size": [
+            108,
+            108
+          ]
+        },
+        {
+          "row": 0,
+          "col": 1,
+          "state": "run_0",
+          "visible_bounds": [
+            0,
+            0,
+            108,
+            108
+          ],
+          "visible_size": [
+            108,
+            108
+          ]
+        },
+        {
+          "row": 0,
+          "col": 2,
+          "state": "run_1",
+          "visible_bounds": [
+            0,
+            0,
+            108,
+            108
+          ],
+          "visible_size": [
+            108,
+            108
+          ]
+        },
+        {
+          "row": 0,
+          "col": 3,
+          "state": "run_2",
+          "visible_bounds": [
+            0,
+            0,
+            108,
+            108
+          ],
+          "visible_size": [
+            108,
+            108
+          ]
+        }
+      ]
+    },
+    "spark-arc": {
+      "sheet": [
+        220,
+        188
+      ],
+      "cell": [
+        44,
+        188
+      ],
+      "columns": 5,
+      "rows": 1,
+      "gutter": 0,
+      "pivot": [
+        22,
+        94
+      ],
+      "pivot_type": "center",
+      "frame_count": 5,
+      "frames": [
+        {
+          "row": 0,
+          "col": 0,
+          "state": "warn_0",
+          "visible_bounds": [
+            4,
+            4,
+            40,
+            184
+          ],
+          "visible_size": [
+            36,
+            180
+          ]
+        },
+        {
+          "row": 0,
+          "col": 1,
+          "state": "warn_1",
+          "visible_bounds": [
+            4,
+            4,
+            40,
+            184
+          ],
+          "visible_size": [
+            36,
+            180
+          ]
+        },
+        {
+          "row": 0,
+          "col": 2,
+          "state": "on_0",
+          "visible_bounds": [
+            4,
+            4,
+            40,
+            184
+          ],
+          "visible_size": [
+            36,
+            180
+          ]
+        },
+        {
+          "row": 0,
+          "col": 3,
+          "state": "on_1",
+          "visible_bounds": [
+            4,
+            4,
+            40,
+            184
+          ],
+          "visible_size": [
+            36,
+            180
+          ]
+        },
+        {
+          "row": 0,
+          "col": 4,
+          "state": "on_2",
+          "visible_bounds": [
+            4,
+            4,
+            40,
+            183
+          ],
+          "visible_size": [
+            36,
+            179
+          ]
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,562 @@
+{
+  "coil-knight-move-sn": {
+    "cell": [
+      96,
+      96
+    ],
+    "pivot": [
+      48,
+      78
+    ],
+    "columns": 4,
+    "rows": 2,
+    "states": {
+      "south_walk_or_hop": [
+        {
+          "cell": [
+            0,
+            0
+          ],
+          "direction": "S",
+          "phase": 0,
+          "bounds": [
+            21,
+            5,
+            75,
+            78
+          ],
+          "lift_px": 0
+        },
+        {
+          "cell": [
+            1,
+            0
+          ],
+          "direction": "S",
+          "phase": 1,
+          "bounds": [
+            22,
+            6,
+            75,
+            78
+          ],
+          "lift_px": 0
+        },
+        {
+          "cell": [
+            2,
+            0
+          ],
+          "direction": "S",
+          "phase": 2,
+          "bounds": [
+            21,
+            5,
+            75,
+            78
+          ],
+          "lift_px": 0
+        },
+        {
+          "cell": [
+            3,
+            0
+          ],
+          "direction": "S",
+          "phase": 3,
+          "bounds": [
+            22,
+            5,
+            75,
+            78
+          ],
+          "lift_px": 0
+        }
+      ],
+      "north_walk_or_hop": [
+        {
+          "cell": [
+            0,
+            1
+          ],
+          "direction": "N",
+          "phase": 0,
+          "bounds": [
+            22,
+            4,
+            75,
+            78
+          ],
+          "lift_px": 0
+        },
+        {
+          "cell": [
+            1,
+            1
+          ],
+          "direction": "N",
+          "phase": 1,
+          "bounds": [
+            22,
+            6,
+            75,
+            78
+          ],
+          "lift_px": 0
+        },
+        {
+          "cell": [
+            2,
+            1
+          ],
+          "direction": "N",
+          "phase": 2,
+          "bounds": [
+            21,
+            4,
+            76,
+            78
+          ],
+          "lift_px": 0
+        },
+        {
+          "cell": [
+            3,
+            1
+          ],
+          "direction": "N",
+          "phase": 3,
+          "bounds": [
+            22,
+            5,
+            75,
+            78
+          ],
+          "lift_px": 0
+        }
+      ]
+    },
+    "source": "1213536e934b6c6bc4b275696bfa05440ad56b0e",
+    "variant_palette": "existing normal palette"
+  },
+  "cobalt-coil-knight-move-sn": {
+    "cell": [
+      96,
+      96
+    ],
+    "pivot": [
+      48,
+      78
+    ],
+    "columns": 4,
+    "rows": 2,
+    "states": {
+      "south_walk_or_hop": [
+        {
+          "cell": [
+            0,
+            0
+          ],
+          "direction": "S",
+          "phase": 0,
+          "bounds": [
+            21,
+            5,
+            75,
+            78
+          ],
+          "lift_px": 0
+        },
+        {
+          "cell": [
+            1,
+            0
+          ],
+          "direction": "S",
+          "phase": 1,
+          "bounds": [
+            22,
+            6,
+            75,
+            78
+          ],
+          "lift_px": 0
+        },
+        {
+          "cell": [
+            2,
+            0
+          ],
+          "direction": "S",
+          "phase": 2,
+          "bounds": [
+            21,
+            5,
+            75,
+            78
+          ],
+          "lift_px": 0
+        },
+        {
+          "cell": [
+            3,
+            0
+          ],
+          "direction": "S",
+          "phase": 3,
+          "bounds": [
+            22,
+            5,
+            75,
+            78
+          ],
+          "lift_px": 0
+        }
+      ],
+      "north_walk_or_hop": [
+        {
+          "cell": [
+            0,
+            1
+          ],
+          "direction": "N",
+          "phase": 0,
+          "bounds": [
+            22,
+            4,
+            75,
+            78
+          ],
+          "lift_px": 0
+        },
+        {
+          "cell": [
+            1,
+            1
+          ],
+          "direction": "N",
+          "phase": 1,
+          "bounds": [
+            22,
+            6,
+            75,
+            78
+          ],
+          "lift_px": 0
+        },
+        {
+          "cell": [
+            2,
+            1
+          ],
+          "direction": "N",
+          "phase": 2,
+          "bounds": [
+            21,
+            4,
+            76,
+            78
+          ],
+          "lift_px": 0
+        },
+        {
+          "cell": [
+            3,
+            1
+          ],
+          "direction": "N",
+          "phase": 3,
+          "bounds": [
+            22,
+            5,
+            75,
+            78
+          ],
+          "lift_px": 0
+        }
+      ]
+    },
+    "source": "1213536e934b6c6bc4b275696bfa05440ad56b0e",
+    "variant_palette": "nearest exact existing paired palette"
+  },
+  "volt-hare-move-sn": {
+    "cell": [
+      64,
+      64
+    ],
+    "pivot": [
+      32,
+      56
+    ],
+    "columns": 4,
+    "rows": 2,
+    "states": {
+      "south_walk_or_hop": [
+        {
+          "cell": [
+            0,
+            0
+          ],
+          "direction": "S",
+          "phase": 0,
+          "bounds": [
+            19,
+            15,
+            45,
+            56
+          ],
+          "lift_px": 0
+        },
+        {
+          "cell": [
+            1,
+            0
+          ],
+          "direction": "S",
+          "phase": 1,
+          "bounds": [
+            21,
+            10,
+            44,
+            53
+          ],
+          "lift_px": 3
+        },
+        {
+          "cell": [
+            2,
+            0
+          ],
+          "direction": "S",
+          "phase": 2,
+          "bounds": [
+            21,
+            6,
+            44,
+            51
+          ],
+          "lift_px": 5
+        },
+        {
+          "cell": [
+            3,
+            0
+          ],
+          "direction": "S",
+          "phase": 3,
+          "bounds": [
+            19,
+            13,
+            45,
+            56
+          ],
+          "lift_px": 0
+        }
+      ],
+      "north_walk_or_hop": [
+        {
+          "cell": [
+            0,
+            1
+          ],
+          "direction": "N",
+          "phase": 0,
+          "bounds": [
+            19,
+            15,
+            45,
+            56
+          ],
+          "lift_px": 0
+        },
+        {
+          "cell": [
+            1,
+            1
+          ],
+          "direction": "N",
+          "phase": 1,
+          "bounds": [
+            21,
+            13,
+            43,
+            53
+          ],
+          "lift_px": 3
+        },
+        {
+          "cell": [
+            2,
+            1
+          ],
+          "direction": "N",
+          "phase": 2,
+          "bounds": [
+            21,
+            6,
+            44,
+            51
+          ],
+          "lift_px": 5
+        },
+        {
+          "cell": [
+            3,
+            1
+          ],
+          "direction": "N",
+          "phase": 3,
+          "bounds": [
+            19,
+            13,
+            45,
+            56
+          ],
+          "lift_px": 0
+        }
+      ]
+    },
+    "source": "1213536e934b6c6bc4b275696bfa05440ad56b0e",
+    "variant_palette": "existing normal palette"
+  },
+  "red-volt-hare-move-sn": {
+    "cell": [
+      64,
+      64
+    ],
+    "pivot": [
+      32,
+      56
+    ],
+    "columns": 4,
+    "rows": 2,
+    "states": {
+      "south_walk_or_hop": [
+        {
+          "cell": [
+            0,
+            0
+          ],
+          "direction": "S",
+          "phase": 0,
+          "bounds": [
+            19,
+            15,
+            45,
+            56
+          ],
+          "lift_px": 0
+        },
+        {
+          "cell": [
+            1,
+            0
+          ],
+          "direction": "S",
+          "phase": 1,
+          "bounds": [
+            21,
+            10,
+            44,
+            53
+          ],
+          "lift_px": 3
+        },
+        {
+          "cell": [
+            2,
+            0
+          ],
+          "direction": "S",
+          "phase": 2,
+          "bounds": [
+            21,
+            6,
+            44,
+            51
+          ],
+          "lift_px": 5
+        },
+        {
+          "cell": [
+            3,
+            0
+          ],
+          "direction": "S",
+          "phase": 3,
+          "bounds": [
+            19,
+            13,
+            45,
+            56
+          ],
+          "lift_px": 0
+        }
+      ],
+      "north_walk_or_hop": [
+        {
+          "cell": [
+            0,
+            1
+          ],
+          "direction": "N",
+          "phase": 0,
+          "bounds": [
+            19,
+            15,
+            45,
+            56
+          ],
+          "lift_px": 0
+        },
+        {
+          "cell": [
+            1,
+            1
+          ],
+          "direction": "N",
+          "phase": 1,
+          "bounds": [
+            21,
+            13,
+            43,
+            53
+          ],
+          "lift_px": 3
+        },
+        {
+          "cell": [
+            2,
+            1
+          ],
+          "direction": "N",
+          "phase": 2,
+          "bounds": [
+            21,
+            6,
+            44,
+            51
+          ],
+          "lift_px": 5
+        },
+        {
+          "cell": [
+            3,
+            1
+          ],
+          "direction": "N",
+          "phase": 3,
+          "bounds": [
+            19,
+            13,
+            45,
+            56
+          ],
+          "lift_px": 0
+        }
+      ]
+    },
+    "source": "1213536e934b6c6bc4b275696bfa05440ad56b0e",
+    "variant_palette": "nearest exact existing paired palette"
+  }
+}

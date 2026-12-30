@@ -1,0 +1,96 @@
+{
+  "sheet": "kaspien-portraits.png",
+  "cell_size": [
+    64,
+    64
+  ],
+  "sheet_size": [
+    256,
+    64
+  ],
+  "columns": 4,
+  "rows": 1,
+  "pivot": [
+    32,
+    32
+  ],
+  "frames": [
+    {
+      "index": 0,
+      "state": "calm",
+      "frame": 0,
+      "facing": "portrait",
+      "duration_ms": 0,
+      "rect_xywh": [
+        0,
+        0,
+        64,
+        64
+      ],
+      "alpha_bounds_xywh": [
+        9,
+        3,
+        46,
+        60
+      ]
+    },
+    {
+      "index": 1,
+      "state": "smug",
+      "frame": 0,
+      "facing": "portrait",
+      "duration_ms": 0,
+      "rect_xywh": [
+        64,
+        0,
+        64,
+        64
+      ],
+      "alpha_bounds_xywh": [
+        9,
+        3,
+        46,
+        60
+      ]
+    },
+    {
+      "index": 2,
+      "state": "angry",
+      "frame": 0,
+      "facing": "portrait",
+      "duration_ms": 0,
+      "rect_xywh": [
+        128,
+        0,
+        64,
+        64
+      ],
+      "alpha_bounds_xywh": [
+        9,
+        3,
+        46,
+        60
+      ]
+    },
+    {
+      "index": 3,
+      "state": "surprised",
+      "frame": 0,
+      "facing": "portrait",
+      "duration_ms": 0,
+      "rect_xywh": [
+        192,
+        0,
+        64,
+        64
+      ],
+      "alpha_bounds_xywh": [
+        9,
+        3,
+        46,
+        60
+      ]
+    }
+  ],
+  "notes": "Transparent bust portraits, four expressions, independent art-only dialogue box sprites."
+}

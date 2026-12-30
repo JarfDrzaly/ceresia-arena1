@@ -1,0 +1,897 @@
+{
+  "style": "Ceresia original 1995\u20132001 JRPG pixel art; PR29 storm palette",
+  "native_tile": [
+    36,
+    36
+  ],
+  "game_draw_scale": 0.6666666666666666,
+  "sampling": "nearest",
+  "alpha": "binary; no baked ground shadows",
+  "objects": {
+    "storm-cloud-platform": {
+      "file": "storm-cloud-platform.png",
+      "sheet": [
+        640,
+        160
+      ],
+      "cell": [
+        160,
+        160
+      ],
+      "columns": 4,
+      "rows": 1,
+      "pivot": [
+        80,
+        66
+      ],
+      "pivot_type": "metal_deck_center",
+      "frame_count": 4,
+      "frames": [
+        {
+          "name": "drift_0",
+          "row": 0,
+          "col": 0,
+          "visible_bounds_xyxy": [
+            4,
+            12,
+            156,
+            155
+          ],
+          "visible_size": [
+            152,
+            143
+          ]
+        },
+        {
+          "name": "drift_1",
+          "row": 0,
+          "col": 1,
+          "visible_bounds_xyxy": [
+            5,
+            12,
+            156,
+            154
+          ],
+          "visible_size": [
+            151,
+            142
+          ]
+        },
+        {
+          "name": "drift_2",
+          "row": 0,
+          "col": 2,
+          "visible_bounds_xyxy": [
+            4,
+            12,
+            156,
+            156
+          ],
+          "visible_size": [
+            152,
+            144
+          ]
+        },
+        {
+          "name": "drift_3",
+          "row": 0,
+          "col": 3,
+          "visible_bounds_xyxy": [
+            1,
+            12,
+            159,
+            155
+          ],
+          "visible_size": [
+            158,
+            143
+          ]
+        }
+      ],
+      "loop": true,
+      "metal_rect_xywh": [
+        26,
+        12,
+        108,
+        108
+      ],
+      "frame_ms": 150
+    },
+    "giant-fan": {
+      "file": "giant-fan.png",
+      "sheet": [
+        1344,
+        576
+      ],
+      "cell": [
+        192,
+        192
+      ],
+      "columns": 7,
+      "rows": 3,
+      "pivot": [
+        96,
+        96
+      ],
+      "pivot_type": "housing_wall_midpoint",
+      "frame_count": 21,
+      "frames": [
+        {
+          "name": "front_S_still",
+          "row": 0,
+          "col": 0,
+          "visible_bounds_xyxy": [
+            6,
+            19,
+            186,
+            175
+          ],
+          "visible_size": [
+            180,
+            156
+          ]
+        },
+        {
+          "name": "front_S_startup_0",
+          "row": 0,
+          "col": 1,
+          "visible_bounds_xyxy": [
+            6,
+            19,
+            186,
+            175
+          ],
+          "visible_size": [
+            180,
+            156
+          ]
+        },
+        {
+          "name": "front_S_startup_1",
+          "row": 0,
+          "col": 2,
+          "visible_bounds_xyxy": [
+            6,
+            19,
+            186,
+            175
+          ],
+          "visible_size": [
+            180,
+            156
+          ]
+        },
+        {
+          "name": "front_S_startup_2",
+          "row": 0,
+          "col": 3,
+          "visible_bounds_xyxy": [
+            6,
+            19,
+            186,
+            175
+          ],
+          "visible_size": [
+            180,
+            156
+          ]
+        },
+        {
+          "name": "front_S_fast_0",
+          "row": 0,
+          "col": 4,
+          "visible_bounds_xyxy": [
+            6,
+            19,
+            186,
+            175
+          ],
+          "visible_size": [
+            180,
+            156
+          ]
+        },
+        {
+          "name": "front_S_fast_1",
+          "row": 0,
+          "col": 5,
+          "visible_bounds_xyxy": [
+            6,
+            19,
+            186,
+            175
+          ],
+          "visible_size": [
+            180,
+            156
+          ]
+        },
+        {
+          "name": "front_S_fast_2",
+          "row": 0,
+          "col": 6,
+          "visible_bounds_xyxy": [
+            6,
+            19,
+            186,
+            175
+          ],
+          "visible_size": [
+            180,
+            156
+          ]
+        },
+        {
+          "name": "right_side_E_still",
+          "row": 1,
+          "col": 0,
+          "visible_bounds_xyxy": [
+            55,
+            6,
+            139,
+            186
+          ],
+          "visible_size": [
+            84,
+            180
+          ]
+        },
+        {
+          "name": "right_side_E_startup_0",
+          "row": 1,
+          "col": 1,
+          "visible_bounds_xyxy": [
+            55,
+            6,
+            139,
+            186
+          ],
+          "visible_size": [
+            84,
+            180
+          ]
+        },
+        {
+          "name": "right_side_E_startup_1",
+          "row": 1,
+          "col": 2,
+          "visible_bounds_xyxy": [
+            55,
+            6,
+            139,
+            186
+          ],
+          "visible_size": [
+            84,
+            180
+          ]
+        },
+        {
+          "name": "right_side_E_startup_2",
+          "row": 1,
+          "col": 3,
+          "visible_bounds_xyxy": [
+            55,
+            6,
+            139,
+            186
+          ],
+          "visible_size": [
+            84,
+            180
+          ]
+        },
+        {
+          "name": "right_side_E_fast_0",
+          "row": 1,
+          "col": 4,
+          "visible_bounds_xyxy": [
+            55,
+            6,
+            139,
+            186
+          ],
+          "visible_size": [
+            84,
+            180
+          ]
+        },
+        {
+          "name": "right_side_E_fast_1",
+          "row": 1,
+          "col": 5,
+          "visible_bounds_xyxy": [
+            55,
+            6,
+            139,
+            186
+          ],
+          "visible_size": [
+            84,
+            180
+          ]
+        },
+        {
+          "name": "right_side_E_fast_2",
+          "row": 1,
+          "col": 6,
+          "visible_bounds_xyxy": [
+            55,
+            6,
+            139,
+            186
+          ],
+          "visible_size": [
+            84,
+            180
+          ]
+        },
+        {
+          "name": "back_N_still",
+          "row": 2,
+          "col": 0,
+          "visible_bounds_xyxy": [
+            6,
+            19,
+            186,
+            175
+          ],
+          "visible_size": [
+            180,
+            156
+          ]
+        },
+        {
+          "name": "back_N_startup_0",
+          "row": 2,
+          "col": 1,
+          "visible_bounds_xyxy": [
+            6,
+            19,
+            186,
+            175
+          ],
+          "visible_size": [
+            180,
+            156
+          ]
+        },
+        {
+          "name": "back_N_startup_1",
+          "row": 2,
+          "col": 2,
+          "visible_bounds_xyxy": [
+            6,
+            19,
+            186,
+            175
+          ],
+          "visible_size": [
+            180,
+            156
+          ]
+        },
+        {
+          "name": "back_N_startup_2",
+          "row": 2,
+          "col": 3,
+          "visible_bounds_xyxy": [
+            6,
+            19,
+            186,
+            175
+          ],
+          "visible_size": [
+            180,
+            156
+          ]
+        },
+        {
+          "name": "back_N_fast_0",
+          "row": 2,
+          "col": 4,
+          "visible_bounds_xyxy": [
+            6,
+            19,
+            186,
+            175
+          ],
+          "visible_size": [
+            180,
+            156
+          ]
+        },
+        {
+          "name": "back_N_fast_1",
+          "row": 2,
+          "col": 5,
+          "visible_bounds_xyxy": [
+            6,
+            19,
+            186,
+            175
+          ],
+          "visible_size": [
+            180,
+            156
+          ]
+        },
+        {
+          "name": "back_N_fast_2",
+          "row": 2,
+          "col": 6,
+          "visible_bounds_xyxy": [
+            6,
+            19,
+            186,
+            175
+          ],
+          "visible_size": [
+            180,
+            156
+          ]
+        }
+      ],
+      "loop": false,
+      "direction_rows": [
+        "S/front",
+        "E/right-facing edge-on",
+        "N/back"
+      ],
+      "west": "mirror E around x96",
+      "wall_span_px": 180,
+      "state_columns": {
+        "still": [
+          0
+        ],
+        "startup": [
+          1,
+          2,
+          3
+        ],
+        "fast": [
+          4,
+          5,
+          6
+        ]
+      },
+      "frame_ms": {
+        "startup": [
+          140,
+          100,
+          70
+        ],
+        "fast": [
+          50,
+          50,
+          50
+        ]
+      }
+    },
+    "wind-gust-s": {
+      "file": "wind-gust-s.png",
+      "sheet": [
+        144,
+        108
+      ],
+      "cell": [
+        36,
+        108
+      ],
+      "columns": 4,
+      "rows": 1,
+      "pivot": [
+        18,
+        54
+      ],
+      "pivot_type": "effect_center",
+      "frame_count": 4,
+      "frames": [
+        {
+          "name": "toward_0",
+          "row": 0,
+          "col": 0,
+          "visible_bounds_xyxy": [
+            3,
+            2,
+            31,
+            97
+          ],
+          "visible_size": [
+            28,
+            95
+          ]
+        },
+        {
+          "name": "toward_1",
+          "row": 0,
+          "col": 1,
+          "visible_bounds_xyxy": [
+            3,
+            3,
+            31,
+            101
+          ],
+          "visible_size": [
+            28,
+            98
+          ]
+        },
+        {
+          "name": "toward_2",
+          "row": 0,
+          "col": 2,
+          "visible_bounds_xyxy": [
+            3,
+            7,
+            31,
+            105
+          ],
+          "visible_size": [
+            28,
+            98
+          ]
+        },
+        {
+          "name": "toward_3",
+          "row": 0,
+          "col": 3,
+          "visible_bounds_xyxy": [
+            3,
+            1,
+            32,
+            96
+          ],
+          "visible_size": [
+            29,
+            95
+          ]
+        }
+      ],
+      "loop": true,
+      "direction": "S",
+      "frame_ms": 70
+    },
+    "wind-gust-n": {
+      "file": "wind-gust-n.png",
+      "sheet": [
+        144,
+        108
+      ],
+      "cell": [
+        36,
+        108
+      ],
+      "columns": 4,
+      "rows": 1,
+      "pivot": [
+        18,
+        54
+      ],
+      "pivot_type": "effect_center",
+      "frame_count": 4,
+      "frames": [
+        {
+          "name": "away_0",
+          "row": 0,
+          "col": 0,
+          "visible_bounds_xyxy": [
+            3,
+            11,
+            31,
+            106
+          ],
+          "visible_size": [
+            28,
+            95
+          ]
+        },
+        {
+          "name": "away_1",
+          "row": 0,
+          "col": 1,
+          "visible_bounds_xyxy": [
+            3,
+            7,
+            31,
+            105
+          ],
+          "visible_size": [
+            28,
+            98
+          ]
+        },
+        {
+          "name": "away_2",
+          "row": 0,
+          "col": 2,
+          "visible_bounds_xyxy": [
+            3,
+            3,
+            31,
+            101
+          ],
+          "visible_size": [
+            28,
+            98
+          ]
+        },
+        {
+          "name": "away_3",
+          "row": 0,
+          "col": 3,
+          "visible_bounds_xyxy": [
+            3,
+            12,
+            32,
+            107
+          ],
+          "visible_size": [
+            29,
+            95
+          ]
+        }
+      ],
+      "loop": true,
+      "direction": "N",
+      "frame_ms": 70
+    },
+    "wind-gust-e": {
+      "file": "wind-gust-e.png",
+      "sheet": [
+        432,
+        36
+      ],
+      "cell": [
+        108,
+        36
+      ],
+      "columns": 4,
+      "rows": 1,
+      "pivot": [
+        54,
+        18
+      ],
+      "pivot_type": "effect_center",
+      "frame_count": 4,
+      "frames": [
+        {
+          "name": "sideways_0",
+          "row": 0,
+          "col": 0,
+          "visible_bounds_xyxy": [
+            2,
+            5,
+            97,
+            33
+          ],
+          "visible_size": [
+            95,
+            28
+          ]
+        },
+        {
+          "name": "sideways_1",
+          "row": 0,
+          "col": 1,
+          "visible_bounds_xyxy": [
+            3,
+            5,
+            101,
+            33
+          ],
+          "visible_size": [
+            98,
+            28
+          ]
+        },
+        {
+          "name": "sideways_2",
+          "row": 0,
+          "col": 2,
+          "visible_bounds_xyxy": [
+            7,
+            5,
+            105,
+            33
+          ],
+          "visible_size": [
+            98,
+            28
+          ]
+        },
+        {
+          "name": "sideways_3",
+          "row": 0,
+          "col": 3,
+          "visible_bounds_xyxy": [
+            1,
+            4,
+            96,
+            33
+          ],
+          "visible_size": [
+            95,
+            29
+          ]
+        }
+      ],
+      "loop": true,
+      "direction": "E",
+      "west": "mirror E around x54",
+      "frame_ms": 70
+    },
+    "low-lightning-wave-span-h": {
+      "file": "low-lightning-wave-span-h.png",
+      "sheet": [
+        144,
+        36
+      ],
+      "cell": [
+        36,
+        36
+      ],
+      "columns": 4,
+      "rows": 1,
+      "pivot": [
+        18,
+        27
+      ],
+      "pivot_type": "ground_repeat_anchor",
+      "frame_count": 4,
+      "frames": [
+        {
+          "name": "span_horizontal_0",
+          "row": 0,
+          "col": 0,
+          "visible_bounds_xyxy": [
+            0,
+            11,
+            36,
+            26
+          ],
+          "visible_size": [
+            36,
+            15
+          ]
+        },
+        {
+          "name": "span_horizontal_1",
+          "row": 0,
+          "col": 1,
+          "visible_bounds_xyxy": [
+            0,
+            13,
+            36,
+            28
+          ],
+          "visible_size": [
+            36,
+            15
+          ]
+        },
+        {
+          "name": "span_horizontal_2",
+          "row": 0,
+          "col": 2,
+          "visible_bounds_xyxy": [
+            0,
+            12,
+            36,
+            26
+          ],
+          "visible_size": [
+            36,
+            14
+          ]
+        },
+        {
+          "name": "span_horizontal_3",
+          "row": 0,
+          "col": 3,
+          "visible_bounds_xyxy": [
+            0,
+            13,
+            36,
+            28
+          ],
+          "visible_size": [
+            36,
+            15
+          ]
+        }
+      ],
+      "loop": true,
+      "travels": "north_or_south",
+      "repeating_axis": "horizontal_x",
+      "visual_height_above_ground": 16,
+      "frame_ms": 75
+    },
+    "low-lightning-wave-span-v": {
+      "file": "low-lightning-wave-span-v.png",
+      "sheet": [
+        144,
+        36
+      ],
+      "cell": [
+        36,
+        36
+      ],
+      "columns": 4,
+      "rows": 1,
+      "pivot": [
+        27,
+        18
+      ],
+      "pivot_type": "ground_repeat_anchor",
+      "frame_count": 4,
+      "frames": [
+        {
+          "name": "span_vertical_0",
+          "row": 0,
+          "col": 0,
+          "visible_bounds_xyxy": [
+            11,
+            0,
+            26,
+            36
+          ],
+          "visible_size": [
+            15,
+            36
+          ]
+        },
+        {
+          "name": "span_vertical_1",
+          "row": 0,
+          "col": 1,
+          "visible_bounds_xyxy": [
+            13,
+            0,
+            28,
+            36
+          ],
+          "visible_size": [
+            15,
+            36
+          ]
+        },
+        {
+          "name": "span_vertical_2",
+          "row": 0,
+          "col": 2,
+          "visible_bounds_xyxy": [
+            12,
+            0,
+            26,
+            36
+          ],
+          "visible_size": [
+            14,
+            36
+          ]
+        },
+        {
+          "name": "span_vertical_3",
+          "row": 0,
+          "col": 3,
+          "visible_bounds_xyxy": [
+            13,
+            0,
+            28,
+            36
+          ],
+          "visible_size": [
+            15,
+            36
+          ]
+        }
+      ],
+      "loop": true,
+      "travels": "east_or_west",
+      "repeating_axis": "vertical_y",
+      "visual_height_above_ground": 16,
+      "frame_ms": 75
+    }
+  }
+}
