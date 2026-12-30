@@ -1,0 +1,768 @@
+{
+  "style": "Original Ceresia late 1990s hand-pixelated JRPG object sprites",
+  "native_floor_tile": [
+    36,
+    36
+  ],
+  "game_draw_scale": 0.6666666666666666,
+  "sampling": "nearest",
+  "alpha": "binary transparent RGBA, no floor or shadows",
+  "objects": {
+    "earth-crystal": {
+      "sheet": [
+        256,
+        64
+      ],
+      "cell": [
+        64,
+        64
+      ],
+      "columns": 4,
+      "rows": 1,
+      "gutter": 0,
+      "pivot": [
+        32,
+        60
+      ],
+      "pivot_type": "base",
+      "frame_count": 4,
+      "frames": [
+        {
+          "row": 0,
+          "col": 0,
+          "state": "shimmer_0",
+          "visible_bounds": [
+            14,
+            6,
+            50,
+            60
+          ],
+          "visible_size": [
+            36,
+            54
+          ]
+        },
+        {
+          "row": 0,
+          "col": 1,
+          "state": "shimmer_1",
+          "visible_bounds": [
+            14,
+            6,
+            50,
+            60
+          ],
+          "visible_size": [
+            36,
+            54
+          ]
+        },
+        {
+          "row": 0,
+          "col": 2,
+          "state": "shimmer_2",
+          "visible_bounds": [
+            14,
+            6,
+            50,
+            60
+          ],
+          "visible_size": [
+            36,
+            54
+          ]
+        },
+        {
+          "row": 0,
+          "col": 3,
+          "state": "shimmer_3",
+          "visible_bounds": [
+            14,
+            6,
+            50,
+            60
+          ],
+          "visible_size": [
+            36,
+            54
+          ]
+        }
+      ]
+    },
+    "falling-leaf": {
+      "sheet": [
+        768,
+        96
+      ],
+      "cell": [
+        96,
+        96
+      ],
+      "columns": 8,
+      "rows": 1,
+      "gutter": 0,
+      "pivot": [
+        48,
+        48
+      ],
+      "pivot_type": "center",
+      "frame_count": 8,
+      "frames": [
+        {
+          "row": 0,
+          "col": 0,
+          "state": "whole",
+          "visible_bounds": [
+            12,
+            12,
+            84,
+            84
+          ],
+          "visible_size": [
+            72,
+            72
+          ]
+        },
+        {
+          "row": 0,
+          "col": 1,
+          "state": "shake_0",
+          "visible_bounds": [
+            12,
+            13,
+            84,
+            84
+          ],
+          "visible_size": [
+            72,
+            71
+          ]
+        },
+        {
+          "row": 0,
+          "col": 2,
+          "state": "shake_1",
+          "visible_bounds": [
+            13,
+            15,
+            84,
+            81
+          ],
+          "visible_size": [
+            71,
+            66
+          ]
+        },
+        {
+          "row": 0,
+          "col": 3,
+          "state": "fall_0",
+          "visible_bounds": [
+            20,
+            22,
+            77,
+            74
+          ],
+          "visible_size": [
+            57,
+            52
+          ]
+        },
+        {
+          "row": 0,
+          "col": 4,
+          "state": "fall_1",
+          "visible_bounds": [
+            27,
+            31,
+            69,
+            66
+          ],
+          "visible_size": [
+            42,
+            35
+          ]
+        },
+        {
+          "row": 0,
+          "col": 5,
+          "state": "fall_2",
+          "visible_bounds": [
+            38,
+            40,
+            58,
+            56
+          ],
+          "visible_size": [
+            20,
+            16
+          ]
+        },
+        {
+          "row": 0,
+          "col": 6,
+          "state": "grow_0",
+          "visible_bounds": [
+            37,
+            36,
+            59,
+            60
+          ],
+          "visible_size": [
+            22,
+            24
+          ]
+        },
+        {
+          "row": 0,
+          "col": 7,
+          "state": "grow_1",
+          "visible_bounds": [
+            26,
+            26,
+            71,
+            70
+          ],
+          "visible_size": [
+            45,
+            44
+          ]
+        }
+      ]
+    },
+    "leaf-raft": {
+      "sheet": [
+        96,
+        96
+      ],
+      "cell": [
+        96,
+        96
+      ],
+      "columns": 1,
+      "rows": 1,
+      "gutter": 0,
+      "pivot": [
+        48,
+        48
+      ],
+      "pivot_type": "center",
+      "frame_count": 1,
+      "frames": [
+        {
+          "row": 0,
+          "col": 0,
+          "state": "whole",
+          "visible_bounds": [
+            12,
+            12,
+            84,
+            84
+          ],
+          "visible_size": [
+            72,
+            72
+          ]
+        }
+      ]
+    },
+    "root-knot": {
+      "sheet": [
+        180,
+        36
+      ],
+      "cell": [
+        36,
+        36
+      ],
+      "columns": 5,
+      "rows": 1,
+      "gutter": 0,
+      "pivot": [
+        18,
+        18
+      ],
+      "pivot_type": "center",
+      "frame_count": 5,
+      "frames": [
+        {
+          "row": 0,
+          "col": 0,
+          "state": "whole",
+          "visible_bounds": [
+            0,
+            0,
+            36,
+            36
+          ],
+          "visible_size": [
+            36,
+            36
+          ]
+        },
+        {
+          "row": 0,
+          "col": 1,
+          "state": "wither_0",
+          "visible_bounds": [
+            3,
+            3,
+            34,
+            34
+          ],
+          "visible_size": [
+            31,
+            31
+          ]
+        },
+        {
+          "row": 0,
+          "col": 2,
+          "state": "wither_1",
+          "visible_bounds": [
+            5,
+            5,
+            31,
+            31
+          ],
+          "visible_size": [
+            26,
+            26
+          ]
+        },
+        {
+          "row": 0,
+          "col": 3,
+          "state": "wither_2",
+          "visible_bounds": [
+            7,
+            7,
+            30,
+            29
+          ],
+          "visible_size": [
+            23,
+            22
+          ]
+        },
+        {
+          "row": 0,
+          "col": 4,
+          "state": "wither_3",
+          "visible_bounds": [
+            9,
+            11,
+            27,
+            26
+          ],
+          "visible_size": [
+            18,
+            15
+          ]
+        }
+      ]
+    },
+    "flower-bud": {
+      "sheet": [
+        320,
+        64
+      ],
+      "cell": [
+        64,
+        64
+      ],
+      "columns": 5,
+      "rows": 1,
+      "gutter": 0,
+      "pivot": [
+        32,
+        60
+      ],
+      "pivot_type": "base",
+      "frame_count": 5,
+      "frames": [
+        {
+          "row": 0,
+          "col": 0,
+          "state": "shut",
+          "visible_bounds": [
+            18,
+            21,
+            47,
+            60
+          ],
+          "visible_size": [
+            29,
+            39
+          ]
+        },
+        {
+          "row": 0,
+          "col": 1,
+          "state": "opening_0",
+          "visible_bounds": [
+            17,
+            20,
+            47,
+            60
+          ],
+          "visible_size": [
+            30,
+            40
+          ]
+        },
+        {
+          "row": 0,
+          "col": 2,
+          "state": "opening_1",
+          "visible_bounds": [
+            17,
+            18,
+            47,
+            60
+          ],
+          "visible_size": [
+            30,
+            42
+          ]
+        },
+        {
+          "row": 0,
+          "col": 3,
+          "state": "opening_2",
+          "visible_bounds": [
+            17,
+            17,
+            47,
+            60
+          ],
+          "visible_size": [
+            30,
+            43
+          ]
+        },
+        {
+          "row": 0,
+          "col": 4,
+          "state": "open",
+          "visible_bounds": [
+            16,
+            12,
+            49,
+            60
+          ],
+          "visible_size": [
+            33,
+            48
+          ]
+        }
+      ]
+    },
+    "flower-bud-pot": {
+      "sheet": [
+        320,
+        64
+      ],
+      "cell": [
+        64,
+        64
+      ],
+      "columns": 5,
+      "rows": 1,
+      "gutter": 0,
+      "pivot": [
+        32,
+        60
+      ],
+      "pivot_type": "base",
+      "frame_count": 5,
+      "frames": [
+        {
+          "row": 0,
+          "col": 0,
+          "state": "shut",
+          "visible_bounds": [
+            18,
+            15,
+            46,
+            60
+          ],
+          "visible_size": [
+            28,
+            45
+          ]
+        },
+        {
+          "row": 0,
+          "col": 1,
+          "state": "opening_0",
+          "visible_bounds": [
+            18,
+            13,
+            46,
+            60
+          ],
+          "visible_size": [
+            28,
+            47
+          ]
+        },
+        {
+          "row": 0,
+          "col": 2,
+          "state": "opening_1",
+          "visible_bounds": [
+            18,
+            11,
+            46,
+            60
+          ],
+          "visible_size": [
+            28,
+            49
+          ]
+        },
+        {
+          "row": 0,
+          "col": 3,
+          "state": "opening_2",
+          "visible_bounds": [
+            18,
+            10,
+            47,
+            60
+          ],
+          "visible_size": [
+            29,
+            50
+          ]
+        },
+        {
+          "row": 0,
+          "col": 4,
+          "state": "open",
+          "visible_bounds": [
+            15,
+            6,
+            49,
+            60
+          ],
+          "visible_size": [
+            34,
+            54
+          ]
+        }
+      ]
+    },
+    "rose-thorn-bush": {
+      "sheet": [
+        128,
+        64
+      ],
+      "cell": [
+        64,
+        64
+      ],
+      "columns": 2,
+      "rows": 1,
+      "gutter": 0,
+      "pivot": [
+        32,
+        60
+      ],
+      "pivot_type": "base",
+      "frame_count": 2,
+      "frames": [
+        {
+          "row": 0,
+          "col": 0,
+          "state": "with_rose",
+          "visible_bounds": [
+            8,
+            23,
+            56,
+            60
+          ],
+          "visible_size": [
+            48,
+            37
+          ]
+        },
+        {
+          "row": 0,
+          "col": 1,
+          "state": "without_rose",
+          "visible_bounds": [
+            9,
+            27,
+            56,
+            60
+          ],
+          "visible_size": [
+            47,
+            33
+          ]
+        }
+      ]
+    },
+    "tree-stump-large": {
+      "sheet": [
+        96,
+        64
+      ],
+      "cell": [
+        96,
+        64
+      ],
+      "columns": 1,
+      "rows": 1,
+      "gutter": 0,
+      "pivot": [
+        48,
+        60
+      ],
+      "pivot_type": "base",
+      "frame_count": 1,
+      "frames": [
+        {
+          "row": 0,
+          "col": 0,
+          "state": "whole",
+          "visible_bounds": [
+            12,
+            24,
+            84,
+            60
+          ],
+          "visible_size": [
+            72,
+            36
+          ]
+        }
+      ]
+    },
+    "tree-stump-small": {
+      "sheet": [
+        48,
+        48
+      ],
+      "cell": [
+        48,
+        48
+      ],
+      "columns": 1,
+      "rows": 1,
+      "gutter": 0,
+      "pivot": [
+        24,
+        44
+      ],
+      "pivot_type": "base",
+      "frame_count": 1,
+      "frames": [
+        {
+          "row": 0,
+          "col": 0,
+          "state": "whole",
+          "visible_bounds": [
+            6,
+            8,
+            42,
+            44
+          ],
+          "visible_size": [
+            36,
+            36
+          ]
+        }
+      ]
+    },
+    "root-arch": {
+      "sheet": [
+        128,
+        72
+      ],
+      "cell": [
+        64,
+        72
+      ],
+      "columns": 2,
+      "rows": 1,
+      "gutter": 0,
+      "pivot": [
+        32,
+        68
+      ],
+      "pivot_type": "base",
+      "frame_count": 2,
+      "frames": [
+        {
+          "row": 0,
+          "col": 0,
+          "state": "open",
+          "visible_bounds": [
+            5,
+            14,
+            59,
+            68
+          ],
+          "visible_size": [
+            54,
+            54
+          ]
+        },
+        {
+          "row": 0,
+          "col": 1,
+          "state": "grown_shut",
+          "visible_bounds": [
+            5,
+            14,
+            59,
+            68
+          ],
+          "visible_size": [
+            54,
+            54
+          ]
+        }
+      ]
+    },
+    "rootbound-entrance": {
+      "sheet": [
+        216,
+        144
+      ],
+      "cell": [
+        216,
+        144
+      ],
+      "columns": 1,
+      "rows": 1,
+      "gutter": 0,
+      "pivot": [
+        108,
+        140
+      ],
+      "pivot_type": "base",
+      "frame_count": 1,
+      "frames": [
+        {
+          "row": 0,
+          "col": 0,
+          "state": "entrance",
+          "visible_bounds": [
+            18,
+            32,
+            198,
+            140
+          ],
+          "visible_size": [
+            180,
+            108
+          ]
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,167 @@
+{
+  "file": "crow.png",
+  "cell_px": [
+    96,
+    96
+  ],
+  "atlas_px": [
+    384,
+    288
+  ],
+  "columns": 4,
+  "rows": 3,
+  "pivot_px": [
+    48,
+    48
+  ],
+  "frame_count": 10,
+  "states": {
+    "perch": [
+      0,
+      1
+    ],
+    "circle": [
+      2,
+      3,
+      4,
+      5
+    ],
+    "call": [
+      6,
+      7
+    ],
+    "swoop": [
+      8,
+      9
+    ],
+    "back": [
+      2,
+      3,
+      4,
+      5
+    ]
+  },
+  "frames": [
+    {
+      "index": 0,
+      "column": 0,
+      "row": 0,
+      "alpha_bounds_xywh": [
+        22,
+        22,
+        49,
+        44
+      ]
+    },
+    {
+      "index": 1,
+      "column": 1,
+      "row": 0,
+      "alpha_bounds_xywh": [
+        22,
+        24,
+        49,
+        43
+      ]
+    },
+    {
+      "index": 2,
+      "column": 2,
+      "row": 0,
+      "alpha_bounds_xywh": [
+        18,
+        8,
+        58,
+        55
+      ]
+    },
+    {
+      "index": 3,
+      "column": 3,
+      "row": 0,
+      "alpha_bounds_xywh": [
+        16,
+        27,
+        63,
+        39
+      ]
+    },
+    {
+      "index": 4,
+      "column": 0,
+      "row": 1,
+      "alpha_bounds_xywh": [
+        20,
+        23,
+        53,
+        43
+      ]
+    },
+    {
+      "index": 5,
+      "column": 1,
+      "row": 1,
+      "alpha_bounds_xywh": [
+        9,
+        25,
+        74,
+        38
+      ]
+    },
+    {
+      "index": 6,
+      "column": 2,
+      "row": 1,
+      "alpha_bounds_xywh": [
+        19,
+        6,
+        56,
+        56
+      ]
+    },
+    {
+      "index": 7,
+      "column": 3,
+      "row": 1,
+      "alpha_bounds_xywh": [
+        10,
+        23,
+        75,
+        38
+      ]
+    },
+    {
+      "index": 8,
+      "column": 0,
+      "row": 2,
+      "alpha_bounds_xywh": [
+        18,
+        24,
+        57,
+        38
+      ]
+    },
+    {
+      "index": 9,
+      "column": 1,
+      "row": 2,
+      "alpha_bounds_xywh": [
+        14,
+        22,
+        70,
+        38
+      ]
+    }
+  ],
+  "facing": "right; flip horizontally about the cell pivot for left",
+  "space": "body pivot at draw origin AFTER applying crow.gd high altitude offset, not ground shadow",
+  "game_scale": 0.6666666666666666,
+  "timing_ms_suggestion": {
+    "perch": 250,
+    "circle": 80,
+    "call": 120,
+    "swoop": 100,
+    "back": 80
+  },
+  "state_note": "game draws ground shadow, warning line, frozen/damage flash and movement; not baked in."
+}

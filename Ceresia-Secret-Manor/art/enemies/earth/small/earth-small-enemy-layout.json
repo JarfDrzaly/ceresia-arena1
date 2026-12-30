@@ -1,0 +1,855 @@
+{
+  "sampling": "nearest",
+  "alpha": "binary opaque/transparent; no ground shadows, damage flashes, warning lines, stars or labels in art",
+  "native_tile": [
+    36,
+    36
+  ],
+  "draw_scale": 0.6666666666666666,
+  "enemies": {
+    "moss-slime": {
+      "file": "moss-slime.png",
+      "atlas": [
+        256,
+        256
+      ],
+      "cell": [
+        64,
+        64
+      ],
+      "pivot": [
+        32,
+        56
+      ],
+      "state_frames_row_col": {
+        "wobble": [
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            2
+          ],
+          [
+            0,
+            3
+          ]
+        ],
+        "tell": [
+          [
+            1,
+            0
+          ],
+          [
+            1,
+            1
+          ]
+        ],
+        "hop": [
+          [
+            2,
+            0
+          ],
+          [
+            2,
+            1
+          ],
+          [
+            2,
+            2
+          ]
+        ],
+        "rest": [
+          [
+            3,
+            0
+          ],
+          [
+            3,
+            1
+          ]
+        ]
+      },
+      "frames": [
+        {
+          "state": "wobble",
+          "row": 0,
+          "col": 0,
+          "bounds": [
+            14,
+            24,
+            51,
+            56
+          ]
+        },
+        {
+          "state": "wobble",
+          "row": 0,
+          "col": 1,
+          "bounds": [
+            12,
+            25,
+            50,
+            56
+          ]
+        },
+        {
+          "state": "wobble",
+          "row": 0,
+          "col": 2,
+          "bounds": [
+            14,
+            22,
+            50,
+            56
+          ]
+        },
+        {
+          "state": "wobble",
+          "row": 0,
+          "col": 3,
+          "bounds": [
+            14,
+            21,
+            50,
+            56
+          ]
+        },
+        {
+          "state": "tell",
+          "row": 1,
+          "col": 0,
+          "bounds": [
+            12,
+            33,
+            51,
+            56
+          ]
+        },
+        {
+          "state": "tell",
+          "row": 1,
+          "col": 1,
+          "bounds": [
+            10,
+            35,
+            53,
+            56
+          ]
+        },
+        {
+          "state": "hop",
+          "row": 2,
+          "col": 0,
+          "bounds": [
+            14,
+            21,
+            50,
+            56
+          ]
+        },
+        {
+          "state": "hop",
+          "row": 2,
+          "col": 1,
+          "bounds": [
+            16,
+            17,
+            50,
+            56
+          ]
+        },
+        {
+          "state": "hop",
+          "row": 2,
+          "col": 2,
+          "bounds": [
+            16,
+            18,
+            48,
+            56
+          ]
+        },
+        {
+          "state": "rest",
+          "row": 3,
+          "col": 0,
+          "bounds": [
+            14,
+            21,
+            51,
+            56
+          ]
+        },
+        {
+          "state": "rest",
+          "row": 3,
+          "col": 1,
+          "bounds": [
+            12,
+            25,
+            52,
+            56
+          ]
+        }
+      ],
+      "actual_width_range": [
+        32,
+        43
+      ],
+      "actual_height_range": [
+        21,
+        39
+      ],
+      "facings": {
+        "atlas": "moss-slime-facings.png",
+        "size": [
+          192,
+          64
+        ],
+        "frames": [
+          {
+            "direction": "S",
+            "row": 0,
+            "col": 0,
+            "bounds": [
+              14,
+              24,
+              50,
+              56
+            ]
+          },
+          {
+            "direction": "E",
+            "row": 0,
+            "col": 1,
+            "bounds": [
+              16,
+              24,
+              48,
+              56
+            ]
+          },
+          {
+            "direction": "N",
+            "row": 0,
+            "col": 2,
+            "bounds": [
+              14,
+              24,
+              51,
+              56
+            ]
+          }
+        ]
+      },
+      "direction": "E action rows, mirror for W; separate S/E/N neutral stills. No N/S action rows.",
+      "engine_state_map": {
+        "rest": "rest or wobble for passive motion",
+        "tell": "tell",
+        "lunge": "hop"
+      },
+      "timing": "sync tell to existing warning timer, motion to current AI state, and release/impact to existing attack event. Suggested motion cadence 100\u2013140ms."
+    },
+    "sporecap": {
+      "file": "sporecap.png",
+      "atlas": [
+        256,
+        256
+      ],
+      "cell": [
+        64,
+        64
+      ],
+      "pivot": [
+        32,
+        56
+      ],
+      "state_frames_row_col": {
+        "shuffle": [
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            2
+          ],
+          [
+            0,
+            3
+          ]
+        ],
+        "swell": [
+          [
+            1,
+            0
+          ],
+          [
+            1,
+            1
+          ],
+          [
+            1,
+            2
+          ]
+        ],
+        "puff": [
+          [
+            2,
+            0
+          ],
+          [
+            2,
+            1
+          ]
+        ],
+        "rest": [
+          [
+            3,
+            0
+          ],
+          [
+            3,
+            1
+          ]
+        ]
+      },
+      "frames": [
+        {
+          "state": "shuffle",
+          "row": 0,
+          "col": 0,
+          "bounds": [
+            12,
+            22,
+            53,
+            56
+          ]
+        },
+        {
+          "state": "shuffle",
+          "row": 0,
+          "col": 1,
+          "bounds": [
+            14,
+            22,
+            54,
+            56
+          ]
+        },
+        {
+          "state": "shuffle",
+          "row": 0,
+          "col": 2,
+          "bounds": [
+            12,
+            22,
+            52,
+            56
+          ]
+        },
+        {
+          "state": "shuffle",
+          "row": 0,
+          "col": 3,
+          "bounds": [
+            14,
+            22,
+            54,
+            56
+          ]
+        },
+        {
+          "state": "swell",
+          "row": 1,
+          "col": 0,
+          "bounds": [
+            14,
+            22,
+            55,
+            56
+          ]
+        },
+        {
+          "state": "swell",
+          "row": 1,
+          "col": 1,
+          "bounds": [
+            14,
+            19,
+            55,
+            56
+          ]
+        },
+        {
+          "state": "swell",
+          "row": 1,
+          "col": 2,
+          "bounds": [
+            12,
+            17,
+            55,
+            56
+          ]
+        },
+        {
+          "state": "puff",
+          "row": 2,
+          "col": 0,
+          "bounds": [
+            12,
+            17,
+            55,
+            56
+          ]
+        },
+        {
+          "state": "puff",
+          "row": 2,
+          "col": 1,
+          "bounds": [
+            14,
+            22,
+            56,
+            56
+          ]
+        },
+        {
+          "state": "rest",
+          "row": 3,
+          "col": 0,
+          "bounds": [
+            14,
+            21,
+            55,
+            56
+          ]
+        },
+        {
+          "state": "rest",
+          "row": 3,
+          "col": 1,
+          "bounds": [
+            14,
+            22,
+            54,
+            56
+          ]
+        }
+      ],
+      "actual_width_range": [
+        40,
+        43
+      ],
+      "actual_height_range": [
+        34,
+        39
+      ],
+      "facings": {
+        "atlas": "sporecap-facings.png",
+        "size": [
+          192,
+          64
+        ],
+        "frames": [
+          {
+            "direction": "S",
+            "row": 0,
+            "col": 0,
+            "bounds": [
+              12,
+              20,
+              53,
+              56
+            ]
+          },
+          {
+            "direction": "E",
+            "row": 0,
+            "col": 1,
+            "bounds": [
+              12,
+              20,
+              54,
+              56
+            ]
+          },
+          {
+            "direction": "N",
+            "row": 0,
+            "col": 2,
+            "bounds": [
+              12,
+              20,
+              52,
+              56
+            ]
+          }
+        ]
+      },
+      "direction": "E action rows, mirror for W; separate S/E/N neutral stills. No N/S action rows.",
+      "engine_state_map": {
+        "walk": "shuffle",
+        "swell": "swell",
+        "puff": "puff + separate cloud",
+        "rest": "rest"
+      },
+      "timing": "sync tell to existing warning timer, motion to current AI state, and release/impact to existing attack event. Suggested motion cadence 100\u2013140ms."
+    },
+    "barkback-beetle": {
+      "file": "barkback-beetle.png",
+      "atlas": [
+        384,
+        384
+      ],
+      "cell": [
+        96,
+        96
+      ],
+      "pivot": [
+        48,
+        78
+      ],
+      "state_frames_row_col": {
+        "walk": [
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            2
+          ],
+          [
+            0,
+            3
+          ]
+        ],
+        "tell": [
+          [
+            1,
+            0
+          ],
+          [
+            1,
+            1
+          ]
+        ],
+        "charge": [
+          [
+            2,
+            0
+          ],
+          [
+            2,
+            1
+          ],
+          [
+            2,
+            2
+          ],
+          [
+            2,
+            3
+          ]
+        ],
+        "stun": [
+          [
+            3,
+            0
+          ],
+          [
+            3,
+            1
+          ]
+        ]
+      },
+      "frames": [
+        {
+          "state": "walk",
+          "row": 0,
+          "col": 0,
+          "bounds": [
+            18,
+            32,
+            79,
+            78
+          ]
+        },
+        {
+          "state": "walk",
+          "row": 0,
+          "col": 1,
+          "bounds": [
+            20,
+            33,
+            79,
+            78
+          ]
+        },
+        {
+          "state": "walk",
+          "row": 0,
+          "col": 2,
+          "bounds": [
+            16,
+            32,
+            76,
+            78
+          ]
+        },
+        {
+          "state": "walk",
+          "row": 0,
+          "col": 3,
+          "bounds": [
+            18,
+            33,
+            78,
+            78
+          ]
+        },
+        {
+          "state": "tell",
+          "row": 1,
+          "col": 0,
+          "bounds": [
+            20,
+            27,
+            78,
+            78
+          ]
+        },
+        {
+          "state": "tell",
+          "row": 1,
+          "col": 1,
+          "bounds": [
+            20,
+            23,
+            77,
+            78
+          ]
+        },
+        {
+          "state": "charge",
+          "row": 2,
+          "col": 0,
+          "bounds": [
+            16,
+            33,
+            79,
+            78
+          ]
+        },
+        {
+          "state": "charge",
+          "row": 2,
+          "col": 1,
+          "bounds": [
+            14,
+            33,
+            78,
+            78
+          ]
+        },
+        {
+          "state": "charge",
+          "row": 2,
+          "col": 2,
+          "bounds": [
+            12,
+            34,
+            79,
+            78
+          ]
+        },
+        {
+          "state": "charge",
+          "row": 2,
+          "col": 3,
+          "bounds": [
+            14,
+            34,
+            79,
+            78
+          ]
+        },
+        {
+          "state": "stun",
+          "row": 3,
+          "col": 0,
+          "bounds": [
+            16,
+            34,
+            79,
+            78
+          ]
+        },
+        {
+          "state": "stun",
+          "row": 3,
+          "col": 1,
+          "bounds": [
+            12,
+            37,
+            80,
+            78
+          ]
+        }
+      ],
+      "actual_width_range": [
+        57,
+        68
+      ],
+      "actual_height_range": [
+        41,
+        55
+      ],
+      "facings": {
+        "atlas": "barkback-beetle-facings.png",
+        "size": [
+          288,
+          96
+        ],
+        "frames": [
+          {
+            "direction": "S",
+            "row": 0,
+            "col": 0,
+            "bounds": [
+              18,
+              30,
+              77,
+              78
+            ]
+          },
+          {
+            "direction": "E",
+            "row": 0,
+            "col": 1,
+            "bounds": [
+              16,
+              32,
+              79,
+              78
+            ]
+          },
+          {
+            "direction": "N",
+            "row": 0,
+            "col": 2,
+            "bounds": [
+              16,
+              30,
+              78,
+              78
+            ]
+          }
+        ]
+      },
+      "direction": "E action rows, mirror for W; separate S/E/N neutral stills. No N/S action rows.",
+      "engine_state_map": {
+        "rest": "neutral still or walk if moving",
+        "tell": "tell",
+        "charge": "charge",
+        "stun": "stun",
+        "daze": "stun"
+      },
+      "timing": "sync tell to existing warning timer, motion to current AI state, and release/impact to existing attack event. Suggested motion cadence 100\u2013140ms."
+    },
+    "spore-cloud": {
+      "file": "spore-cloud.png",
+      "atlas": [
+        512,
+        64
+      ],
+      "cell": [
+        128,
+        64
+      ],
+      "pivot": [
+        64,
+        32
+      ],
+      "pivot_type": "center of independent ground-level puff effect",
+      "frames": [
+        {
+          "row": 0,
+          "col": 0,
+          "bounds": [
+            44,
+            20,
+            83,
+            43
+          ]
+        },
+        {
+          "row": 0,
+          "col": 1,
+          "bounds": [
+            27,
+            17,
+            101,
+            47
+          ]
+        },
+        {
+          "row": 0,
+          "col": 2,
+          "bounds": [
+            10,
+            13,
+            118,
+            51
+          ]
+        },
+        {
+          "row": 0,
+          "col": 3,
+          "bounds": [
+            18,
+            15,
+            109,
+            48
+          ]
+        }
+      ],
+      "state_frames_row_col": {
+        "puff": [
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            2
+          ],
+          [
+            0,
+            3
+          ]
+        ]
+      },
+      "timing": "small > expanding > widest > dispersing; sync current puff timer"
+    }
+  }
+}

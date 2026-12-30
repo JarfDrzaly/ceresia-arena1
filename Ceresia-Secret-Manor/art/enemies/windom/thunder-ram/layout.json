@@ -1,0 +1,1232 @@
+{
+  "cell": [
+    256,
+    256
+  ],
+  "pivot": [
+    128,
+    216
+  ],
+  "columns": 4,
+  "rows": 12,
+  "directions": {
+    "E": {
+      "atlas": "thunder-ram-e.png",
+      "states": {
+        "stand": [
+          {
+            "cell": [
+              0,
+              0
+            ],
+            "bounds": [
+              44,
+              41,
+              213,
+              216
+            ],
+            "air_lift_px": 0
+          },
+          {
+            "cell": [
+              1,
+              0
+            ],
+            "bounds": [
+              43,
+              41,
+              213,
+              216
+            ],
+            "air_lift_px": 0
+          }
+        ],
+        "paw_warning": [
+          {
+            "cell": [
+              0,
+              1
+            ],
+            "bounds": [
+              44,
+              41,
+              213,
+              216
+            ],
+            "air_lift_px": 0
+          },
+          {
+            "cell": [
+              1,
+              1
+            ],
+            "bounds": [
+              44,
+              41,
+              213,
+              216
+            ],
+            "air_lift_px": 0
+          },
+          {
+            "cell": [
+              2,
+              1
+            ],
+            "bounds": [
+              41,
+              52,
+              216,
+              216
+            ],
+            "air_lift_px": 0
+          }
+        ],
+        "air_charge": [
+          {
+            "cell": [
+              0,
+              2
+            ],
+            "bounds": [
+              40,
+              60,
+              216,
+              216
+            ],
+            "air_lift_px": 0
+          },
+          {
+            "cell": [
+              1,
+              2
+            ],
+            "bounds": [
+              40,
+              62,
+              216,
+              208
+            ],
+            "air_lift_px": 8
+          },
+          {
+            "cell": [
+              2,
+              2
+            ],
+            "bounds": [
+              36,
+              73,
+              221,
+              200
+            ],
+            "air_lift_px": 16
+          },
+          {
+            "cell": [
+              3,
+              2
+            ],
+            "bounds": [
+              33,
+              83,
+              223,
+              204
+            ],
+            "air_lift_px": 12
+          }
+        ],
+        "leap": [
+          {
+            "cell": [
+              0,
+              3
+            ],
+            "bounds": [
+              40,
+              54,
+              216,
+              200
+            ],
+            "air_lift_px": 16
+          },
+          {
+            "cell": [
+              1,
+              3
+            ],
+            "bounds": [
+              50,
+              55,
+              207,
+              193
+            ],
+            "air_lift_px": 23
+          },
+          {
+            "cell": [
+              2,
+              3
+            ],
+            "bounds": [
+              48,
+              56,
+              208,
+              207
+            ],
+            "air_lift_px": 9
+          }
+        ],
+        "landing": [
+          {
+            "cell": [
+              0,
+              4
+            ],
+            "bounds": [
+              42,
+              56,
+              214,
+              216
+            ],
+            "air_lift_px": 0
+          },
+          {
+            "cell": [
+              1,
+              4
+            ],
+            "bounds": [
+              42,
+              45,
+              215,
+              216
+            ],
+            "air_lift_px": 0
+          }
+        ],
+        "shield_call": [
+          {
+            "cell": [
+              0,
+              5
+            ],
+            "bounds": [
+              41,
+              40,
+              215,
+              216
+            ],
+            "air_lift_px": 0
+          },
+          {
+            "cell": [
+              1,
+              5
+            ],
+            "bounds": [
+              42,
+              40,
+              214,
+              216
+            ],
+            "air_lift_px": 0
+          },
+          {
+            "cell": [
+              2,
+              5
+            ],
+            "bounds": [
+              46,
+              29,
+              211,
+              216
+            ],
+            "air_lift_px": 0
+          }
+        ],
+        "worn_out": [
+          {
+            "cell": [
+              0,
+              6
+            ],
+            "bounds": [
+              40,
+              41,
+              216,
+              216
+            ],
+            "air_lift_px": 0
+          },
+          {
+            "cell": [
+              1,
+              6
+            ],
+            "bounds": [
+              39,
+              52,
+              218,
+              216
+            ],
+            "air_lift_px": 0
+          }
+        ],
+        "latchline_caught": [
+          {
+            "cell": [
+              0,
+              7
+            ],
+            "bounds": [
+              38,
+              38,
+              219,
+              216
+            ],
+            "air_lift_px": 0
+          },
+          {
+            "cell": [
+              1,
+              7
+            ],
+            "bounds": [
+              41,
+              43,
+              216,
+              216
+            ],
+            "air_lift_px": 0
+          }
+        ],
+        "frozen": [
+          {
+            "cell": [
+              0,
+              8
+            ],
+            "bounds": [
+              45,
+              38,
+              211,
+              216
+            ],
+            "air_lift_px": 0
+          }
+        ],
+        "hurt": [
+          {
+            "cell": [
+              0,
+              9
+            ],
+            "bounds": [
+              43,
+              46,
+              214,
+              216
+            ],
+            "air_lift_px": 0
+          }
+        ],
+        "ram_goes_down_rider_thrown": [
+          {
+            "cell": [
+              0,
+              10
+            ],
+            "bounds": [
+              43,
+              55,
+              214,
+              216
+            ],
+            "air_lift_px": 0
+          },
+          {
+            "cell": [
+              1,
+              10
+            ],
+            "bounds": [
+              44,
+              65,
+              213,
+              216
+            ],
+            "air_lift_px": 0
+          },
+          {
+            "cell": [
+              2,
+              10
+            ],
+            "bounds": [
+              38,
+              47,
+              218,
+              216
+            ],
+            "air_lift_px": 0
+          },
+          {
+            "cell": [
+              3,
+              10
+            ],
+            "bounds": [
+              31,
+              118,
+              225,
+              216
+            ],
+            "air_lift_px": 0
+          }
+        ],
+        "ram_at_peace": [
+          {
+            "cell": [
+              0,
+              11
+            ],
+            "bounds": [
+              45,
+              114,
+              212,
+              216
+            ],
+            "air_lift_px": 0
+          },
+          {
+            "cell": [
+              1,
+              11
+            ],
+            "bounds": [
+              39,
+              132,
+              217,
+              216
+            ],
+            "air_lift_px": 0
+          }
+        ]
+      }
+    },
+    "S": {
+      "atlas": "thunder-ram-s.png",
+      "states": {
+        "stand": [
+          {
+            "cell": [
+              0,
+              0
+            ],
+            "bounds": [
+              71,
+              39,
+              185,
+              216
+            ],
+            "air_lift_px": 0
+          },
+          {
+            "cell": [
+              1,
+              0
+            ],
+            "bounds": [
+              71,
+              40,
+              186,
+              216
+            ],
+            "air_lift_px": 0
+          }
+        ],
+        "paw_warning": [
+          {
+            "cell": [
+              0,
+              1
+            ],
+            "bounds": [
+              70,
+              40,
+              186,
+              216
+            ],
+            "air_lift_px": 0
+          },
+          {
+            "cell": [
+              1,
+              1
+            ],
+            "bounds": [
+              70,
+              40,
+              186,
+              216
+            ],
+            "air_lift_px": 0
+          },
+          {
+            "cell": [
+              2,
+              1
+            ],
+            "bounds": [
+              69,
+              49,
+              188,
+              216
+            ],
+            "air_lift_px": 0
+          }
+        ],
+        "air_charge": [
+          {
+            "cell": [
+              0,
+              2
+            ],
+            "bounds": [
+              66,
+              66,
+              190,
+              216
+            ],
+            "air_lift_px": 0
+          },
+          {
+            "cell": [
+              1,
+              2
+            ],
+            "bounds": [
+              67,
+              56,
+              189,
+              208
+            ],
+            "air_lift_px": 8
+          },
+          {
+            "cell": [
+              2,
+              2
+            ],
+            "bounds": [
+              66,
+              37,
+              191,
+              200
+            ],
+            "air_lift_px": 16
+          },
+          {
+            "cell": [
+              3,
+              2
+            ],
+            "bounds": [
+              66,
+              40,
+              191,
+              204
+            ],
+            "air_lift_px": 12
+          }
+        ],
+        "leap": [
+          {
+            "cell": [
+              0,
+              3
+            ],
+            "bounds": [
+              67,
+              36,
+              190,
+              200
+            ],
+            "air_lift_px": 16
+          },
+          {
+            "cell": [
+              1,
+              3
+            ],
+            "bounds": [
+              69,
+              61,
+              188,
+              193
+            ],
+            "air_lift_px": 23
+          },
+          {
+            "cell": [
+              2,
+              3
+            ],
+            "bounds": [
+              69,
+              44,
+              187,
+              207
+            ],
+            "air_lift_px": 9
+          }
+        ],
+        "landing": [
+          {
+            "cell": [
+              0,
+              4
+            ],
+            "bounds": [
+              67,
+              54,
+              189,
+              216
+            ],
+            "air_lift_px": 0
+          },
+          {
+            "cell": [
+              1,
+              4
+            ],
+            "bounds": [
+              67,
+              46,
+              190,
+              216
+            ],
+            "air_lift_px": 0
+          }
+        ],
+        "shield_call": [
+          {
+            "cell": [
+              0,
+              5
+            ],
+            "bounds": [
+              67,
+              41,
+              189,
+              216
+            ],
+            "air_lift_px": 0
+          },
+          {
+            "cell": [
+              1,
+              5
+            ],
+            "bounds": [
+              67,
+              40,
+              189,
+              216
+            ],
+            "air_lift_px": 0
+          },
+          {
+            "cell": [
+              2,
+              5
+            ],
+            "bounds": [
+              59,
+              25,
+              198,
+              216
+            ],
+            "air_lift_px": 0
+          }
+        ],
+        "worn_out": [
+          {
+            "cell": [
+              0,
+              6
+            ],
+            "bounds": [
+              56,
+              39,
+              200,
+              216
+            ],
+            "air_lift_px": 0
+          },
+          {
+            "cell": [
+              1,
+              6
+            ],
+            "bounds": [
+              58,
+              48,
+              198,
+              216
+            ],
+            "air_lift_px": 0
+          }
+        ],
+        "latchline_caught": [
+          {
+            "cell": [
+              0,
+              7
+            ],
+            "bounds": [
+              57,
+              38,
+              199,
+              216
+            ],
+            "air_lift_px": 0
+          },
+          {
+            "cell": [
+              1,
+              7
+            ],
+            "bounds": [
+              53,
+              35,
+              203,
+              216
+            ],
+            "air_lift_px": 0
+          }
+        ],
+        "frozen": [
+          {
+            "cell": [
+              0,
+              8
+            ],
+            "bounds": [
+              55,
+              31,
+              202,
+              216
+            ],
+            "air_lift_px": 0
+          }
+        ],
+        "hurt": [
+          {
+            "cell": [
+              0,
+              9
+            ],
+            "bounds": [
+              58,
+              35,
+              198,
+              216
+            ],
+            "air_lift_px": 0
+          }
+        ],
+        "ram_goes_down_rider_thrown": [
+          {
+            "cell": [
+              0,
+              10
+            ],
+            "bounds": [
+              53,
+              39,
+              204,
+              216
+            ],
+            "air_lift_px": 0
+          },
+          {
+            "cell": [
+              1,
+              10
+            ],
+            "bounds": [
+              51,
+              53,
+              205,
+              216
+            ],
+            "air_lift_px": 0
+          },
+          {
+            "cell": [
+              2,
+              10
+            ],
+            "bounds": [
+              39,
+              40,
+              218,
+              216
+            ],
+            "air_lift_px": 0
+          },
+          {
+            "cell": [
+              3,
+              10
+            ],
+            "bounds": [
+              32,
+              109,
+              225,
+              216
+            ],
+            "air_lift_px": 0
+          }
+        ],
+        "ram_at_peace": [
+          {
+            "cell": [
+              0,
+              11
+            ],
+            "bounds": [
+              51,
+              101,
+              205,
+              216
+            ],
+            "air_lift_px": 0
+          },
+          {
+            "cell": [
+              1,
+              11
+            ],
+            "bounds": [
+              50,
+              115,
+              207,
+              216
+            ],
+            "air_lift_px": 0
+          }
+        ]
+      }
+    },
+    "N": {
+      "atlas": "thunder-ram-n.png",
+      "states": {
+        "stand": [
+          {
+            "cell": [
+              0,
+              0
+            ],
+            "bounds": [
+              68,
+              39,
+              188,
+              216
+            ],
+            "air_lift_px": 0
+          },
+          {
+            "cell": [
+              1,
+              0
+            ],
+            "bounds": [
+              68,
+              39,
+              188,
+              216
+            ],
+            "air_lift_px": 0
+          }
+        ],
+        "paw_warning": [
+          {
+            "cell": [
+              0,
+              1
+            ],
+            "bounds": [
+              68,
+              39,
+              188,
+              216
+            ],
+            "air_lift_px": 0
+          },
+          {
+            "cell": [
+              1,
+              1
+            ],
+            "bounds": [
+              68,
+              39,
+              188,
+              216
+            ],
+            "air_lift_px": 0
+          },
+          {
+            "cell": [
+              2,
+              1
+            ],
+            "bounds": [
+              68,
+              47,
+              188,
+              216
+            ],
+            "air_lift_px": 0
+          }
+        ],
+        "air_charge": [
+          {
+            "cell": [
+              0,
+              2
+            ],
+            "bounds": [
+              67,
+              56,
+              190,
+              216
+            ],
+            "air_lift_px": 0
+          },
+          {
+            "cell": [
+              1,
+              2
+            ],
+            "bounds": [
+              68,
+              39,
+              189,
+              208
+            ],
+            "air_lift_px": 8
+          },
+          {
+            "cell": [
+              2,
+              2
+            ],
+            "bounds": [
+              68,
+              42,
+              189,
+              200
+            ],
+            "air_lift_px": 16
+          },
+          {
+            "cell": [
+              3,
+              2
+            ],
+            "bounds": [
+              66,
+              53,
+              190,
+              204
+            ],
+            "air_lift_px": 12
+          }
+        ],
+        "leap": [
+          {
+            "cell": [
+              0,
+              3
+            ],
+            "bounds": [
+              66,
+              31,
+              191,
+              200
+            ],
+            "air_lift_px": 16
+          },
+          {
+            "cell": [
+              1,
+              3
+            ],
+            "bounds": [
+              67,
+              59,
+              190,
+              193
+            ],
+            "air_lift_px": 23
+          },
+          {
+            "cell": [
+              2,
+              3
+            ],
+            "bounds": [
+              66,
+              35,
+              190,
+              207
+            ],
+            "air_lift_px": 9
+          }
+        ],
+        "landing": [
+          {
+            "cell": [
+              0,
+              4
+            ],
+            "bounds": [
+              65,
+              53,
+              192,
+              216
+            ],
+            "air_lift_px": 0
+          },
+          {
+            "cell": [
+              1,
+              4
+            ],
+            "bounds": [
+              67,
+              45,
+              190,
+              216
+            ],
+            "air_lift_px": 0
+          }
+        ],
+        "shield_call": [
+          {
+            "cell": [
+              0,
+              5
+            ],
+            "bounds": [
+              66,
+              44,
+              191,
+              216
+            ],
+            "air_lift_px": 0
+          },
+          {
+            "cell": [
+              1,
+              5
+            ],
+            "bounds": [
+              66,
+              43,
+              191,
+              216
+            ],
+            "air_lift_px": 0
+          },
+          {
+            "cell": [
+              2,
+              5
+            ],
+            "bounds": [
+              61,
+              8,
+              196,
+              216
+            ],
+            "air_lift_px": 0
+          }
+        ],
+        "worn_out": [
+          {
+            "cell": [
+              0,
+              6
+            ],
+            "bounds": [
+              63,
+              39,
+              194,
+              216
+            ],
+            "air_lift_px": 0
+          },
+          {
+            "cell": [
+              1,
+              6
+            ],
+            "bounds": [
+              56,
+              60,
+              201,
+              216
+            ],
+            "air_lift_px": 0
+          }
+        ],
+        "latchline_caught": [
+          {
+            "cell": [
+              0,
+              7
+            ],
+            "bounds": [
+              57,
+              30,
+              200,
+              216
+            ],
+            "air_lift_px": 0
+          },
+          {
+            "cell": [
+              1,
+              7
+            ],
+            "bounds": [
+              55,
+              36,
+              202,
+              216
+            ],
+            "air_lift_px": 0
+          }
+        ],
+        "frozen": [
+          {
+            "cell": [
+              0,
+              8
+            ],
+            "bounds": [
+              57,
+              26,
+              199,
+              216
+            ],
+            "air_lift_px": 0
+          }
+        ],
+        "hurt": [
+          {
+            "cell": [
+              0,
+              9
+            ],
+            "bounds": [
+              60,
+              19,
+              197,
+              216
+            ],
+            "air_lift_px": 0
+          }
+        ],
+        "ram_goes_down_rider_thrown": [
+          {
+            "cell": [
+              0,
+              10
+            ],
+            "bounds": [
+              54,
+              47,
+              203,
+              216
+            ],
+            "air_lift_px": 0
+          },
+          {
+            "cell": [
+              1,
+              10
+            ],
+            "bounds": [
+              50,
+              46,
+              207,
+              216
+            ],
+            "air_lift_px": 0
+          },
+          {
+            "cell": [
+              2,
+              10
+            ],
+            "bounds": [
+              24,
+              18,
+              233,
+              216
+            ],
+            "air_lift_px": 0
+          },
+          {
+            "cell": [
+              3,
+              10
+            ],
+            "bounds": [
+              19,
+              101,
+              238,
+              216
+            ],
+            "air_lift_px": 0
+          }
+        ],
+        "ram_at_peace": [
+          {
+            "cell": [
+              0,
+              11
+            ],
+            "bounds": [
+              54,
+              78,
+              203,
+              216
+            ],
+            "air_lift_px": 0
+          },
+          {
+            "cell": [
+              1,
+              11
+            ],
+            "bounds": [
+              50,
+              91,
+              207,
+              216
+            ],
+            "air_lift_px": 0
+          }
+        ]
+      }
+    }
+  }
+}

@@ -1,0 +1,629 @@
+{
+  "style": "Ceresia original JRPG native pixels",
+  "native_tile": [
+    36,
+    36
+  ],
+  "game_draw_scale": 0.6666666666666666,
+  "sampling": "nearest",
+  "alpha": "binary; no baked shadows",
+  "objects": {
+    "lightning-bolt": {
+      "file": "lightning-bolt.png",
+      "sheet": [
+        144,
+        180
+      ],
+      "cell": [
+        36,
+        180
+      ],
+      "columns": 4,
+      "rows": 1,
+      "pivot": [
+        18,
+        178
+      ],
+      "pivot_type": "base",
+      "loop": false,
+      "frame_count": 4,
+      "frames": [
+        {
+          "row": 0,
+          "col": 0,
+          "name": "strike_0",
+          "visible_bounds_xyxy": [
+            3,
+            1,
+            35,
+            178
+          ],
+          "visible_size": [
+            32,
+            177
+          ]
+        },
+        {
+          "row": 0,
+          "col": 1,
+          "name": "strike_1",
+          "visible_bounds_xyxy": [
+            3,
+            1,
+            35,
+            179
+          ],
+          "visible_size": [
+            32,
+            178
+          ]
+        },
+        {
+          "row": 0,
+          "col": 2,
+          "name": "strike_2",
+          "visible_bounds_xyxy": [
+            2,
+            1,
+            35,
+            179
+          ],
+          "visible_size": [
+            33,
+            178
+          ]
+        },
+        {
+          "row": 0,
+          "col": 3,
+          "name": "strike_3",
+          "visible_bounds_xyxy": [
+            3,
+            2,
+            35,
+            178
+          ],
+          "visible_size": [
+            32,
+            176
+          ]
+        }
+      ],
+      "frame_ms": 65
+    },
+    "scorch-flash": {
+      "file": "scorch-flash.png",
+      "sheet": [
+        324,
+        108
+      ],
+      "cell": [
+        108,
+        108
+      ],
+      "columns": 3,
+      "rows": 1,
+      "pivot": [
+        54,
+        54
+      ],
+      "pivot_type": "center",
+      "loop": false,
+      "frame_count": 3,
+      "frames": [
+        {
+          "row": 0,
+          "col": 0,
+          "name": "impact",
+          "visible_bounds_xyxy": [
+            20,
+            19,
+            89,
+            90
+          ],
+          "visible_size": [
+            69,
+            71
+          ]
+        },
+        {
+          "row": 0,
+          "col": 1,
+          "name": "flare",
+          "visible_bounds_xyxy": [
+            8,
+            9,
+            104,
+            105
+          ],
+          "visible_size": [
+            96,
+            96
+          ]
+        },
+        {
+          "row": 0,
+          "col": 2,
+          "name": "residual",
+          "visible_bounds_xyxy": [
+            2,
+            4,
+            103,
+            105
+          ],
+          "visible_size": [
+            101,
+            101
+          ]
+        }
+      ],
+      "frame_ms": [
+        60,
+        80,
+        110
+      ]
+    },
+    "shock-coil": {
+      "file": "shock-coil.png",
+      "sheet": [
+        180,
+        54
+      ],
+      "cell": [
+        36,
+        54
+      ],
+      "columns": 5,
+      "rows": 1,
+      "pivot": [
+        18,
+        52
+      ],
+      "pivot_type": "base",
+      "loop": false,
+      "frame_count": 5,
+      "frames": [
+        {
+          "row": 0,
+          "col": 0,
+          "name": "hum_0",
+          "visible_bounds_xyxy": [
+            4,
+            3,
+            33,
+            53
+          ],
+          "visible_size": [
+            29,
+            50
+          ]
+        },
+        {
+          "row": 0,
+          "col": 1,
+          "name": "hum_1",
+          "visible_bounds_xyxy": [
+            4,
+            3,
+            33,
+            53
+          ],
+          "visible_size": [
+            29,
+            50
+          ]
+        },
+        {
+          "row": 0,
+          "col": 2,
+          "name": "shock_0",
+          "visible_bounds_xyxy": [
+            3,
+            3,
+            33,
+            53
+          ],
+          "visible_size": [
+            30,
+            50
+          ]
+        },
+        {
+          "row": 0,
+          "col": 3,
+          "name": "shock_1",
+          "visible_bounds_xyxy": [
+            3,
+            3,
+            34,
+            53
+          ],
+          "visible_size": [
+            31,
+            50
+          ]
+        },
+        {
+          "row": 0,
+          "col": 4,
+          "name": "shock_2",
+          "visible_bounds_xyxy": [
+            3,
+            3,
+            34,
+            53
+          ],
+          "visible_size": [
+            31,
+            50
+          ]
+        }
+      ],
+      "state_frames": {
+        "hum": [
+          0,
+          1
+        ],
+        "shock": [
+          2,
+          3,
+          4
+        ]
+      },
+      "frame_ms": {
+        "hum": 160,
+        "shock": 65
+      }
+    },
+    "windom-door": {
+      "file": "windom-door.png",
+      "sheet": [
+        128,
+        64
+      ],
+      "cell": [
+        64,
+        64
+      ],
+      "columns": 2,
+      "rows": 1,
+      "pivot": [
+        32,
+        60
+      ],
+      "pivot_type": "base",
+      "loop": false,
+      "frame_count": 2,
+      "frames": [
+        {
+          "row": 0,
+          "col": 0,
+          "name": "shut",
+          "visible_bounds_xyxy": [
+            6,
+            6,
+            59,
+            60
+          ],
+          "visible_size": [
+            53,
+            54
+          ]
+        },
+        {
+          "row": 0,
+          "col": 1,
+          "name": "open",
+          "visible_bounds_xyxy": [
+            6,
+            6,
+            59,
+            60
+          ],
+          "visible_size": [
+            53,
+            54
+          ]
+        }
+      ]
+    },
+    "windom-boss-door": {
+      "file": "windom-boss-door.png",
+      "sheet": [
+        96,
+        96
+      ],
+      "cell": [
+        96,
+        96
+      ],
+      "columns": 1,
+      "rows": 1,
+      "pivot": [
+        48,
+        92
+      ],
+      "pivot_type": "base",
+      "loop": false,
+      "frame_count": 1,
+      "frames": [
+        {
+          "row": 0,
+          "col": 0,
+          "name": "crown_shut",
+          "visible_bounds_xyxy": [
+            11,
+            3,
+            86,
+            91
+          ],
+          "visible_size": [
+            75,
+            88
+          ]
+        }
+      ]
+    },
+    "frost-panther": {
+      "file": "frost-panther.png",
+      "sheet": [
+        384,
+        192
+      ],
+      "cell": [
+        96,
+        64
+      ],
+      "columns": 4,
+      "rows": 3,
+      "pivot": [
+        48,
+        55
+      ],
+      "pivot_type": "base",
+      "loop": true,
+      "frame_count": 12,
+      "frames": [
+        {
+          "row": 0,
+          "col": 0,
+          "name": "S_run_0",
+          "visible_bounds_xyxy": [
+            33,
+            2,
+            63,
+            55
+          ],
+          "visible_size": [
+            30,
+            53
+          ]
+        },
+        {
+          "row": 0,
+          "col": 1,
+          "name": "S_run_1",
+          "visible_bounds_xyxy": [
+            34,
+            7,
+            62,
+            55
+          ],
+          "visible_size": [
+            28,
+            48
+          ]
+        },
+        {
+          "row": 0,
+          "col": 2,
+          "name": "S_run_2",
+          "visible_bounds_xyxy": [
+            34,
+            2,
+            62,
+            55
+          ],
+          "visible_size": [
+            28,
+            53
+          ]
+        },
+        {
+          "row": 0,
+          "col": 3,
+          "name": "S_run_3",
+          "visible_bounds_xyxy": [
+            34,
+            8,
+            63,
+            55
+          ],
+          "visible_size": [
+            29,
+            47
+          ]
+        },
+        {
+          "row": 1,
+          "col": 0,
+          "name": "E_run_0",
+          "visible_bounds_xyxy": [
+            4,
+            11,
+            92,
+            55
+          ],
+          "visible_size": [
+            88,
+            44
+          ]
+        },
+        {
+          "row": 1,
+          "col": 1,
+          "name": "E_run_1",
+          "visible_bounds_xyxy": [
+            8,
+            7,
+            88,
+            55
+          ],
+          "visible_size": [
+            80,
+            48
+          ]
+        },
+        {
+          "row": 1,
+          "col": 2,
+          "name": "E_run_2",
+          "visible_bounds_xyxy": [
+            5,
+            8,
+            91,
+            55
+          ],
+          "visible_size": [
+            86,
+            47
+          ]
+        },
+        {
+          "row": 1,
+          "col": 3,
+          "name": "E_run_3",
+          "visible_bounds_xyxy": [
+            5,
+            13,
+            92,
+            55
+          ],
+          "visible_size": [
+            87,
+            42
+          ]
+        },
+        {
+          "row": 2,
+          "col": 0,
+          "name": "N_run_0",
+          "visible_bounds_xyxy": [
+            34,
+            6,
+            62,
+            59
+          ],
+          "visible_size": [
+            28,
+            53
+          ]
+        },
+        {
+          "row": 2,
+          "col": 1,
+          "name": "N_run_1",
+          "visible_bounds_xyxy": [
+            35,
+            9,
+            61,
+            59
+          ],
+          "visible_size": [
+            26,
+            50
+          ]
+        },
+        {
+          "row": 2,
+          "col": 2,
+          "name": "N_run_2",
+          "visible_bounds_xyxy": [
+            35,
+            7,
+            62,
+            59
+          ],
+          "visible_size": [
+            27,
+            52
+          ]
+        },
+        {
+          "row": 2,
+          "col": 3,
+          "name": "N_run_3",
+          "visible_bounds_xyxy": [
+            34,
+            7,
+            63,
+            59
+          ],
+          "visible_size": [
+            29,
+            52
+          ]
+        }
+      ],
+      "frame_ms": 90,
+      "direction_rows": [
+        "S",
+        "E",
+        "N"
+      ],
+      "west": "mirror E around x48"
+    },
+    "ice-prowler-stand": {
+      "file": "ice-prowler-stand.png",
+      "sheet": [
+        128,
+        64
+      ],
+      "cell": [
+        64,
+        64
+      ],
+      "columns": 2,
+      "rows": 1,
+      "pivot": [
+        32,
+        60
+      ],
+      "pivot_type": "base",
+      "loop": false,
+      "frame_count": 2,
+      "frames": [
+        {
+          "row": 0,
+          "col": 0,
+          "name": "without",
+          "visible_bounds_xyxy": [
+            11,
+            31,
+            54,
+            61
+          ],
+          "visible_size": [
+            43,
+            30
+          ]
+        },
+        {
+          "row": 0,
+          "col": 1,
+          "name": "with",
+          "visible_bounds_xyxy": [
+            11,
+            26,
+            54,
+            61
+          ],
+          "visible_size": [
+            43,
+            35
+          ]
+        }
+      ]
+    }
+  }
+}

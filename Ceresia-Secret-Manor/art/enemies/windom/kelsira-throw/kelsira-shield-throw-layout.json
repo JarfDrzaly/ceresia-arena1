@@ -1,0 +1,784 @@
+{
+  "version": 1,
+  "cell": [
+    160,
+    160
+  ],
+  "pivot": [
+    80,
+    133
+  ],
+  "world_scale": 0.6666666666666666,
+  "sampling": "nearest",
+  "facing_order": [
+    "S",
+    "E",
+    "N"
+  ],
+  "direction_note": "True S,E,N as in Water Kelsira atlas; W may mirror E if acceptable, but shield handedness changes.",
+  "source": "Approved Kelsira Water atlas and revised original reference, supplemental Windom on-foot combat art only.",
+  "timing": "Art poses only. Use existing game timing, hit logic and projectile physics unchanged. The flying shield is an independent actor.",
+  "shield_ownership": {
+    "draw_back": [
+      true,
+      true
+    ],
+    "throw": [
+      true,
+      false
+    ],
+    "watch_empty": [
+      false,
+      false,
+      false,
+      false
+    ],
+    "catch": [
+      false,
+      true
+    ]
+  },
+  "directions": {
+    "S": {
+      "file": "kelsira-shield-throw-s.png",
+      "cell": [
+        160,
+        160
+      ],
+      "sheet": [
+        640,
+        640
+      ],
+      "pivot": [
+        80,
+        133
+      ],
+      "state_frames_row_col": {
+        "draw_back": [
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            1
+          ]
+        ],
+        "throw": [
+          [
+            1,
+            0
+          ],
+          [
+            1,
+            1
+          ]
+        ],
+        "watch_empty": [
+          [
+            2,
+            0
+          ],
+          [
+            2,
+            1
+          ],
+          [
+            2,
+            2
+          ],
+          [
+            2,
+            3
+          ]
+        ],
+        "catch": [
+          [
+            3,
+            0
+          ],
+          [
+            3,
+            1
+          ]
+        ]
+      },
+      "frames": [
+        {
+          "state": "draw_back",
+          "row": 0,
+          "col": 0,
+          "alpha_bounds": [
+            50,
+            33,
+            112,
+            133
+          ],
+          "visible_width_px": 62,
+          "visible_height_px": 100,
+          "shield_held": true,
+          "sha256": "669d2c881fc46eeec5dfc6d7b4cf0aad6dda049dede052e78efa8e818d4298ab"
+        },
+        {
+          "state": "draw_back",
+          "row": 0,
+          "col": 1,
+          "alpha_bounds": [
+            49,
+            34,
+            121,
+            133
+          ],
+          "visible_width_px": 72,
+          "visible_height_px": 99,
+          "shield_held": true,
+          "sha256": "29d44772460911ed2a750c85514779d431b5650ea97763b0dcfc1165c2ea56e8"
+        },
+        {
+          "state": "throw",
+          "row": 1,
+          "col": 0,
+          "alpha_bounds": [
+            49,
+            35,
+            124,
+            133
+          ],
+          "visible_width_px": 75,
+          "visible_height_px": 98,
+          "shield_held": true,
+          "sha256": "b41ac55a221f8a5ec1477b33c16db52949c19300f512d83ccdd15aa8d534bfe4"
+        },
+        {
+          "state": "throw",
+          "row": 1,
+          "col": 1,
+          "alpha_bounds": [
+            48,
+            35,
+            117,
+            133
+          ],
+          "visible_width_px": 69,
+          "visible_height_px": 98,
+          "shield_held": false,
+          "sha256": "d552b8b31caa789a29da0b1db3d8a5946c1af90a10c9d108a42fe81d3fa6f8ee"
+        },
+        {
+          "state": "watch_empty",
+          "row": 2,
+          "col": 0,
+          "alpha_bounds": [
+            50,
+            34,
+            118,
+            133
+          ],
+          "visible_width_px": 68,
+          "visible_height_px": 99,
+          "shield_held": false,
+          "sha256": "a42c90391e631828e3241f4d189b767dc125b031a2a7fbfe4011322fbd20223e"
+        },
+        {
+          "state": "watch_empty",
+          "row": 2,
+          "col": 1,
+          "alpha_bounds": [
+            51,
+            34,
+            107,
+            133
+          ],
+          "visible_width_px": 56,
+          "visible_height_px": 99,
+          "shield_held": false,
+          "sha256": "f04c31a633cdcabaf9cedd85d13b9cfe323948a563534cf8d4e5f85783d1df45"
+        },
+        {
+          "state": "watch_empty",
+          "row": 2,
+          "col": 2,
+          "alpha_bounds": [
+            52,
+            33,
+            112,
+            133
+          ],
+          "visible_width_px": 60,
+          "visible_height_px": 100,
+          "shield_held": false,
+          "sha256": "7e046d3af43d90ba52a183d51624d48f6fb6a4be7d3a245cf74dfe2f5490213d"
+        },
+        {
+          "state": "watch_empty",
+          "row": 2,
+          "col": 3,
+          "alpha_bounds": [
+            49,
+            33,
+            109,
+            133
+          ],
+          "visible_width_px": 60,
+          "visible_height_px": 100,
+          "shield_held": false,
+          "sha256": "d9b133846c423214b230eccd129421a66a38091ba84b97c57052c542d56c900a"
+        },
+        {
+          "state": "catch",
+          "row": 3,
+          "col": 0,
+          "alpha_bounds": [
+            49,
+            34,
+            117,
+            133
+          ],
+          "visible_width_px": 68,
+          "visible_height_px": 99,
+          "shield_held": false,
+          "sha256": "b629137d6c75408b80a767bd9ec0da0613d540956957968c3ad059ba2a51a6e7"
+        },
+        {
+          "state": "catch",
+          "row": 3,
+          "col": 1,
+          "alpha_bounds": [
+            51,
+            34,
+            113,
+            133
+          ],
+          "visible_width_px": 62,
+          "visible_height_px": 99,
+          "shield_held": true,
+          "sha256": "132fad38dbec4c709c5a4f45731ac8ceec4ea49e58a21c8991610d8492a6ddd3"
+        }
+      ]
+    },
+    "E": {
+      "file": "kelsira-shield-throw-e.png",
+      "cell": [
+        160,
+        160
+      ],
+      "sheet": [
+        640,
+        640
+      ],
+      "pivot": [
+        80,
+        133
+      ],
+      "state_frames_row_col": {
+        "draw_back": [
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            1
+          ]
+        ],
+        "throw": [
+          [
+            1,
+            0
+          ],
+          [
+            1,
+            1
+          ]
+        ],
+        "watch_empty": [
+          [
+            2,
+            0
+          ],
+          [
+            2,
+            1
+          ],
+          [
+            2,
+            2
+          ],
+          [
+            2,
+            3
+          ]
+        ],
+        "catch": [
+          [
+            3,
+            0
+          ],
+          [
+            3,
+            1
+          ]
+        ]
+      },
+      "frames": [
+        {
+          "state": "draw_back",
+          "row": 0,
+          "col": 0,
+          "alpha_bounds": [
+            45,
+            33,
+            112,
+            133
+          ],
+          "visible_width_px": 67,
+          "visible_height_px": 100,
+          "shield_held": true,
+          "sha256": "23c5f599b2f30d33617a58be996d7f1a90efaafd50e9353059efca41bb0b07ae"
+        },
+        {
+          "state": "draw_back",
+          "row": 0,
+          "col": 1,
+          "alpha_bounds": [
+            38,
+            34,
+            111,
+            133
+          ],
+          "visible_width_px": 73,
+          "visible_height_px": 99,
+          "shield_held": true,
+          "sha256": "c92584e59175f9ced3f23a70ce71d7604e1fdcb9e41e37cb93c7717879d675db"
+        },
+        {
+          "state": "throw",
+          "row": 1,
+          "col": 0,
+          "alpha_bounds": [
+            42,
+            37,
+            130,
+            133
+          ],
+          "visible_width_px": 88,
+          "visible_height_px": 96,
+          "shield_held": true,
+          "sha256": "1f7e6796d6737a9145178dd9af818363eaa5c84a7be30b46d8103a514db724d7"
+        },
+        {
+          "state": "throw",
+          "row": 1,
+          "col": 1,
+          "alpha_bounds": [
+            43,
+            38,
+            129,
+            133
+          ],
+          "visible_width_px": 86,
+          "visible_height_px": 95,
+          "shield_held": false,
+          "sha256": "15815239be0ea33248b5e400ccc734de16840d69f4b49767305c17aacade23dc"
+        },
+        {
+          "state": "watch_empty",
+          "row": 2,
+          "col": 0,
+          "alpha_bounds": [
+            47,
+            37,
+            131,
+            133
+          ],
+          "visible_width_px": 84,
+          "visible_height_px": 96,
+          "shield_held": false,
+          "sha256": "230330ac3597f4976ed654a54971faf1d5212317c135dafb78af1888648211e8"
+        },
+        {
+          "state": "watch_empty",
+          "row": 2,
+          "col": 1,
+          "alpha_bounds": [
+            44,
+            33,
+            119,
+            133
+          ],
+          "visible_width_px": 75,
+          "visible_height_px": 100,
+          "shield_held": false,
+          "sha256": "aa1fe620d3da533f2106c455d8f1a4bc7d7aa50604749853bce2e5ca3ef83671"
+        },
+        {
+          "state": "watch_empty",
+          "row": 2,
+          "col": 2,
+          "alpha_bounds": [
+            45,
+            32,
+            112,
+            133
+          ],
+          "visible_width_px": 67,
+          "visible_height_px": 101,
+          "shield_held": false,
+          "sha256": "3611910db1094eb5727d7db28d1256170bbecd6b8fa1abda35c255e5a369c5e2"
+        },
+        {
+          "state": "watch_empty",
+          "row": 2,
+          "col": 3,
+          "alpha_bounds": [
+            44,
+            31,
+            112,
+            133
+          ],
+          "visible_width_px": 68,
+          "visible_height_px": 102,
+          "shield_held": false,
+          "sha256": "399d8b098db563b40f83a38e2af0308c684b67916c673fd5cc1400e7acd55f08"
+        },
+        {
+          "state": "catch",
+          "row": 3,
+          "col": 0,
+          "alpha_bounds": [
+            44,
+            32,
+            125,
+            133
+          ],
+          "visible_width_px": 81,
+          "visible_height_px": 101,
+          "shield_held": false,
+          "sha256": "5f60159c0a46e20964ef2161252e2bb7ff877ced78a9f9f8e0074120d5d352f4"
+        },
+        {
+          "state": "catch",
+          "row": 3,
+          "col": 1,
+          "alpha_bounds": [
+            43,
+            32,
+            114,
+            133
+          ],
+          "visible_width_px": 71,
+          "visible_height_px": 101,
+          "shield_held": true,
+          "sha256": "6254a49d042bcad97466b060057f1355033ed5ce8bf2ee7fe8c8c4d9449d3fb1"
+        }
+      ]
+    },
+    "N": {
+      "file": "kelsira-shield-throw-n.png",
+      "cell": [
+        160,
+        160
+      ],
+      "sheet": [
+        640,
+        640
+      ],
+      "pivot": [
+        80,
+        133
+      ],
+      "state_frames_row_col": {
+        "draw_back": [
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            1
+          ]
+        ],
+        "throw": [
+          [
+            1,
+            0
+          ],
+          [
+            1,
+            1
+          ]
+        ],
+        "watch_empty": [
+          [
+            2,
+            0
+          ],
+          [
+            2,
+            1
+          ],
+          [
+            2,
+            2
+          ],
+          [
+            2,
+            3
+          ]
+        ],
+        "catch": [
+          [
+            3,
+            0
+          ],
+          [
+            3,
+            1
+          ]
+        ]
+      },
+      "frames": [
+        {
+          "state": "draw_back",
+          "row": 0,
+          "col": 0,
+          "alpha_bounds": [
+            43,
+            33,
+            113,
+            133
+          ],
+          "visible_width_px": 70,
+          "visible_height_px": 100,
+          "shield_held": true,
+          "sha256": "16c341789a081cb8a76a4bc34e4575da18e89dec823e243c1d23a3525040f615"
+        },
+        {
+          "state": "draw_back",
+          "row": 0,
+          "col": 1,
+          "alpha_bounds": [
+            37,
+            33,
+            122,
+            133
+          ],
+          "visible_width_px": 85,
+          "visible_height_px": 100,
+          "shield_held": true,
+          "sha256": "8179ad8f45c03916f23394bcb32ecf6dddd4fd1530a15eb13ef4b3898876c99b"
+        },
+        {
+          "state": "throw",
+          "row": 1,
+          "col": 0,
+          "alpha_bounds": [
+            45,
+            33,
+            126,
+            133
+          ],
+          "visible_width_px": 81,
+          "visible_height_px": 100,
+          "shield_held": true,
+          "sha256": "36cacb77bf1f528cf60305c7411c306e5436d2506cf75f6dd46ea4986c0079ed"
+        },
+        {
+          "state": "throw",
+          "row": 1,
+          "col": 1,
+          "alpha_bounds": [
+            48,
+            33,
+            133,
+            133
+          ],
+          "visible_width_px": 85,
+          "visible_height_px": 100,
+          "shield_held": false,
+          "sha256": "546d041ea6d61dc3575bfebd5af302f8d67faddb20be2e1a3fd70f2f3dd50c4f"
+        },
+        {
+          "state": "watch_empty",
+          "row": 2,
+          "col": 0,
+          "alpha_bounds": [
+            50,
+            33,
+            128,
+            133
+          ],
+          "visible_width_px": 78,
+          "visible_height_px": 100,
+          "shield_held": false,
+          "sha256": "1588d5130943eda2fcf3b9cd1e7eb3cdeb10465dc0dc2eaf279ff2fc0e96b718"
+        },
+        {
+          "state": "watch_empty",
+          "row": 2,
+          "col": 1,
+          "alpha_bounds": [
+            53,
+            33,
+            117,
+            133
+          ],
+          "visible_width_px": 64,
+          "visible_height_px": 100,
+          "shield_held": false,
+          "sha256": "3ec9b9e181d31dd7ee2e08172daed22a4ae06532ceb3ff0ab23af504b82d05e1"
+        },
+        {
+          "state": "watch_empty",
+          "row": 2,
+          "col": 2,
+          "alpha_bounds": [
+            50,
+            33,
+            115,
+            133
+          ],
+          "visible_width_px": 65,
+          "visible_height_px": 100,
+          "shield_held": false,
+          "sha256": "e723efff666e104b1220ad8ec0b3d9f4e5d7fa7ed639b103351190a83164a87b"
+        },
+        {
+          "state": "watch_empty",
+          "row": 2,
+          "col": 3,
+          "alpha_bounds": [
+            51,
+            33,
+            116,
+            133
+          ],
+          "visible_width_px": 65,
+          "visible_height_px": 100,
+          "shield_held": false,
+          "sha256": "04ae1ca57c92d3b1b60e0e6ceeb55efdc3e2abe4ada34a51bf9ec69660bbd843"
+        },
+        {
+          "state": "catch",
+          "row": 3,
+          "col": 0,
+          "alpha_bounds": [
+            52,
+            33,
+            122,
+            133
+          ],
+          "visible_width_px": 70,
+          "visible_height_px": 100,
+          "shield_held": false,
+          "sha256": "912381b25f9562484271e17af2f35bda18c64fc617b7d7ffde856f86ed7822f8"
+        },
+        {
+          "state": "catch",
+          "row": 3,
+          "col": 1,
+          "alpha_bounds": [
+            40,
+            33,
+            111,
+            133
+          ],
+          "visible_width_px": 71,
+          "visible_height_px": 100,
+          "shield_held": true,
+          "sha256": "1636c66dc1014be83aa1dc82854fae37a675230cf1865e1bcf5fd5380638fbeb"
+        }
+      ]
+    }
+  },
+  "projectile": {
+    "file": "kelsira-shield-flight.png",
+    "cell": [
+      40,
+      40
+    ],
+    "sheet": [
+      160,
+      40
+    ],
+    "pivot": [
+      20,
+      20
+    ],
+    "state_frames_row_col": {
+      "spin": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          2
+        ],
+        [
+          0,
+          3
+        ]
+      ]
+    },
+    "frames": [
+      {
+        "row": 0,
+        "col": 0,
+        "alpha_bounds": [
+          9,
+          2,
+          30,
+          38
+        ],
+        "visible_width_px": 21,
+        "visible_height_px": 36,
+        "sha256": "7881d3c70619bbaa944da597a9e1cc3e5fe965dcfeb742c6622141d0cd1bc782"
+      },
+      {
+        "row": 0,
+        "col": 1,
+        "alpha_bounds": [
+          12,
+          2,
+          27,
+          38
+        ],
+        "visible_width_px": 15,
+        "visible_height_px": 36,
+        "sha256": "009a9714d6167f840c5035269172dcb7c70f6ae3d3bdb04d3b7268d164114c3e"
+      },
+      {
+        "row": 0,
+        "col": 2,
+        "alpha_bounds": [
+          16,
+          2,
+          24,
+          38
+        ],
+        "visible_width_px": 8,
+        "visible_height_px": 36,
+        "sha256": "e44061f84d55c4b97b2b86e95629f063acb4b0182fe1a605e7cf52710202afd4"
+      },
+      {
+        "row": 0,
+        "col": 3,
+        "alpha_bounds": [
+          11,
+          2,
+          28,
+          38
+        ],
+        "visible_width_px": 17,
+        "visible_height_px": 36,
+        "sha256": "bd6e9e1e79802963825cf47305ddf5e447dd73e28bc12eafbde9b60c70ccc1c3"
+      }
+    ],
+    "description": "Follows game projectile path; visual 4-frame spin. Independent from Kelsira; draw only during empty-hand actor phases."
+  }
+}

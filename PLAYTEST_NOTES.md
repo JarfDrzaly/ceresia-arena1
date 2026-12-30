@@ -1,12 +1,40 @@
-# Playtest notes: updated December 28, 2026
+# Playtest notes: updated December 30, 2026
 
-New this time: the **[Bandit Hideout](Ceresia-Bandit-Hideout/)**, the first level of the game: nine rooms, five kinds of enemies and the Aurora Crystal. It is the newest build of the whole game, with the Fayrock roads and the Ice, Fire and Earth Dungeons inside, and with ChatGPT's sprites from PRs 17 to 26 already in it. Jared playtested the first two versions, and this is version 3.1 with those notes and the cutscene at the gold built in.
+New this time: **[Stolzar's Labyrinth](Ceresia-Labyrinth/)**, the final dungeon, and the **[Secret Manor](Ceresia-Secret-Manor/)**, the hidden one. Jared played both on December 30 and approved them. Each holds the whole game so far: the hideout, the Fayrock roads and the Earth, Ice, Fire, Water, Light, Windom, Nature and Dark Dungeons. They are the first builds with Nature and Dark together. The two are not merged with each other yet.
+
+| Stolzar's Labyrinth | The Secret Manor |
+|---|---|
+| ![Labyrinth](docs/pictures/labyrinth-overview.png) | ![Manor](docs/pictures/secret-manor-overview.png) |
+
+[LABYRINTH_NOTES.md](Ceresia-Labyrinth/LABYRINTH_NOTES.md) and [SECRET_MANOR_NOTES.md](Ceresia-Secret-Manor/SECRET_MANOR_NOTES.md) explain the rooms, the bosses and the "Start at" slider (View / F1).
+
+## Next for ChatGPT
+
+### 1. The Prison Dungeon
+Build it in a copy of **Ceresia-Labyrinth**, in a new folder. Jared has the room layouts. These points keep the later merge with the manor small:
+
+- Put the prison's code in its own scripts and change as little as possible in `roads.gd`, `roads_level.gd`, `pictures.gd` and `foundry_tuning.gd`. The labyrinth and the manor both change those files too.
+- Already used, so pick others: "Start at" numbers 0 to 145, room names starting with LAB and MANOR, and the way signs from ㉪ to ㉴ (labyrinth) and ㉵ to ㉾ and ㈠ to ㈤ (manor).
+- The camera is 20% closer in normal rooms (zoom 1.2) and 10% farther back in boss rooms (zoom 0.9).
+- The prison's song is `assets/music/dungeons/prison-iron-watch.ogg` on `main`, a finished loop.
+
+### 2. Animations from Jared's playtest
+Jared has the full checklist. These come first:
+
+- **Stolzar:** he has one still picture per facing, so he slides through the fight. He needs his poses as a ghost and without the ghost effect.
+- **The wyvern:** upper half only, with wings, neck, head and claw as separate pieces.
+- **Stone Golem:** the walks toward the screen and away barely move the legs. Four new frames each.
+- **Stone Colossus:** it only has a view toward the screen. It needs a walk away and to the side.
+
+## All builds
 
 Jared tested and approved the other builds. The beach demo's look is still the visual focus.
 
 | Build | What it is | Start it with |
 |---|---|---|
-| **[Bandit Hideout 3.1](Ceresia-Bandit-Hideout/)** | **Newest, work from this one.** The Bandit Hideout, plus the roads and all three dungeons | `Play Bandit Hideout.bat` |
+| **[Stolzar's Labyrinth 1](Ceresia-Labyrinth/)** | **Newest, work from this one.** The final dungeon, plus every dungeon above | `Play Labyrinth.bat` |
+| **[Secret Manor 1.1](Ceresia-Secret-Manor/)** | **Newest.** The secret dungeon, plus every dungeon above | `Play Secret Manor.bat` |
+| [Bandit Hideout 3.1](Ceresia-Bandit-Hideout/) | Older. The Bandit Hideout, plus the roads and all three dungeons | `Play Bandit Hideout.bat` |
 | [Earth Dungeon 2.3](Ceresia-Earth-Dungeon/) | Older. The Earth Dungeon, plus the roads and the Ice and Fire Dungeons with an extra floor each | `Play Earth Dungeon.bat` |
 | [Fire Dungeon 2](Ceresia-Fire-Dungeon/) | Older. The Fayrock roads, the Ice Dungeon and the Fire Dungeon in one level | `Play Fire Dungeon.bat` |
 | **[Beach Cove 2](Ceresia-Beach-Cove/)** | **The visual focus.** One painted room | `Play Beach Cove.bat` |

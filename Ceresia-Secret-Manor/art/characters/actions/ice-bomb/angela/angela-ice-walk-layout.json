@@ -1,0 +1,456 @@
+{
+  "image": "angela-ice-walk.png",
+  "cell_px": [
+    96,
+    96
+  ],
+  "size_px": [
+    384,
+    768
+  ],
+  "pivot_xy": [
+    48,
+    78
+  ],
+  "hero_scale": 0.6666666666666666,
+  "sampling": "nearest",
+  "frames_per_row": 4,
+  "row_order": [
+    "S",
+    "SE",
+    "E",
+    "NE",
+    "N",
+    "NW",
+    "W",
+    "SW"
+  ],
+  "rows": [
+    {
+      "row": 0,
+      "facing": "S",
+      "action": "ice_walk",
+      "mirrored": false,
+      "loop": true,
+      "frames": [
+        {
+          "column": 0,
+          "phase": "left skid",
+          "duration_ms": 85,
+          "bounds_xywh": [
+            29,
+            21,
+            38,
+            57
+          ]
+        },
+        {
+          "column": 1,
+          "phase": "passing",
+          "duration_ms": 65,
+          "bounds_xywh": [
+            30,
+            24,
+            39,
+            54
+          ]
+        },
+        {
+          "column": 2,
+          "phase": "right skid",
+          "duration_ms": 85,
+          "bounds_xywh": [
+            29,
+            21,
+            41,
+            57
+          ]
+        },
+        {
+          "column": 3,
+          "phase": "passing",
+          "duration_ms": 65,
+          "bounds_xywh": [
+            30,
+            24,
+            37,
+            54
+          ]
+        }
+      ]
+    },
+    {
+      "row": 1,
+      "facing": "SE",
+      "action": "ice_walk",
+      "mirrored": false,
+      "loop": true,
+      "frames": [
+        {
+          "column": 0,
+          "phase": "left skid",
+          "duration_ms": 85,
+          "bounds_xywh": [
+            27,
+            22,
+            39,
+            56
+          ]
+        },
+        {
+          "column": 1,
+          "phase": "passing",
+          "duration_ms": 65,
+          "bounds_xywh": [
+            27,
+            24,
+            37,
+            54
+          ]
+        },
+        {
+          "column": 2,
+          "phase": "right skid",
+          "duration_ms": 85,
+          "bounds_xywh": [
+            27,
+            23,
+            40,
+            55
+          ]
+        },
+        {
+          "column": 3,
+          "phase": "passing",
+          "duration_ms": 65,
+          "bounds_xywh": [
+            27,
+            25,
+            39,
+            53
+          ]
+        }
+      ]
+    },
+    {
+      "row": 2,
+      "facing": "E",
+      "action": "ice_walk",
+      "mirrored": false,
+      "loop": true,
+      "frames": [
+        {
+          "column": 0,
+          "phase": "left skid",
+          "duration_ms": 85,
+          "bounds_xywh": [
+            25,
+            22,
+            42,
+            56
+          ]
+        },
+        {
+          "column": 1,
+          "phase": "passing",
+          "duration_ms": 65,
+          "bounds_xywh": [
+            25,
+            23,
+            38,
+            55
+          ]
+        },
+        {
+          "column": 2,
+          "phase": "right skid",
+          "duration_ms": 85,
+          "bounds_xywh": [
+            23,
+            23,
+            40,
+            55
+          ]
+        },
+        {
+          "column": 3,
+          "phase": "passing",
+          "duration_ms": 65,
+          "bounds_xywh": [
+            24,
+            22,
+            38,
+            56
+          ]
+        }
+      ]
+    },
+    {
+      "row": 3,
+      "facing": "NE",
+      "action": "ice_walk",
+      "mirrored": false,
+      "loop": true,
+      "frames": [
+        {
+          "column": 0,
+          "phase": "left skid",
+          "duration_ms": 85,
+          "bounds_xywh": [
+            25,
+            22,
+            41,
+            56
+          ]
+        },
+        {
+          "column": 1,
+          "phase": "passing",
+          "duration_ms": 65,
+          "bounds_xywh": [
+            26,
+            23,
+            36,
+            55
+          ]
+        },
+        {
+          "column": 2,
+          "phase": "right skid",
+          "duration_ms": 85,
+          "bounds_xywh": [
+            26,
+            22,
+            39,
+            56
+          ]
+        },
+        {
+          "column": 3,
+          "phase": "passing",
+          "duration_ms": 65,
+          "bounds_xywh": [
+            26,
+            23,
+            37,
+            55
+          ]
+        }
+      ]
+    },
+    {
+      "row": 4,
+      "facing": "N",
+      "action": "ice_walk",
+      "mirrored": false,
+      "loop": true,
+      "frames": [
+        {
+          "column": 0,
+          "phase": "left skid",
+          "duration_ms": 85,
+          "bounds_xywh": [
+            26,
+            22,
+            42,
+            56
+          ]
+        },
+        {
+          "column": 1,
+          "phase": "passing",
+          "duration_ms": 65,
+          "bounds_xywh": [
+            26,
+            24,
+            41,
+            54
+          ]
+        },
+        {
+          "column": 2,
+          "phase": "right skid",
+          "duration_ms": 85,
+          "bounds_xywh": [
+            25,
+            22,
+            45,
+            56
+          ]
+        },
+        {
+          "column": 3,
+          "phase": "passing",
+          "duration_ms": 65,
+          "bounds_xywh": [
+            28,
+            25,
+            39,
+            53
+          ]
+        }
+      ]
+    },
+    {
+      "row": 5,
+      "facing": "NW",
+      "action": "ice_walk",
+      "mirrored": true,
+      "loop": true,
+      "frames": [
+        {
+          "column": 0,
+          "phase": "left skid",
+          "duration_ms": 85,
+          "bounds_xywh": [
+            31,
+            22,
+            41,
+            56
+          ]
+        },
+        {
+          "column": 1,
+          "phase": "passing",
+          "duration_ms": 65,
+          "bounds_xywh": [
+            35,
+            23,
+            36,
+            55
+          ]
+        },
+        {
+          "column": 2,
+          "phase": "right skid",
+          "duration_ms": 85,
+          "bounds_xywh": [
+            32,
+            22,
+            39,
+            56
+          ]
+        },
+        {
+          "column": 3,
+          "phase": "passing",
+          "duration_ms": 65,
+          "bounds_xywh": [
+            34,
+            23,
+            37,
+            55
+          ]
+        }
+      ]
+    },
+    {
+      "row": 6,
+      "facing": "W",
+      "action": "ice_walk",
+      "mirrored": true,
+      "loop": true,
+      "frames": [
+        {
+          "column": 0,
+          "phase": "left skid",
+          "duration_ms": 85,
+          "bounds_xywh": [
+            30,
+            22,
+            42,
+            56
+          ]
+        },
+        {
+          "column": 1,
+          "phase": "passing",
+          "duration_ms": 65,
+          "bounds_xywh": [
+            34,
+            23,
+            38,
+            55
+          ]
+        },
+        {
+          "column": 2,
+          "phase": "right skid",
+          "duration_ms": 85,
+          "bounds_xywh": [
+            34,
+            23,
+            40,
+            55
+          ]
+        },
+        {
+          "column": 3,
+          "phase": "passing",
+          "duration_ms": 65,
+          "bounds_xywh": [
+            35,
+            22,
+            38,
+            56
+          ]
+        }
+      ]
+    },
+    {
+      "row": 7,
+      "facing": "SW",
+      "action": "ice_walk",
+      "mirrored": true,
+      "loop": true,
+      "frames": [
+        {
+          "column": 0,
+          "phase": "left skid",
+          "duration_ms": 85,
+          "bounds_xywh": [
+            31,
+            22,
+            39,
+            56
+          ]
+        },
+        {
+          "column": 1,
+          "phase": "passing",
+          "duration_ms": 65,
+          "bounds_xywh": [
+            33,
+            24,
+            37,
+            54
+          ]
+        },
+        {
+          "column": 2,
+          "phase": "right skid",
+          "duration_ms": 85,
+          "bounds_xywh": [
+            30,
+            23,
+            40,
+            55
+          ]
+        },
+        {
+          "column": 3,
+          "phase": "passing",
+          "duration_ms": 65,
+          "bounds_xywh": [
+            31,
+            25,
+            39,
+            53
+          ]
+        }
+      ]
+    }
+  ],
+  "source": "Original shorter slipping shuffle poses based on approved Angela walking and carry sprites; western directions mirrored as existing ACTION art. Latest pinned Earth Dungeon 9d65f684ece6a4a83b60d88bd465cd00c6a23a84.",
+  "pose_note": "Bottom y=78 exclusive is the planted ground contact, not a gameplay height offset. Durations are visual recommendations only. No ice effects or shadows."
+}

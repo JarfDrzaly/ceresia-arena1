@@ -1,0 +1,77 @@
+{
+  "sheet": "kaspien-facings.png",
+  "cell_size": [
+    96,
+    96
+  ],
+  "sheet_size": [
+    288,
+    96
+  ],
+  "columns": 3,
+  "rows": 1,
+  "pivot": [
+    48,
+    78
+  ],
+  "frames": [
+    {
+      "index": 0,
+      "state": "standing",
+      "frame": 0,
+      "facing": "S",
+      "duration_ms": 160,
+      "rect_xywh": [
+        0,
+        0,
+        96,
+        96
+      ],
+      "alpha_bounds_xywh": [
+        21,
+        4,
+        54,
+        74
+      ]
+    },
+    {
+      "index": 1,
+      "state": "standing",
+      "frame": 0,
+      "facing": "E",
+      "duration_ms": 160,
+      "rect_xywh": [
+        96,
+        0,
+        96,
+        96
+      ],
+      "alpha_bounds_xywh": [
+        19,
+        4,
+        58,
+        74
+      ]
+    },
+    {
+      "index": 2,
+      "state": "standing",
+      "frame": 0,
+      "facing": "N",
+      "duration_ms": 160,
+      "rect_xywh": [
+        192,
+        0,
+        96,
+        96
+      ],
+      "alpha_bounds_xywh": [
+        23,
+        4,
+        50,
+        74
+      ]
+    }
+  ],
+  "notes": "Approved front 3/4, newly rendered strict E profile, true N back. Replaces first-pass key poses."
+}

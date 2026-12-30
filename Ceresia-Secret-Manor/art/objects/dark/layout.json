@@ -1,0 +1,1304 @@
+{
+  "theme": "dark",
+  "tile_px": 36,
+  "gameplay_scale": 0.6666666666666666,
+  "format": "RGBA; no gutters; alpha bounds [left,top,right,bottom] exclusive",
+  "atlases": {
+    "mothlight-stand": {
+      "file": "mothlight-stand.png",
+      "cell_size": [
+        64,
+        64
+      ],
+      "columns": 2,
+      "rows": 1,
+      "pivot": [
+        32,
+        63
+      ],
+      "repeat": null,
+      "frames": [
+        {
+          "state": "with",
+          "index": 0,
+          "cell": [
+            0,
+            0
+          ],
+          "rect": [
+            0,
+            0,
+            64,
+            64
+          ],
+          "bounds": [
+            14,
+            16,
+            50,
+            60
+          ],
+          "pivot": [
+            32,
+            63
+          ]
+        },
+        {
+          "state": "empty",
+          "index": 0,
+          "cell": [
+            1,
+            0
+          ],
+          "rect": [
+            64,
+            0,
+            64,
+            64
+          ],
+          "bounds": [
+            14,
+            43,
+            50,
+            60
+          ],
+          "pivot": [
+            32,
+            63
+          ]
+        }
+      ]
+    },
+    "guiding-moth": {
+      "file": "guiding-moth.png",
+      "cell_size": [
+        24,
+        24
+      ],
+      "columns": 4,
+      "rows": 1,
+      "pivot": [
+        12,
+        12
+      ],
+      "repeat": null,
+      "frames": [
+        {
+          "state": "fly",
+          "index": 0,
+          "cell": [
+            0,
+            0
+          ],
+          "rect": [
+            0,
+            0,
+            24,
+            24
+          ],
+          "bounds": [
+            2,
+            5,
+            23,
+            18
+          ],
+          "pivot": [
+            12,
+            12
+          ]
+        },
+        {
+          "state": "fly",
+          "index": 1,
+          "cell": [
+            1,
+            0
+          ],
+          "rect": [
+            24,
+            0,
+            24,
+            24
+          ],
+          "bounds": [
+            5,
+            5,
+            20,
+            18
+          ],
+          "pivot": [
+            12,
+            12
+          ]
+        },
+        {
+          "state": "fly",
+          "index": 2,
+          "cell": [
+            2,
+            0
+          ],
+          "rect": [
+            48,
+            0,
+            24,
+            24
+          ],
+          "bounds": [
+            8,
+            5,
+            17,
+            18
+          ],
+          "pivot": [
+            12,
+            12
+          ]
+        },
+        {
+          "state": "fly",
+          "index": 3,
+          "cell": [
+            3,
+            0
+          ],
+          "rect": [
+            72,
+            0,
+            24,
+            24
+          ],
+          "bounds": [
+            4,
+            5,
+            21,
+            18
+          ],
+          "pivot": [
+            12,
+            12
+          ]
+        }
+      ]
+    },
+    "mothlamp": {
+      "file": "mothlamp.png",
+      "cell_size": [
+        36,
+        72
+      ],
+      "columns": 8,
+      "rows": 2,
+      "pivot": [
+        18,
+        71
+      ],
+      "repeat": null,
+      "frames": [
+        {
+          "state": "dead",
+          "index": 0,
+          "cell": [
+            0,
+            0
+          ],
+          "rect": [
+            0,
+            0,
+            36,
+            72
+          ],
+          "bounds": [
+            6,
+            4,
+            31,
+            71
+          ],
+          "pivot": [
+            18,
+            71
+          ]
+        },
+        {
+          "state": "wake",
+          "index": 0,
+          "cell": [
+            1,
+            0
+          ],
+          "rect": [
+            36,
+            0,
+            36,
+            72
+          ],
+          "bounds": [
+            6,
+            4,
+            31,
+            71
+          ],
+          "pivot": [
+            18,
+            71
+          ]
+        },
+        {
+          "state": "wake",
+          "index": 1,
+          "cell": [
+            2,
+            0
+          ],
+          "rect": [
+            72,
+            0,
+            36,
+            72
+          ],
+          "bounds": [
+            6,
+            4,
+            31,
+            71
+          ],
+          "pivot": [
+            18,
+            71
+          ]
+        },
+        {
+          "state": "wake",
+          "index": 2,
+          "cell": [
+            3,
+            0
+          ],
+          "rect": [
+            108,
+            0,
+            36,
+            72
+          ],
+          "bounds": [
+            6,
+            4,
+            31,
+            71
+          ],
+          "pivot": [
+            18,
+            71
+          ]
+        },
+        {
+          "state": "lit",
+          "index": 0,
+          "cell": [
+            4,
+            0
+          ],
+          "rect": [
+            144,
+            0,
+            36,
+            72
+          ],
+          "bounds": [
+            6,
+            4,
+            31,
+            71
+          ],
+          "pivot": [
+            18,
+            71
+          ]
+        },
+        {
+          "state": "lit",
+          "index": 1,
+          "cell": [
+            5,
+            0
+          ],
+          "rect": [
+            180,
+            0,
+            36,
+            72
+          ],
+          "bounds": [
+            6,
+            4,
+            31,
+            71
+          ],
+          "pivot": [
+            18,
+            71
+          ]
+        },
+        {
+          "state": "lit",
+          "index": 2,
+          "cell": [
+            6,
+            0
+          ],
+          "rect": [
+            216,
+            0,
+            36,
+            72
+          ],
+          "bounds": [
+            6,
+            4,
+            31,
+            71
+          ],
+          "pivot": [
+            18,
+            71
+          ]
+        },
+        {
+          "state": "lit",
+          "index": 3,
+          "cell": [
+            7,
+            0
+          ],
+          "rect": [
+            252,
+            0,
+            36,
+            72
+          ],
+          "bounds": [
+            6,
+            4,
+            31,
+            71
+          ],
+          "pivot": [
+            18,
+            71
+          ]
+        },
+        {
+          "state": "flickerout",
+          "index": 0,
+          "cell": [
+            0,
+            1
+          ],
+          "rect": [
+            0,
+            72,
+            36,
+            72
+          ],
+          "bounds": [
+            6,
+            4,
+            31,
+            71
+          ],
+          "pivot": [
+            18,
+            71
+          ]
+        },
+        {
+          "state": "flickerout",
+          "index": 1,
+          "cell": [
+            1,
+            1
+          ],
+          "rect": [
+            36,
+            72,
+            36,
+            72
+          ],
+          "bounds": [
+            6,
+            4,
+            31,
+            71
+          ],
+          "pivot": [
+            18,
+            71
+          ]
+        },
+        {
+          "state": "flickerout",
+          "index": 2,
+          "cell": [
+            2,
+            1
+          ],
+          "rect": [
+            72,
+            72,
+            36,
+            72
+          ],
+          "bounds": [
+            6,
+            4,
+            31,
+            71
+          ],
+          "pivot": [
+            18,
+            71
+          ]
+        },
+        {
+          "state": "flickerout",
+          "index": 3,
+          "cell": [
+            3,
+            1
+          ],
+          "rect": [
+            108,
+            72,
+            36,
+            72
+          ],
+          "bounds": [
+            6,
+            4,
+            31,
+            71
+          ],
+          "pivot": [
+            18,
+            71
+          ]
+        },
+        {
+          "state": "eaten",
+          "index": 0,
+          "cell": [
+            4,
+            1
+          ],
+          "rect": [
+            144,
+            72,
+            36,
+            72
+          ],
+          "bounds": [
+            6,
+            4,
+            31,
+            71
+          ],
+          "pivot": [
+            18,
+            71
+          ]
+        }
+      ]
+    },
+    "hidden-floor": {
+      "file": "hidden-floor.png",
+      "cell_size": [
+        36,
+        36
+      ],
+      "columns": 4,
+      "rows": 1,
+      "pivot": [
+        18,
+        18
+      ],
+      "repeat": "xy",
+      "frames": [
+        {
+          "state": "appear",
+          "index": 0,
+          "cell": [
+            0,
+            0
+          ],
+          "rect": [
+            0,
+            0,
+            36,
+            36
+          ],
+          "bounds": [
+            0,
+            0,
+            36,
+            36
+          ],
+          "pivot": [
+            18,
+            18
+          ]
+        },
+        {
+          "state": "appear",
+          "index": 1,
+          "cell": [
+            1,
+            0
+          ],
+          "rect": [
+            36,
+            0,
+            36,
+            36
+          ],
+          "bounds": [
+            0,
+            0,
+            36,
+            36
+          ],
+          "pivot": [
+            18,
+            18
+          ]
+        },
+        {
+          "state": "appear",
+          "index": 2,
+          "cell": [
+            2,
+            0
+          ],
+          "rect": [
+            72,
+            0,
+            36,
+            36
+          ],
+          "bounds": [
+            0,
+            0,
+            36,
+            36
+          ],
+          "pivot": [
+            18,
+            18
+          ]
+        },
+        {
+          "state": "steady",
+          "index": 0,
+          "cell": [
+            3,
+            0
+          ],
+          "rect": [
+            108,
+            0,
+            36,
+            36
+          ],
+          "bounds": [
+            0,
+            0,
+            36,
+            36
+          ],
+          "pivot": [
+            18,
+            18
+          ]
+        }
+      ]
+    },
+    "false-wall": {
+      "file": "false-wall.png",
+      "cell_size": [
+        36,
+        36
+      ],
+      "columns": 4,
+      "rows": 1,
+      "pivot": [
+        18,
+        18
+      ],
+      "repeat": "xy brick repeat; see alpha",
+      "frames": [
+        {
+          "state": "fade",
+          "index": 0,
+          "cell": [
+            0,
+            0
+          ],
+          "rect": [
+            0,
+            0,
+            36,
+            36
+          ],
+          "bounds": [
+            0,
+            0,
+            36,
+            36
+          ],
+          "pivot": [
+            18,
+            18
+          ]
+        },
+        {
+          "state": "fade",
+          "index": 1,
+          "cell": [
+            1,
+            0
+          ],
+          "rect": [
+            36,
+            0,
+            36,
+            36
+          ],
+          "bounds": [
+            0,
+            0,
+            36,
+            36
+          ],
+          "pivot": [
+            18,
+            18
+          ]
+        },
+        {
+          "state": "fade",
+          "index": 2,
+          "cell": [
+            2,
+            0
+          ],
+          "rect": [
+            72,
+            0,
+            36,
+            36
+          ],
+          "bounds": [
+            0,
+            0,
+            36,
+            36
+          ],
+          "pivot": [
+            18,
+            18
+          ]
+        },
+        {
+          "state": "fade",
+          "index": 3,
+          "cell": [
+            3,
+            0
+          ],
+          "rect": [
+            108,
+            0,
+            36,
+            36
+          ],
+          "bounds": [
+            0,
+            0,
+            36,
+            36
+          ],
+          "pivot": [
+            18,
+            18
+          ]
+        }
+      ]
+    },
+    "painted-eye": {
+      "file": "painted-eye.png",
+      "cell_size": [
+        36,
+        36
+      ],
+      "columns": 4,
+      "rows": 1,
+      "pivot": [
+        18,
+        18
+      ],
+      "repeat": null,
+      "frames": [
+        {
+          "state": "open",
+          "index": 0,
+          "cell": [
+            0,
+            0
+          ],
+          "rect": [
+            0,
+            0,
+            36,
+            36
+          ],
+          "bounds": [
+            3,
+            10,
+            34,
+            27
+          ],
+          "pivot": [
+            18,
+            18
+          ]
+        },
+        {
+          "state": "blink",
+          "index": 0,
+          "cell": [
+            1,
+            0
+          ],
+          "rect": [
+            36,
+            0,
+            36,
+            36
+          ],
+          "bounds": [
+            3,
+            13,
+            34,
+            24
+          ],
+          "pivot": [
+            18,
+            18
+          ]
+        },
+        {
+          "state": "blink",
+          "index": 1,
+          "cell": [
+            2,
+            0
+          ],
+          "rect": [
+            72,
+            0,
+            36,
+            36
+          ],
+          "bounds": [
+            3,
+            16,
+            34,
+            21
+          ],
+          "pivot": [
+            18,
+            18
+          ]
+        },
+        {
+          "state": "blink",
+          "index": 2,
+          "cell": [
+            3,
+            0
+          ],
+          "rect": [
+            108,
+            0,
+            36,
+            36
+          ],
+          "bounds": [
+            3,
+            13,
+            34,
+            24
+          ],
+          "pivot": [
+            18,
+            18
+          ]
+        }
+      ]
+    },
+    "rat-fence": {
+      "file": "rat-fence.png",
+      "cell_size": [
+        36,
+        36
+      ],
+      "columns": 1,
+      "rows": 1,
+      "pivot": [
+        18,
+        33
+      ],
+      "repeat": "x",
+      "frames": [
+        {
+          "state": "still",
+          "index": 0,
+          "cell": [
+            0,
+            0
+          ],
+          "rect": [
+            0,
+            0,
+            36,
+            36
+          ],
+          "bounds": [
+            0,
+            4,
+            36,
+            34
+          ],
+          "pivot": [
+            18,
+            33
+          ]
+        }
+      ]
+    },
+    "crumb-plate": {
+      "file": "crumb-plate.png",
+      "cell_size": [
+        36,
+        36
+      ],
+      "columns": 2,
+      "rows": 1,
+      "pivot": [
+        18,
+        18
+      ],
+      "repeat": null,
+      "frames": [
+        {
+          "state": "up",
+          "index": 0,
+          "cell": [
+            0,
+            0
+          ],
+          "rect": [
+            0,
+            0,
+            36,
+            36
+          ],
+          "bounds": [
+            2,
+            5,
+            35,
+            34
+          ],
+          "pivot": [
+            18,
+            18
+          ]
+        },
+        {
+          "state": "pressed",
+          "index": 0,
+          "cell": [
+            1,
+            0
+          ],
+          "rect": [
+            36,
+            0,
+            36,
+            36
+          ],
+          "bounds": [
+            2,
+            6,
+            35,
+            34
+          ],
+          "pivot": [
+            18,
+            18
+          ]
+        }
+      ]
+    },
+    "shadow-ring": {
+      "file": "shadow-ring.png",
+      "cell_size": [
+        72,
+        72
+      ],
+      "columns": 4,
+      "rows": 1,
+      "pivot": [
+        36,
+        36
+      ],
+      "repeat": null,
+      "frames": [
+        {
+          "state": "expand",
+          "index": 0,
+          "cell": [
+            0,
+            0
+          ],
+          "rect": [
+            0,
+            0,
+            72,
+            72
+          ],
+          "bounds": [
+            23,
+            27,
+            49,
+            44
+          ],
+          "pivot": [
+            36,
+            36
+          ]
+        },
+        {
+          "state": "expand",
+          "index": 1,
+          "cell": [
+            1,
+            0
+          ],
+          "rect": [
+            72,
+            0,
+            72,
+            72
+          ],
+          "bounds": [
+            16,
+            22,
+            56,
+            49
+          ],
+          "pivot": [
+            36,
+            36
+          ]
+        },
+        {
+          "state": "expand",
+          "index": 2,
+          "cell": [
+            2,
+            0
+          ],
+          "rect": [
+            144,
+            0,
+            72,
+            72
+          ],
+          "bounds": [
+            9,
+            18,
+            63,
+            54
+          ],
+          "pivot": [
+            36,
+            36
+          ]
+        },
+        {
+          "state": "expand",
+          "index": 3,
+          "cell": [
+            3,
+            0
+          ],
+          "rect": [
+            216,
+            0,
+            72,
+            72
+          ],
+          "bounds": [
+            3,
+            14,
+            69,
+            58
+          ],
+          "pivot": [
+            36,
+            36
+          ]
+        }
+      ]
+    },
+    "wing-dust": {
+      "file": "wing-dust.png",
+      "cell_size": [
+        72,
+        72
+      ],
+      "columns": 4,
+      "rows": 1,
+      "pivot": [
+        36,
+        36
+      ],
+      "repeat": null,
+      "frames": [
+        {
+          "state": "puff",
+          "index": 0,
+          "cell": [
+            0,
+            0
+          ],
+          "rect": [
+            0,
+            0,
+            72,
+            72
+          ],
+          "bounds": [
+            25,
+            27,
+            45,
+            44
+          ],
+          "pivot": [
+            36,
+            36
+          ]
+        },
+        {
+          "state": "puff",
+          "index": 1,
+          "cell": [
+            1,
+            0
+          ],
+          "rect": [
+            72,
+            0,
+            72,
+            72
+          ],
+          "bounds": [
+            19,
+            26,
+            51,
+            49
+          ],
+          "pivot": [
+            36,
+            36
+          ]
+        },
+        {
+          "state": "puff",
+          "index": 2,
+          "cell": [
+            2,
+            0
+          ],
+          "rect": [
+            144,
+            0,
+            72,
+            72
+          ],
+          "bounds": [
+            13,
+            23,
+            58,
+            53
+          ],
+          "pivot": [
+            36,
+            36
+          ]
+        },
+        {
+          "state": "puff",
+          "index": 3,
+          "cell": [
+            3,
+            0
+          ],
+          "rect": [
+            216,
+            0,
+            72,
+            72
+          ],
+          "bounds": [
+            5,
+            15,
+            67,
+            54
+          ],
+          "pivot": [
+            36,
+            36
+          ]
+        }
+      ]
+    },
+    "dark-door": {
+      "file": "dark-door.png",
+      "cell_size": [
+        72,
+        108
+      ],
+      "columns": 2,
+      "rows": 1,
+      "pivot": [
+        36,
+        104
+      ],
+      "repeat": null,
+      "frames": [
+        {
+          "state": "shut",
+          "index": 0,
+          "cell": [
+            0,
+            0
+          ],
+          "rect": [
+            0,
+            0,
+            72,
+            108
+          ],
+          "bounds": [
+            2,
+            6,
+            70,
+            104
+          ],
+          "pivot": [
+            36,
+            104
+          ]
+        },
+        {
+          "state": "open",
+          "index": 0,
+          "cell": [
+            1,
+            0
+          ],
+          "rect": [
+            72,
+            0,
+            72,
+            108
+          ],
+          "bounds": [
+            2,
+            6,
+            70,
+            104
+          ],
+          "pivot": [
+            36,
+            104
+          ]
+        }
+      ]
+    },
+    "dark-boss-door": {
+      "file": "dark-boss-door.png",
+      "cell_size": [
+        72,
+        108
+      ],
+      "columns": 2,
+      "rows": 1,
+      "pivot": [
+        36,
+        104
+      ],
+      "repeat": null,
+      "frames": [
+        {
+          "state": "shut",
+          "index": 0,
+          "cell": [
+            0,
+            0
+          ],
+          "rect": [
+            0,
+            0,
+            72,
+            108
+          ],
+          "bounds": [
+            2,
+            3,
+            70,
+            104
+          ],
+          "pivot": [
+            36,
+            104
+          ]
+        },
+        {
+          "state": "open",
+          "index": 0,
+          "cell": [
+            1,
+            0
+          ],
+          "rect": [
+            72,
+            0,
+            72,
+            108
+          ],
+          "bounds": [
+            2,
+            3,
+            70,
+            104
+          ],
+          "pivot": [
+            36,
+            104
+          ]
+        }
+      ]
+    }
+  }
+}
