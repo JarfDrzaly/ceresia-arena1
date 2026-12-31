@@ -22,12 +22,19 @@ Recorded after his hands-on test on December 30. The overall dungeon layout is a
 
 - [ ] **Fair guard placement / stealth:** Some guards, especially around the key in the Laundry (Start at 149), catch the player automatically. Adjust spawn positions, facing, patrol routes and approach space so the player can reach the key by timing a fair stealth route. Test from the normal doorway with live guard AI, not only with patrols held.
 - [ ] **Amethyst arenas and rematch:** The boss fight space is too large. Review the Audience Hall (151) and Paper Maze (161) and shrink the oversized arena space. Make Amethyst more aggressive in the second encounter while keeping it fair in the smaller arena; retain the two distinct encounters.
-- [ ] **Mayor story scene:** Include the NPC in the scene with the mayor, establishing that the mayor is under Amethyst's vixen control. Coordinate dialogue and scene staging with Jared's story; don't replace his plot with a new one.
+- [ ] **Mayor story scene:** Include the NPC in the scene with the mayor. Jared explained that "he’s under her vixen control." Confirm which character is controlled and the NPC's identity against the story before writing dialogue; don't replace his plot with a new one.
 - [ ] **Latchline unlock presentation / HUD:** When the Latchline is unlocked in the Chain Vault (156), play its item-acquisition animation/shine-get and display the newly unlocked tool in the HUD. Check selection and use immediately afterward. Jared expects this integration to be straightforward for Claude.
 - [ ] **Prison enemy variety:** Make hounds more common alongside the guards and add rats throughout appropriate dungeon rooms. Preserve the stealth rules and avoid unavoidable detection or damage at room entrances.
 - [ ] **Magic Amulet placement:** In the four-Latchline-point T formation, move the Magic Amulet behind the wall on the right side. Confirm the intended room and reachable route in the live map, and remove the old duplicate pickup if relocating it.
 
 Keep the approved dungeon topology unless these adjustments require a local change. Re-test the key route with live patrols, both boss encounters, Latchline acquisition and HUD, enemy placement, and the new amulet route on Saturday. See [Prison Dungeon notes](Ceresia-Prison-Dungeon/PRISON_DUNGEON_NOTES.md) for room numbers and the current implementation.
+
+### Implementation pointers for Saturday (read-only review, December 31)
+
+- Laundry (149): the existing patrol and key route share the last three waypoints (11.5, 4.5), (11.5, 2.5), (16.5, 2.5). Detection checks both heroes. Reposition the guard locally and test the return journey as well as the approach with live AI.
+- Chain Vault (156): the approved widescreen Latchline artwork already exists in [PR #8](https://github.com/JarfDrzaly/ceresia-arena1/pull/8/files) as `Latchline-Shine-Get-16x9.png`. Reuse the existing Mothlight `challenges.show_find` presentation (including its jingle) instead of creating another card or playing the jingle twice. Verify the actual visible HUD and first cast after acquisition.
+- Both Amethyst arenas are 45 tiles wide. Her blink currently searches for a safe point 96 pixels from the player; test wall-adjacent blinks and preserve the Latchline interrupt window when increasing the rematch's aggression.
+- Ring Works (160) is the strongest match for the four-anchor T formation. The existing Magic Amulet is in Evidence II (159); verify the right-wall pocket in Ring Works before moving it. Leave the separate Heart Amulet in Broken Corridor (153).
 
 ## Original Claude handoff (completed in this branch)
 
