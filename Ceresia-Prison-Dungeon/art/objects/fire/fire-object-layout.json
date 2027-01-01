@@ -1,0 +1,1457 @@
+{
+  "tile_drawn_size": [
+    36,
+    36
+  ],
+  "runtime_scale": 0.6666666666666666,
+  "sampling": "nearest",
+  "alpha": "binary transparent/opaque; no baked room terrain or floor shadows",
+  "assets": {
+    "fire-crystal": {
+      "file": "fire-crystal.png",
+      "sheet_size": [
+        256,
+        72
+      ],
+      "cell_size": [
+        64,
+        72
+      ],
+      "columns": 4,
+      "frames": [
+        {
+          "index": 0,
+          "row": 0,
+          "column": 0,
+          "visible_bounds": [
+            14,
+            15,
+            50,
+            66
+          ]
+        },
+        {
+          "index": 1,
+          "row": 0,
+          "column": 1,
+          "visible_bounds": [
+            14,
+            15,
+            50,
+            66
+          ]
+        },
+        {
+          "index": 2,
+          "row": 0,
+          "column": 2,
+          "visible_bounds": [
+            14,
+            16,
+            50,
+            66
+          ]
+        },
+        {
+          "index": 3,
+          "row": 0,
+          "column": 3,
+          "visible_bounds": [
+            14,
+            16,
+            50,
+            66
+          ]
+        }
+      ],
+      "anchor": "bottom",
+      "pivot": [
+        32,
+        66
+      ],
+      "states": {
+        "shimmer": [
+          0,
+          1,
+          2,
+          3
+        ]
+      },
+      "group": "world",
+      "suggested_frame_ms": 100
+    },
+    "floor-flames": {
+      "file": "floor-flames.png",
+      "sheet_size": [
+        192,
+        48
+      ],
+      "cell_size": [
+        48,
+        48
+      ],
+      "columns": 4,
+      "frames": [
+        {
+          "index": 0,
+          "row": 0,
+          "column": 0,
+          "visible_bounds": [
+            6,
+            18,
+            42,
+            42
+          ]
+        },
+        {
+          "index": 1,
+          "row": 0,
+          "column": 1,
+          "visible_bounds": [
+            6,
+            14,
+            42,
+            42
+          ]
+        },
+        {
+          "index": 2,
+          "row": 0,
+          "column": 2,
+          "visible_bounds": [
+            6,
+            13,
+            42,
+            42
+          ]
+        },
+        {
+          "index": 3,
+          "row": 0,
+          "column": 3,
+          "visible_bounds": [
+            6,
+            19,
+            42,
+            42
+          ]
+        }
+      ],
+      "anchor": "bottom",
+      "pivot": [
+        24,
+        42
+      ],
+      "states": {
+        "flicker": [
+          0,
+          1,
+          2,
+          3
+        ]
+      },
+      "group": "effects",
+      "suggested_frame_ms": 100
+    },
+    "fire-vent": {
+      "file": "fire-vent.png",
+      "sheet_size": [
+        256,
+        192
+      ],
+      "cell_size": [
+        64,
+        96
+      ],
+      "columns": 4,
+      "frames": [
+        {
+          "index": 0,
+          "row": 0,
+          "column": 0,
+          "visible_bounds": [
+            12,
+            67,
+            53,
+            90
+          ]
+        },
+        {
+          "index": 1,
+          "row": 0,
+          "column": 1,
+          "visible_bounds": [
+            12,
+            54,
+            53,
+            90
+          ]
+        },
+        {
+          "index": 2,
+          "row": 0,
+          "column": 2,
+          "visible_bounds": [
+            12,
+            45,
+            53,
+            90
+          ]
+        },
+        {
+          "index": 3,
+          "row": 0,
+          "column": 3,
+          "visible_bounds": [
+            12,
+            33,
+            53,
+            90
+          ]
+        },
+        {
+          "index": 4,
+          "row": 1,
+          "column": 0,
+          "visible_bounds": [
+            12,
+            28,
+            53,
+            90
+          ]
+        },
+        {
+          "index": 5,
+          "row": 1,
+          "column": 1,
+          "visible_bounds": [
+            12,
+            24,
+            53,
+            90
+          ]
+        },
+        {
+          "index": 6,
+          "row": 1,
+          "column": 2,
+          "visible_bounds": [
+            11,
+            20,
+            53,
+            90
+          ]
+        },
+        {
+          "index": 7,
+          "row": 1,
+          "column": 3,
+          "visible_bounds": [
+            12,
+            24,
+            53,
+            90
+          ]
+        }
+      ],
+      "anchor": "bottom",
+      "pivot": [
+        32,
+        90
+      ],
+      "states": {
+        "calm": [
+          0
+        ],
+        "smoking": [
+          1,
+          2,
+          3
+        ],
+        "burning": [
+          4,
+          5,
+          6,
+          7
+        ]
+      },
+      "group": "world",
+      "suggested_frame_ms": 100
+    },
+    "newt-ember": {
+      "file": "newt-ember.png",
+      "sheet_size": [
+        48,
+        24
+      ],
+      "cell_size": [
+        24,
+        24
+      ],
+      "columns": 2,
+      "frames": [
+        {
+          "index": 0,
+          "row": 0,
+          "column": 0,
+          "visible_bounds": [
+            6,
+            9,
+            18,
+            15
+          ]
+        },
+        {
+          "index": 1,
+          "row": 0,
+          "column": 1,
+          "visible_bounds": [
+            5,
+            9,
+            19,
+            16
+          ]
+        }
+      ],
+      "anchor": "center",
+      "pivot": [
+        12,
+        12
+      ],
+      "states": {
+        "default": [
+          0,
+          1
+        ]
+      },
+      "group": "effects",
+      "suggested_frame_ms": 100
+    },
+    "lizard-fire-glob": {
+      "file": "lizard-fire-glob.png",
+      "sheet_size": [
+        80,
+        40
+      ],
+      "cell_size": [
+        40,
+        40
+      ],
+      "columns": 2,
+      "frames": [
+        {
+          "index": 0,
+          "row": 0,
+          "column": 0,
+          "visible_bounds": [
+            7,
+            10,
+            33,
+            30
+          ]
+        },
+        {
+          "index": 1,
+          "row": 0,
+          "column": 1,
+          "visible_bounds": [
+            8,
+            10,
+            33,
+            31
+          ]
+        }
+      ],
+      "anchor": "center",
+      "pivot": [
+        20,
+        20
+      ],
+      "states": {
+        "default": [
+          0,
+          1
+        ]
+      },
+      "group": "effects",
+      "suggested_frame_ms": 100
+    },
+    "cooled-rock-raft": {
+      "file": "cooled-rock-raft.png",
+      "sheet_size": [
+        72,
+        54
+      ],
+      "cell_size": [
+        72,
+        54
+      ],
+      "columns": 1,
+      "frames": [
+        {
+          "index": 0,
+          "row": 0,
+          "column": 0,
+          "visible_bounds": [
+            0,
+            0,
+            72,
+            54
+          ]
+        }
+      ],
+      "anchor": "center",
+      "pivot": [
+        36,
+        27
+      ],
+      "states": {
+        "default": [
+          0
+        ]
+      },
+      "group": "world",
+      "suggested_frame_ms": 100
+    },
+    "slag-slab": {
+      "file": "slag-slab.png",
+      "sheet_size": [
+        72,
+        36
+      ],
+      "cell_size": [
+        72,
+        36
+      ],
+      "columns": 1,
+      "frames": [
+        {
+          "index": 0,
+          "row": 0,
+          "column": 0,
+          "visible_bounds": [
+            0,
+            0,
+            72,
+            36
+          ]
+        }
+      ],
+      "anchor": "center",
+      "pivot": [
+        36,
+        18
+      ],
+      "states": {
+        "default": [
+          0
+        ]
+      },
+      "group": "world",
+      "suggested_frame_ms": 100
+    },
+    "round-stone": {
+      "file": "round-stone.png",
+      "sheet_size": [
+        36,
+        36
+      ],
+      "cell_size": [
+        36,
+        36
+      ],
+      "columns": 1,
+      "frames": [
+        {
+          "index": 0,
+          "row": 0,
+          "column": 0,
+          "visible_bounds": [
+            3,
+            5,
+            33,
+            32
+          ]
+        }
+      ],
+      "anchor": "center",
+      "pivot": [
+        18,
+        18
+      ],
+      "states": {
+        "default": [
+          0
+        ]
+      },
+      "group": "world",
+      "suggested_frame_ms": 100
+    },
+    "cracked-wall": {
+      "file": "cracked-wall.png",
+      "sheet_size": [
+        72,
+        36
+      ],
+      "cell_size": [
+        36,
+        36
+      ],
+      "columns": 2,
+      "frames": [
+        {
+          "index": 0,
+          "row": 0,
+          "column": 0,
+          "visible_bounds": [
+            0,
+            0,
+            36,
+            36
+          ]
+        },
+        {
+          "index": 1,
+          "row": 0,
+          "column": 1,
+          "visible_bounds": [
+            0,
+            0,
+            36,
+            36
+          ]
+        }
+      ],
+      "anchor": "center",
+      "pivot": [
+        18,
+        18
+      ],
+      "states": {
+        "cracked": [
+          0
+        ],
+        "broken": [
+          1
+        ]
+      },
+      "group": "world",
+      "suggested_frame_ms": 100
+    },
+    "fuse-powder-dish": {
+      "file": "fuse-powder-dish.png",
+      "sheet_size": [
+        36,
+        36
+      ],
+      "cell_size": [
+        36,
+        36
+      ],
+      "columns": 1,
+      "frames": [
+        {
+          "index": 0,
+          "row": 0,
+          "column": 0,
+          "visible_bounds": [
+            4,
+            10,
+            32,
+            26
+          ]
+        }
+      ],
+      "anchor": "center",
+      "pivot": [
+        18,
+        18
+      ],
+      "states": {
+        "default": [
+          0
+        ]
+      },
+      "group": "world",
+      "suggested_frame_ms": 100
+    },
+    "fuse-straight": {
+      "file": "fuse-straight.png",
+      "sheet_size": [
+        36,
+        36
+      ],
+      "cell_size": [
+        36,
+        36
+      ],
+      "columns": 1,
+      "frames": [
+        {
+          "index": 0,
+          "row": 0,
+          "column": 0,
+          "visible_bounds": [
+            0,
+            16,
+            36,
+            20
+          ]
+        }
+      ],
+      "anchor": "center",
+      "pivot": [
+        18,
+        18
+      ],
+      "states": {
+        "default": [
+          0
+        ]
+      },
+      "group": "world",
+      "suggested_frame_ms": 100
+    },
+    "fuse-corner": {
+      "file": "fuse-corner.png",
+      "sheet_size": [
+        36,
+        36
+      ],
+      "cell_size": [
+        36,
+        36
+      ],
+      "columns": 1,
+      "frames": [
+        {
+          "index": 0,
+          "row": 0,
+          "column": 0,
+          "visible_bounds": [
+            0,
+            0,
+            20,
+            20
+          ]
+        }
+      ],
+      "anchor": "corner",
+      "pivot": [
+        18,
+        18
+      ],
+      "states": {
+        "default": [
+          0
+        ]
+      },
+      "group": "world",
+      "suggested_frame_ms": 100
+    },
+    "fuse-spark": {
+      "file": "fuse-spark.png",
+      "sheet_size": [
+        72,
+        24
+      ],
+      "cell_size": [
+        24,
+        24
+      ],
+      "columns": 3,
+      "frames": [
+        {
+          "index": 0,
+          "row": 0,
+          "column": 0,
+          "visible_bounds": [
+            7,
+            7,
+            18,
+            17
+          ]
+        },
+        {
+          "index": 1,
+          "row": 0,
+          "column": 1,
+          "visible_bounds": [
+            4,
+            6,
+            20,
+            18
+          ]
+        },
+        {
+          "index": 2,
+          "row": 0,
+          "column": 2,
+          "visible_bounds": [
+            3,
+            4,
+            22,
+            21
+          ]
+        }
+      ],
+      "anchor": "center",
+      "pivot": [
+        12,
+        12
+      ],
+      "states": {
+        "travel": [
+          0,
+          1,
+          2
+        ]
+      },
+      "group": "effects",
+      "suggested_frame_ms": 100
+    },
+    "tall-brazier": {
+      "file": "tall-brazier.png",
+      "sheet_size": [
+        192,
+        192
+      ],
+      "cell_size": [
+        48,
+        96
+      ],
+      "columns": 4,
+      "frames": [
+        {
+          "index": 0,
+          "row": 0,
+          "column": 0,
+          "visible_bounds": [
+            9,
+            40,
+            40,
+            90
+          ]
+        },
+        {
+          "index": 1,
+          "row": 0,
+          "column": 1,
+          "visible_bounds": [
+            8,
+            27,
+            40,
+            90
+          ]
+        },
+        {
+          "index": 2,
+          "row": 0,
+          "column": 2,
+          "visible_bounds": [
+            8,
+            23,
+            40,
+            90
+          ]
+        },
+        {
+          "index": 3,
+          "row": 0,
+          "column": 3,
+          "visible_bounds": [
+            8,
+            29,
+            40,
+            90
+          ]
+        },
+        {
+          "index": 4,
+          "row": 1,
+          "column": 0,
+          "visible_bounds": [
+            8,
+            19,
+            40,
+            90
+          ]
+        }
+      ],
+      "anchor": "bottom",
+      "pivot": [
+        24,
+        90
+      ],
+      "states": {
+        "unlit": [
+          0
+        ],
+        "lit": [
+          1,
+          2,
+          3,
+          4
+        ]
+      },
+      "group": "world",
+      "suggested_frame_ms": 100
+    },
+    "dungeon-door": {
+      "file": "dungeon-door.png",
+      "sheet_size": [
+        128,
+        72
+      ],
+      "cell_size": [
+        64,
+        72
+      ],
+      "columns": 2,
+      "frames": [
+        {
+          "index": 0,
+          "row": 0,
+          "column": 0,
+          "visible_bounds": [
+            14,
+            12,
+            50,
+            66
+          ]
+        },
+        {
+          "index": 1,
+          "row": 0,
+          "column": 1,
+          "visible_bounds": [
+            14,
+            12,
+            50,
+            66
+          ]
+        }
+      ],
+      "anchor": "bottom",
+      "pivot": [
+        32,
+        66
+      ],
+      "states": {
+        "shut": [
+          0
+        ],
+        "open": [
+          1
+        ]
+      },
+      "group": "world",
+      "suggested_frame_ms": 100
+    },
+    "boss-door": {
+      "file": "boss-door.png",
+      "sheet_size": [
+        80,
+        96
+      ],
+      "cell_size": [
+        80,
+        96
+      ],
+      "columns": 1,
+      "frames": [
+        {
+          "index": 0,
+          "row": 0,
+          "column": 0,
+          "visible_bounds": [
+            4,
+            23,
+            76,
+            90
+          ]
+        }
+      ],
+      "anchor": "bottom",
+      "pivot": [
+        40,
+        90
+      ],
+      "states": {
+        "default": [
+          0
+        ]
+      },
+      "group": "world",
+      "suggested_frame_ms": 100
+    },
+    "bomb-stand": {
+      "file": "bomb-stand.png",
+      "sheet_size": [
+        96,
+        72
+      ],
+      "cell_size": [
+        48,
+        72
+      ],
+      "columns": 2,
+      "frames": [
+        {
+          "index": 0,
+          "row": 0,
+          "column": 0,
+          "visible_bounds": [
+            6,
+            40,
+            42,
+            66
+          ]
+        },
+        {
+          "index": 1,
+          "row": 0,
+          "column": 1,
+          "visible_bounds": [
+            6,
+            13,
+            42,
+            66
+          ]
+        }
+      ],
+      "anchor": "bottom",
+      "pivot": [
+        24,
+        66
+      ],
+      "states": {
+        "empty": [
+          0
+        ],
+        "with_bomb": [
+          1
+        ]
+      },
+      "group": "world",
+      "suggested_frame_ms": 100
+    },
+    "placed-bomb": {
+      "file": "placed-bomb.png",
+      "sheet_size": [
+        120,
+        48
+      ],
+      "cell_size": [
+        40,
+        48
+      ],
+      "columns": 3,
+      "frames": [
+        {
+          "index": 0,
+          "row": 0,
+          "column": 0,
+          "visible_bounds": [
+            6,
+            12,
+            34,
+            42
+          ]
+        },
+        {
+          "index": 1,
+          "row": 0,
+          "column": 1,
+          "visible_bounds": [
+            9,
+            15,
+            31,
+            42
+          ]
+        },
+        {
+          "index": 2,
+          "row": 0,
+          "column": 2,
+          "visible_bounds": [
+            9,
+            17,
+            31,
+            42
+          ]
+        }
+      ],
+      "anchor": "bottom",
+      "pivot": [
+        20,
+        42
+      ],
+      "states": {
+        "fuse": [
+          0,
+          1,
+          2
+        ]
+      },
+      "group": "world",
+      "suggested_frame_ms": 100
+    },
+    "bomb-blast": {
+      "file": "bomb-blast.png",
+      "sheet_size": [
+        384,
+        192
+      ],
+      "cell_size": [
+        96,
+        96
+      ],
+      "columns": 4,
+      "frames": [
+        {
+          "index": 0,
+          "row": 0,
+          "column": 0,
+          "visible_bounds": [
+            24,
+            27,
+            72,
+            69
+          ]
+        },
+        {
+          "index": 1,
+          "row": 0,
+          "column": 1,
+          "visible_bounds": [
+            17,
+            20,
+            80,
+            77
+          ]
+        },
+        {
+          "index": 2,
+          "row": 0,
+          "column": 2,
+          "visible_bounds": [
+            6,
+            11,
+            90,
+            85
+          ]
+        },
+        {
+          "index": 3,
+          "row": 0,
+          "column": 3,
+          "visible_bounds": [
+            6,
+            11,
+            90,
+            85
+          ]
+        },
+        {
+          "index": 4,
+          "row": 1,
+          "column": 0,
+          "visible_bounds": [
+            9,
+            14,
+            88,
+            82
+          ]
+        }
+      ],
+      "anchor": "center",
+      "pivot": [
+        48,
+        48
+      ],
+      "states": {
+        "blast": [
+          0,
+          1,
+          2,
+          3,
+          4
+        ]
+      },
+      "group": "effects",
+      "suggested_frame_ms": 100
+    },
+    "entrance-flame-wall": {
+      "file": "entrance-flame-wall.png",
+      "sheet_size": [
+        384,
+        96
+      ],
+      "cell_size": [
+        96,
+        96
+      ],
+      "columns": 4,
+      "frames": [
+        {
+          "index": 0,
+          "row": 0,
+          "column": 0,
+          "visible_bounds": [
+            13,
+            52,
+            83,
+            90
+          ]
+        },
+        {
+          "index": 1,
+          "row": 0,
+          "column": 1,
+          "visible_bounds": [
+            12,
+            44,
+            84,
+            90
+          ]
+        },
+        {
+          "index": 2,
+          "row": 0,
+          "column": 2,
+          "visible_bounds": [
+            12,
+            34,
+            84,
+            90
+          ]
+        },
+        {
+          "index": 3,
+          "row": 0,
+          "column": 3,
+          "visible_bounds": [
+            13,
+            43,
+            84,
+            90
+          ]
+        }
+      ],
+      "anchor": "bottom",
+      "pivot": [
+        48,
+        90
+      ],
+      "states": {
+        "burning": [
+          0,
+          1,
+          2,
+          3
+        ]
+      },
+      "group": "world",
+      "suggested_frame_ms": 100
+    },
+    "lava-mouth": {
+      "file": "lava-mouth.png",
+      "sheet_size": [
+        96,
+        48
+      ],
+      "cell_size": [
+        48,
+        48
+      ],
+      "columns": 2,
+      "frames": [
+        {
+          "index": 0,
+          "row": 0,
+          "column": 0,
+          "visible_bounds": [
+            6,
+            6,
+            42,
+            42
+          ]
+        },
+        {
+          "index": 1,
+          "row": 0,
+          "column": 1,
+          "visible_bounds": [
+            6,
+            6,
+            42,
+            42
+          ]
+        }
+      ],
+      "anchor": "center",
+      "pivot": [
+        24,
+        24
+      ],
+      "states": {
+        "dark": [
+          0
+        ],
+        "glowing": [
+          1
+        ]
+      },
+      "group": "world",
+      "suggested_frame_ms": 100
+    },
+    "lava-ball": {
+      "file": "lava-ball.png",
+      "sheet_size": [
+        72,
+        36
+      ],
+      "cell_size": [
+        36,
+        36
+      ],
+      "columns": 2,
+      "frames": [
+        {
+          "index": 0,
+          "row": 0,
+          "column": 0,
+          "visible_bounds": [
+            9,
+            9,
+            28,
+            27
+          ]
+        },
+        {
+          "index": 1,
+          "row": 0,
+          "column": 1,
+          "visible_bounds": [
+            5,
+            6,
+            31,
+            31
+          ]
+        }
+      ],
+      "anchor": "center",
+      "pivot": [
+        18,
+        18
+      ],
+      "states": {
+        "default": [
+          0,
+          1
+        ]
+      },
+      "group": "effects",
+      "suggested_frame_ms": 100
+    },
+    "moth-spark-puff": {
+      "file": "moth-spark-puff.png",
+      "sheet_size": [
+        192,
+        48
+      ],
+      "cell_size": [
+        48,
+        48
+      ],
+      "columns": 4,
+      "frames": [
+        {
+          "index": 0,
+          "row": 0,
+          "column": 0,
+          "visible_bounds": [
+            19,
+            19,
+            30,
+            29
+          ]
+        },
+        {
+          "index": 1,
+          "row": 0,
+          "column": 1,
+          "visible_bounds": [
+            12,
+            13,
+            37,
+            35
+          ]
+        },
+        {
+          "index": 2,
+          "row": 0,
+          "column": 2,
+          "visible_bounds": [
+            6,
+            11,
+            42,
+            38
+          ]
+        },
+        {
+          "index": 3,
+          "row": 0,
+          "column": 3,
+          "visible_bounds": [
+            9,
+            12,
+            39,
+            37
+          ]
+        }
+      ],
+      "anchor": "center",
+      "pivot": [
+        24,
+        24
+      ],
+      "states": {
+        "puff": [
+          0,
+          1,
+          2,
+          3
+        ]
+      },
+      "group": "effects",
+      "suggested_frame_ms": 100
+    },
+    "pillar-standing": {
+      "file": "pillar-standing.png",
+      "sheet_size": [
+        96,
+        96
+      ],
+      "cell_size": [
+        48,
+        96
+      ],
+      "columns": 2,
+      "frames": [
+        {
+          "index": 0,
+          "row": 0,
+          "column": 0,
+          "visible_bounds": [
+            6,
+            18,
+            42,
+            90
+          ]
+        },
+        {
+          "index": 1,
+          "row": 0,
+          "column": 1,
+          "visible_bounds": [
+            6,
+            18,
+            42,
+            90
+          ]
+        }
+      ],
+      "anchor": "bottom",
+      "pivot": [
+        24,
+        90
+      ],
+      "states": {
+        "standing": [
+          0
+        ],
+        "cracked_base": [
+          1
+        ]
+      },
+      "group": "world",
+      "suggested_frame_ms": 100
+    },
+    "pillar-fallen-horizontal": {
+      "file": "pillar-fallen-horizontal.png",
+      "sheet_size": [
+        216,
+        36
+      ],
+      "cell_size": [
+        216,
+        36
+      ],
+      "columns": 1,
+      "frames": [
+        {
+          "index": 0,
+          "row": 0,
+          "column": 0,
+          "visible_bounds": [
+            0,
+            0,
+            216,
+            36
+          ]
+        }
+      ],
+      "anchor": "center",
+      "pivot": [
+        108,
+        18
+      ],
+      "states": {
+        "default": [
+          0
+        ]
+      },
+      "group": "world",
+      "suggested_frame_ms": 100
+    },
+    "pillar-fallen-vertical": {
+      "file": "pillar-fallen-vertical.png",
+      "sheet_size": [
+        36,
+        216
+      ],
+      "cell_size": [
+        36,
+        216
+      ],
+      "columns": 1,
+      "frames": [
+        {
+          "index": 0,
+          "row": 0,
+          "column": 0,
+          "visible_bounds": [
+            0,
+            0,
+            36,
+            216
+          ]
+        }
+      ],
+      "anchor": "center",
+      "pivot": [
+        18,
+        108
+      ],
+      "states": {
+        "default": [
+          0
+        ]
+      },
+      "group": "world",
+      "suggested_frame_ms": 100
+    }
+  }
+}

@@ -8,6 +8,8 @@ const SPEED := 330.0
 const LOCK := 0.18
 
 var way := Vector2.RIGHT
+var move_dir := Vector2.RIGHT
+var moving_now := false
 var goal := Vector2.ZERO
 var darts := 0
 var bit := false
@@ -26,6 +28,7 @@ func busy() -> bool:
 
 func _act(hero: Node2D, dt: float) -> void:
 	var to: Vector2 = hero.position - position
+	moving_now = false
 	match state:
 		"run":
 			side = signf(to.x) if absf(to.x) > CLOSE else side
@@ -34,7 +37,12 @@ func _act(hero: Node2D, dt: float) -> void:
 			# Toward them in short slants, or around them when it is close already.
 			bend = 1.0 if fmod(life_t, 0.9) < 0.45 else -1.0
 			var dir_to := to.normalized() if to.length() > REACH * 0.7 else -to.normalized() * 0.3
+			var before := position
 			_slide((dir_to + to.normalized().orthogonal() * bend * 0.9).normalized() * F.n("hare_speed") * dt)
+			var moved := position - before
+			if moved.length_squared() > 0.0001:
+				move_dir = moved.normalized()
+				moving_now = true
 			make_room(dt)
 			if state_t <= 0.0 and to.length() < REACH and arena.may_attack(self) and clear_line(hero.position):
 				darts = 0
@@ -49,6 +57,10 @@ func _act(hero: Node2D, dt: float) -> void:
 		"dart":
 			var before := position
 			_go(position.direction_to(goal) * minf(SPEED * dt, position.distance_to(goal)))
+			var moved := position - before
+			if moved.length_squared() > 0.0001:
+				move_dir = moved.normalized()
+				moving_now = true
 			if not bit and strike(hero, position, 17.0, 3 if red else 2, way * 180.0):
 				bit = true
 			if position.distance_to(goal) < 3.0 or position.distance_to(before) < SPEED * dt * 0.3 or state_t <= 0.0:
@@ -95,4 +107,15 @@ func _draw() -> void:
 		"recharge": f = 16 + int(life_t * 3.0) % 2
 	if not able(arena.lead()) and state == "run":
 		f = int(life_t * 2.0) % 2
-	show_art("red-volt-hare" if red else "volt-hare", f, Vector2.ZERO, side, _warned() if state == "crouch" else Color.WHITE)
+	var sheet := "red-volt-hare" if red else "volt-hare"
+	var dir := way if state == "dart" else move_dir
+	var steep := absf(dir.y) > absf(dir.x) * 1.2
+	if steep and state in ["run", "dart"]:
+		var north := dir.y < 0.0
+		if moving_now and frozen_t <= 0.0 and not ai_off and (state == "dart" or able(arena.lead())):
+			var phase := int(life_t * (14.0 if state == "dart" else 11.0)) % 4
+			show_art(sheet + "-move-sn", (4 if north else 0) + phase)
+		else:
+			show_art(sheet + "-facings", 2 if north else 0)
+	else:
+		show_art(sheet, f, Vector2.ZERO, side, _warned() if state == "crouch" else Color.WHITE)

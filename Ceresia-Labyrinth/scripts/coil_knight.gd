@@ -9,6 +9,7 @@ const AHEAD := 24.0
 const SHUT := 1.3                # the cobalt one's plates stay closed this long
 
 var look_dir := Vector2.DOWN
+var walking_now := false
 var shut_t := 0.0
 var open_t := 0.0                # shocked by a coil
 
@@ -31,13 +32,16 @@ func tick(dt: float) -> void:
 
 func _act(hero: Node2D, dt: float) -> void:
 	var to: Vector2 = hero.position - position
+	walking_now = false
 	match state:
 		"walk":
 			if not able(hero) or to.length() > SIGHT * 1.4 * arena.level.tile:
 				return
 			look_dir = Vector2.from_angle(rotate_toward(look_dir.angle(), to.angle(), F.n("knight_turn") * dt))
 			if to.length() > 30.0 and shut_t <= 0.0:
+				var before := position
 				walk_to(hero.position, F.n("knight_walk"), dt)
+				walking_now = position.distance_squared_to(before) > 0.0001
 			make_room(dt)
 			if state_t <= 0.0 and to.length() < 50.0 and absf(look_dir.angle_to(to)) < 0.6 and arena.may_attack(self):
 				_enter("raise", F.n("knight_warn"))
@@ -107,8 +111,13 @@ func _draw() -> void:
 	if red and shut_t > 0.0 and not steep:
 		show_art("cobalt-coil-knight-close", 2 if shut_t > 0.15 else 1, Vector2.ZERO, s)
 	elif steep and state in ["walk", "rest"]:
-		var bob_up := absf(sin(life_t * 6.0)) * 1.5 if state == "walk" else 0.0
-		show_art(_sheet() + "-facings", 0 if look_dir.y > 0.0 else 2, Vector2(0, -bob_up), 1.0, Color(0.75, 0.8, 1) if shut_t > 0.0 else Color.WHITE)
+		var north := look_dir.y < 0.0
+		var tint := Color(0.75, 0.8, 1) if shut_t > 0.0 else Color.WHITE
+		if state == "walk" and walking_now and frozen_t <= 0.0 and not ai_off:
+			var f := (4 if north else 0) + int(life_t * 5.0) % 4
+			show_art(_sheet() + "-move-sn", f, Vector2.ZERO, 1.0, tint)
+		else:
+			show_art(_sheet() + "-facings", 2 if north else 0, Vector2.ZERO, 1.0, tint)
 	else:
 		var f := int(life_t * 5.0) % 4
 		match state:

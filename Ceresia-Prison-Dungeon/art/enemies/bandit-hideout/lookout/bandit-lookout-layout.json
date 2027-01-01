@@ -1,0 +1,599 @@
+{
+  "native_tile": [
+    36,
+    36
+  ],
+  "world_scale": 0.6666666666666666,
+  "sheet": [
+    384,
+    576
+  ],
+  "cell": [
+    96,
+    96
+  ],
+  "pivot": [
+    48,
+    78
+  ],
+  "pivot_type": "fixed ground contact; defeated final body remains centered below it",
+  "sampling": "nearest",
+  "alpha": "binary transparent/opaque; no ground/contact shadows, warnings/damage flashes, particles or text baked in",
+  "asymmetry": "Eyepatch over anatomical left eye, screen-right in true south/front view. True east and west action atlases; do not horizontally mirror either. West shows patched near side; east shows uncovered right eye near and far eye patch. True S and N stills.",
+  "weapon": "Original short fork-tipped wooden stick; part of actor, no independent attack particles.",
+  "directions": {
+    "E": {
+      "file": "bandit-lookout-e.png",
+      "state_frames_row_col": {
+        "stand": [
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            1
+          ]
+        ],
+        "walk": [
+          [
+            1,
+            0
+          ],
+          [
+            1,
+            1
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            1,
+            3
+          ]
+        ],
+        "back_up_tell": [
+          [
+            2,
+            0
+          ],
+          [
+            2,
+            1
+          ]
+        ],
+        "jab": [
+          [
+            3,
+            0
+          ],
+          [
+            3,
+            1
+          ]
+        ],
+        "rest": [
+          [
+            4,
+            0
+          ],
+          [
+            4,
+            1
+          ]
+        ],
+        "beaten": [
+          [
+            5,
+            0
+          ],
+          [
+            5,
+            1
+          ],
+          [
+            5,
+            2
+          ]
+        ]
+      },
+      "frames": [
+        {
+          "state": "stand",
+          "row": 0,
+          "col": 0,
+          "bounds": [
+            30,
+            25,
+            65,
+            78
+          ]
+        },
+        {
+          "state": "stand",
+          "row": 0,
+          "col": 1,
+          "bounds": [
+            30,
+            24,
+            65,
+            78
+          ]
+        },
+        {
+          "state": "walk",
+          "row": 1,
+          "col": 0,
+          "bounds": [
+            28,
+            24,
+            65,
+            78
+          ]
+        },
+        {
+          "state": "walk",
+          "row": 1,
+          "col": 1,
+          "bounds": [
+            32,
+            24,
+            68,
+            78
+          ]
+        },
+        {
+          "state": "walk",
+          "row": 1,
+          "col": 2,
+          "bounds": [
+            28,
+            23,
+            65,
+            78
+          ]
+        },
+        {
+          "state": "walk",
+          "row": 1,
+          "col": 3,
+          "bounds": [
+            32,
+            24,
+            68,
+            78
+          ]
+        },
+        {
+          "state": "back_up_tell",
+          "row": 2,
+          "col": 0,
+          "bounds": [
+            34,
+            24,
+            73,
+            78
+          ]
+        },
+        {
+          "state": "back_up_tell",
+          "row": 2,
+          "col": 1,
+          "bounds": [
+            34,
+            26,
+            76,
+            78
+          ]
+        },
+        {
+          "state": "jab",
+          "row": 3,
+          "col": 0,
+          "bounds": [
+            32,
+            25,
+            77,
+            78
+          ]
+        },
+        {
+          "state": "jab",
+          "row": 3,
+          "col": 1,
+          "bounds": [
+            32,
+            24,
+            86,
+            78
+          ]
+        },
+        {
+          "state": "rest",
+          "row": 4,
+          "col": 0,
+          "bounds": [
+            30,
+            23,
+            70,
+            78
+          ]
+        },
+        {
+          "state": "rest",
+          "row": 4,
+          "col": 1,
+          "bounds": [
+            32,
+            23,
+            67,
+            78
+          ]
+        },
+        {
+          "state": "beaten",
+          "row": 5,
+          "col": 0,
+          "bounds": [
+            22,
+            24,
+            66,
+            78
+          ]
+        },
+        {
+          "state": "beaten",
+          "row": 5,
+          "col": 1,
+          "bounds": [
+            30,
+            35,
+            75,
+            78
+          ]
+        },
+        {
+          "state": "beaten",
+          "row": 5,
+          "col": 2,
+          "bounds": [
+            17,
+            52,
+            79,
+            78
+          ]
+        }
+      ],
+      "actual_width_range": [
+        35,
+        62
+      ],
+      "actual_height_range": [
+        26,
+        55
+      ]
+    },
+    "W": {
+      "file": "bandit-lookout-w.png",
+      "state_frames_row_col": {
+        "stand": [
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            1
+          ]
+        ],
+        "walk": [
+          [
+            1,
+            0
+          ],
+          [
+            1,
+            1
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            1,
+            3
+          ]
+        ],
+        "back_up_tell": [
+          [
+            2,
+            0
+          ],
+          [
+            2,
+            1
+          ]
+        ],
+        "jab": [
+          [
+            3,
+            0
+          ],
+          [
+            3,
+            1
+          ]
+        ],
+        "rest": [
+          [
+            4,
+            0
+          ],
+          [
+            4,
+            1
+          ]
+        ],
+        "beaten": [
+          [
+            5,
+            0
+          ],
+          [
+            5,
+            1
+          ],
+          [
+            5,
+            2
+          ]
+        ]
+      },
+      "frames": [
+        {
+          "state": "stand",
+          "row": 0,
+          "col": 0,
+          "bounds": [
+            34,
+            24,
+            68,
+            78
+          ]
+        },
+        {
+          "state": "stand",
+          "row": 0,
+          "col": 1,
+          "bounds": [
+            34,
+            24,
+            67,
+            78
+          ]
+        },
+        {
+          "state": "walk",
+          "row": 1,
+          "col": 0,
+          "bounds": [
+            32,
+            24,
+            67,
+            78
+          ]
+        },
+        {
+          "state": "walk",
+          "row": 1,
+          "col": 1,
+          "bounds": [
+            32,
+            24,
+            66,
+            78
+          ]
+        },
+        {
+          "state": "walk",
+          "row": 1,
+          "col": 2,
+          "bounds": [
+            32,
+            24,
+            66,
+            78
+          ]
+        },
+        {
+          "state": "walk",
+          "row": 1,
+          "col": 3,
+          "bounds": [
+            30,
+            24,
+            64,
+            78
+          ]
+        },
+        {
+          "state": "back_up_tell",
+          "row": 2,
+          "col": 0,
+          "bounds": [
+            30,
+            25,
+            65,
+            78
+          ]
+        },
+        {
+          "state": "back_up_tell",
+          "row": 2,
+          "col": 1,
+          "bounds": [
+            30,
+            24,
+            67,
+            78
+          ]
+        },
+        {
+          "state": "jab",
+          "row": 3,
+          "col": 0,
+          "bounds": [
+            22,
+            27,
+            65,
+            78
+          ]
+        },
+        {
+          "state": "jab",
+          "row": 3,
+          "col": 1,
+          "bounds": [
+            10,
+            27,
+            61,
+            78
+          ]
+        },
+        {
+          "state": "rest",
+          "row": 4,
+          "col": 0,
+          "bounds": [
+            28,
+            26,
+            64,
+            78
+          ]
+        },
+        {
+          "state": "rest",
+          "row": 4,
+          "col": 1,
+          "bounds": [
+            30,
+            26,
+            67,
+            78
+          ]
+        },
+        {
+          "state": "beaten",
+          "row": 5,
+          "col": 0,
+          "bounds": [
+            30,
+            26,
+            70,
+            78
+          ]
+        },
+        {
+          "state": "beaten",
+          "row": 5,
+          "col": 1,
+          "bounds": [
+            28,
+            34,
+            64,
+            78
+          ]
+        },
+        {
+          "state": "beaten",
+          "row": 5,
+          "col": 2,
+          "bounds": [
+            20,
+            48,
+            76,
+            78
+          ]
+        }
+      ],
+      "actual_width_range": [
+        33,
+        56
+      ],
+      "actual_height_range": [
+        30,
+        54
+      ]
+    }
+  },
+  "suggested_frame_ms": {
+    "stand": 200,
+    "walk": 120,
+    "back_up_tell": "fit existing tell timing",
+    "jab": "sync current strike event",
+    "rest": 180,
+    "beaten": 140
+  },
+  "facings": {
+    "file": "bandit-lookout-facings.png",
+    "sheet": [
+      384,
+      96
+    ],
+    "cell": [
+      96,
+      96
+    ],
+    "pivot": [
+      48,
+      78
+    ],
+    "frames": [
+      {
+        "direction": "S",
+        "row": 0,
+        "col": 0,
+        "bounds": [
+          32,
+          23,
+          69,
+          78
+        ]
+      },
+      {
+        "direction": "E",
+        "row": 0,
+        "col": 1,
+        "bounds": [
+          30,
+          25,
+          65,
+          78
+        ]
+      },
+      {
+        "direction": "N",
+        "row": 0,
+        "col": 2,
+        "bounds": [
+          30,
+          24,
+          64,
+          78
+        ]
+      },
+      {
+        "direction": "W",
+        "row": 0,
+        "col": 3,
+        "bounds": [
+          34,
+          24,
+          68,
+          78
+        ]
+      }
+    ]
+  }
+}

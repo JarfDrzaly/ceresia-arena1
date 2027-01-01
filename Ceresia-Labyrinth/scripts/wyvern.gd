@@ -8,7 +8,9 @@ extends "res://scripts/dark_foe.gd"
 
 const Body = preload("res://scripts/wyvern_body.gd")
 const Man = preload("res://scripts/stolzar.gd")
-const HEAD = preload("res://art/enemies/labyrinth/wyvern-head.png")
+const HEAD = preload("res://art/enemies/labyrinth/wyvern-rig/head.png")
+const NECK_LINK = preload("res://art/enemies/labyrinth/wyvern-rig/neck-link.png")
+const Parts = preload("res://scripts/wyvern_parts.gd")
 const PATTERN := ["orbs", "fire", "claw", "fire"]
 const JAW := Vector2(205, 160)   # in the head's picture, what stands on `position`
 const SIZE_W := 0.667
@@ -249,23 +251,19 @@ func _neck() -> void:
 	var thick := lerpf(25.0, 30.0, clampf((from.distance_to(to) - 90.0) / 90.0, 0.0, 1.0))
 	if from.distance_to(to) < 150.0:
 		bow = from.lerp(to, 0.5) + Vector2(side * 10.0, -4)
-	var pts := []
-	for i in 15:
-		var k := i / 14.0
-		pts.append(from.lerp(bow, k).lerp(bow.lerp(to, k), k))
-	for i in 15:
-		draw_circle(pts[i], lerpf(thick, minf(thick, 21.0) - 2.0, i / 14.0) + 2.5, INK)
-	for i in 15:
-		var wide := lerpf(thick, minf(thick, 21.0) - 2.0, i / 14.0)
-		var tint := Color("2a3da8") if flash_t <= 0.0 else Color.WHITE
-		draw_circle(pts[i], wide, tint.darkened(0.25))
-		draw_circle(pts[i] + Vector2(-2, -4), wide * 0.8, tint)
-		if i % 2 == 0:
-			# Plates across the neck, each over the next one.
-			var a: float = (pts[mini(i + 1, 14)] - pts[maxi(i - 1, 0)]).angle()
-			draw_arc(pts[i], wide * 0.88, a - 1.25, a + 1.25, 14, Color("e8b04a"), 2.5)
-			draw_arc(pts[i], wide * 0.6, a - 1.15, a + 1.15, 12, Color("5a78f0"), 2.0)
+	# Link art follows the existing curved neck anchors. Draw farther segments before the
+	# head; sprites overlap so the joint remains closed while it tracks or lowers.
+	var count := clampi(int(ceil(from.distance_to(to) / 21.0)), 4, 12)
+	var tint := Color(4, 4, 4) if flash_t > 0.0 else Color.WHITE
+	for i in count:
+		var k0 := i / float(count)
+		var k1 := (i + 1) / float(count)
+		var a := from.lerp(bow, k0).lerp(bow.lerp(to, k0), k0)
+		var b := from.lerp(bow, k1).lerp(bow.lerp(to, k1), k1)
+		var wide := lerpf(thick, minf(thick, 21.0) - 2.0, (k0 + k1) * 0.5)
+		Parts.link(self, NECK_LINK, a, b, wide * 2.1, wide * 0.65, tint)
 
 
 func fallen_look() -> Array:
 	return []
+

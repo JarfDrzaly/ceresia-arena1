@@ -1,0 +1,325 @@
+{
+  "sheet": "stolzar-human-actions-n.png",
+  "sheet_size": [
+    512,
+    512
+  ],
+  "cell_size": [
+    128,
+    128
+  ],
+  "columns": 4,
+  "rows": 4,
+  "pivot": [
+    64,
+    121
+  ],
+  "frames": [
+    {
+      "index": 0,
+      "state": "glide",
+      "frame": 0,
+      "duration_ms_visual_suggestion": 200,
+      "facing": "N",
+      "rect_xywh": [
+        0,
+        0,
+        128,
+        128
+      ],
+      "alpha_bounds_xywh": [
+        28,
+        15,
+        72,
+        106
+      ]
+    },
+    {
+      "index": 1,
+      "state": "glide",
+      "frame": 1,
+      "duration_ms_visual_suggestion": 200,
+      "facing": "N",
+      "rect_xywh": [
+        128,
+        0,
+        128,
+        128
+      ],
+      "alpha_bounds_xywh": [
+        15,
+        19,
+        81,
+        102
+      ]
+    },
+    {
+      "index": 2,
+      "state": "beam",
+      "frame": 0,
+      "duration_ms_visual_suggestion": 180,
+      "facing": "N",
+      "rect_xywh": [
+        256,
+        0,
+        128,
+        128
+      ],
+      "alpha_bounds_xywh": [
+        30,
+        10,
+        78,
+        111
+      ]
+    },
+    {
+      "index": 3,
+      "state": "beam",
+      "frame": 1,
+      "duration_ms_visual_suggestion": 180,
+      "facing": "N",
+      "rect_xywh": [
+        384,
+        0,
+        128,
+        128
+      ],
+      "alpha_bounds_xywh": [
+        19,
+        19,
+        88,
+        102
+      ]
+    },
+    {
+      "index": 4,
+      "state": "orbs",
+      "frame": 0,
+      "duration_ms_visual_suggestion": 180,
+      "facing": "N",
+      "rect_xywh": [
+        0,
+        128,
+        128,
+        128
+      ],
+      "alpha_bounds_xywh": [
+        31,
+        17,
+        75,
+        104
+      ]
+    },
+    {
+      "index": 5,
+      "state": "orbs",
+      "frame": 1,
+      "duration_ms_visual_suggestion": 180,
+      "facing": "N",
+      "rect_xywh": [
+        128,
+        128,
+        128,
+        128
+      ],
+      "alpha_bounds_xywh": [
+        23,
+        16,
+        87,
+        105
+      ]
+    },
+    {
+      "index": 6,
+      "state": "meteor",
+      "frame": 0,
+      "duration_ms_visual_suggestion": 180,
+      "facing": "N",
+      "rect_xywh": [
+        256,
+        128,
+        128,
+        128
+      ],
+      "alpha_bounds_xywh": [
+        28,
+        2,
+        76,
+        119
+      ]
+    },
+    {
+      "index": 7,
+      "state": "meteor",
+      "frame": 1,
+      "duration_ms_visual_suggestion": 180,
+      "facing": "N",
+      "rect_xywh": [
+        384,
+        128,
+        128,
+        128
+      ],
+      "alpha_bounds_xywh": [
+        25,
+        14,
+        85,
+        107
+      ]
+    },
+    {
+      "index": 8,
+      "state": "walk",
+      "frame": 0,
+      "duration_ms_visual_suggestion": 143,
+      "facing": "N",
+      "rect_xywh": [
+        0,
+        256,
+        128,
+        128
+      ],
+      "alpha_bounds_xywh": [
+        47,
+        15,
+        62,
+        106
+      ]
+    },
+    {
+      "index": 9,
+      "state": "walk",
+      "frame": 1,
+      "duration_ms_visual_suggestion": 143,
+      "facing": "N",
+      "rect_xywh": [
+        128,
+        256,
+        128,
+        128
+      ],
+      "alpha_bounds_xywh": [
+        35,
+        15,
+        68,
+        106
+      ]
+    },
+    {
+      "index": 10,
+      "state": "walk",
+      "frame": 2,
+      "duration_ms_visual_suggestion": 143,
+      "facing": "N",
+      "rect_xywh": [
+        256,
+        256,
+        128,
+        128
+      ],
+      "alpha_bounds_xywh": [
+        41,
+        14,
+        63,
+        107
+      ]
+    },
+    {
+      "index": 11,
+      "state": "walk",
+      "frame": 3,
+      "duration_ms_visual_suggestion": 143,
+      "facing": "N",
+      "rect_xywh": [
+        384,
+        256,
+        128,
+        128
+      ],
+      "alpha_bounds_xywh": [
+        34,
+        13,
+        67,
+        108
+      ]
+    },
+    {
+      "index": 12,
+      "state": "reel",
+      "frame": 0,
+      "duration_ms_visual_suggestion": 180,
+      "facing": "N",
+      "rect_xywh": [
+        0,
+        384,
+        128,
+        128
+      ],
+      "alpha_bounds_xywh": [
+        18,
+        15,
+        97,
+        106
+      ]
+    },
+    {
+      "index": 13,
+      "state": "reel",
+      "frame": 1,
+      "duration_ms_visual_suggestion": 180,
+      "facing": "N",
+      "rect_xywh": [
+        128,
+        384,
+        128,
+        128
+      ],
+      "alpha_bounds_xywh": [
+        27,
+        18,
+        81,
+        103
+      ]
+    },
+    {
+      "index": 14,
+      "state": "idle",
+      "frame": 0,
+      "duration_ms_visual_suggestion": 400,
+      "facing": "N",
+      "rect_xywh": [
+        256,
+        384,
+        128,
+        128
+      ],
+      "alpha_bounds_xywh": [
+        34,
+        14,
+        70,
+        107
+      ]
+    },
+    {
+      "index": 15,
+      "state": "idle",
+      "frame": 1,
+      "duration_ms_visual_suggestion": 400,
+      "facing": "N",
+      "rect_xywh": [
+        384,
+        384,
+        128,
+        128
+      ],
+      "alpha_bounds_xywh": [
+        33,
+        14,
+        72,
+        107
+      ]
+    }
+  ],
+  "render_scale": "2/3",
+  "notes": "Opaque base art for all phases. Ghost uses runtime tint, trails and lift; beam/orbs/meteor effects are separate; no baked shadows or effects."
+}

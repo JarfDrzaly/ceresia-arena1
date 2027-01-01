@@ -8,7 +8,35 @@ New this time: **[Stolzar's Labyrinth](Ceresia-Labyrinth/)**, the final dungeon,
 
 [LABYRINTH_NOTES.md](Ceresia-Labyrinth/LABYRINTH_NOTES.md) and [SECRET_MANOR_NOTES.md](Ceresia-Secret-Manor/SECRET_MANOR_NOTES.md) explain the rooms, the bosses and the "Start at" slider (View / F1).
 
-## Next for ChatGPT
+## ChatGPT follow-up — December 30, 2026
+
+The [Prison Dungeon 1](Ceresia-Prison-Dungeon/) is a new independent copy of the Labyrinth build with both visits from the December 27 Draft 7 maps (16 distinct room instances, Start at 146–161). Launch **Play Prison Dungeon.bat**. See [PRISON_DUNGEON_NOTES.md](Ceresia-Prison-Dungeon/PRISON_DUNGEON_NOTES.md) for routes, equipment recovery, music, signs and testing. The old Labyrinth launcher and Secret Manor folder are preserved separately.
+
+- Prison: stealth and gear recovery, both Amethyst encounters, guard dogs and guards, Latchline route, ring and lever puzzles, optional amulets. Original approved music loop, Amethyst and guard sprites. Placeholder stage art and a test-only story bridge remain.
+- Labyrinth and Prison copies share new Stolzar ghost/physical action sprites, articulated upper-half wyvern, Stone Golem S/N strides, Stone Colossus E/N movement, Coil Knight and Volt Hare S/N movement. Existing game rules and attack geometry are unchanged.
+- Godot 4.8: prison mechanics **140/140** and continuous route **27/27** on the prison implementation, plus targeted cleanup suites: Windom 33/33, Nature 11/11, Stolzar gameplay 22/22 and visual selection 31/31, wyvern 2/2. The route test isolates stealth AI and replenishes HP in combat; survival balance, physical controller feel and the Windows launcher still need Jared's hands-on playtest.
+
+## Jared's Prison Dungeon playtest feedback — Saturday, January 2, 2027
+
+Recorded after his hands-on test on December 30. The overall dungeon layout is approved; the following six changes are **pending** for the next joint Claude/ChatGPT work session. No gameplay changes have been made for this feedback yet.
+
+- [ ] **Fair guard placement / stealth:** Some guards, especially around the key in the Laundry (Start at 149), catch the player automatically. Adjust spawn positions, facing, patrol routes and approach space so the player can reach the key by timing a fair stealth route. Test from the normal doorway with live guard AI, not only with patrols held.
+- [ ] **Amethyst arenas and rematch:** The boss fight space is too large. Review the Audience Hall (151) and Paper Maze (161) and shrink the oversized arena space. Make Amethyst more aggressive in the second encounter while keeping it fair in the smaller arena; retain the two distinct encounters.
+- [ ] **Mayor story scene:** Include the NPC in the scene with the mayor. Jared explained that "he’s under her vixen control." Confirm which character is controlled and the NPC's identity against the story before writing dialogue; don't replace his plot with a new one.
+- [ ] **Latchline unlock presentation / HUD:** When the Latchline is unlocked in the Chain Vault (156), play its item-acquisition animation/shine-get and display the newly unlocked tool in the HUD. Check selection and use immediately afterward. Jared expects this integration to be straightforward for Claude.
+- [ ] **Prison enemy variety:** Make hounds more common alongside the guards and add rats throughout appropriate dungeon rooms. Preserve the stealth rules and avoid unavoidable detection or damage at room entrances.
+- [ ] **Magic Amulet placement:** In the four-Latchline-point T formation, move the Magic Amulet behind the wall on the right side. Confirm the intended room and reachable route in the live map, and remove the old duplicate pickup if relocating it.
+
+Keep the approved dungeon topology unless these adjustments require a local change. Re-test the key route with live patrols, both boss encounters, Latchline acquisition and HUD, enemy placement, and the new amulet route on Saturday. See [Prison Dungeon notes](Ceresia-Prison-Dungeon/PRISON_DUNGEON_NOTES.md) for room numbers and the current implementation.
+
+### Implementation pointers for Saturday (read-only review, December 31)
+
+- Laundry (149): the existing patrol and key route share the last three waypoints (11.5, 4.5), (11.5, 2.5), (16.5, 2.5). Detection checks both heroes. Reposition the guard locally and test the return journey as well as the approach with live AI.
+- Chain Vault (156): the approved widescreen Latchline artwork already exists in [PR #8](https://github.com/JarfDrzaly/ceresia-arena1/pull/8/files) as `Latchline-Shine-Get-16x9.png`. Reuse the existing Mothlight `challenges.show_find` presentation (including its jingle) instead of creating another card or playing the jingle twice. Verify the actual visible HUD and first cast after acquisition.
+- Both Amethyst arenas are 45 tiles wide. Her blink currently searches for a safe point 96 pixels from the player; test wall-adjacent blinks and preserve the Latchline interrupt window when increasing the rematch's aggression.
+- Ring Works (160) is the strongest match for the four-anchor T formation. The existing Magic Amulet is in Evidence II (159); verify the right-wall pocket in Ring Works before moving it. Leave the separate Heart Amulet in Broken Corridor (153).
+
+## Original Claude handoff (completed in this branch)
 
 ### 1. The Prison Dungeon
 Build it in a copy of **Ceresia-Labyrinth**, in a new folder. Jared has the room layouts. These points keep the later merge with the manor small:
@@ -32,6 +60,7 @@ Jared tested and approved the other builds. The beach demo's look is still the v
 
 | Build | What it is | Start it with |
 |---|---|---|
+| **[Prison Dungeon 1](Ceresia-Prison-Dungeon/)** | Newest separate playtest: both prison visits and animation cleanup | `Play Prison Dungeon.bat` |
 | **[Stolzar's Labyrinth 1](Ceresia-Labyrinth/)** | **Newest, work from this one.** The final dungeon, plus every earlier dungeon | `Play Labyrinth.bat` |
 | **[Secret Manor 1.1](Ceresia-Secret-Manor/)** | **Newest.** The secret dungeon, plus every earlier dungeon | `Play Secret Manor.bat` |
 | [Bandit Hideout 3.1](Ceresia-Bandit-Hideout/) | Older. The Bandit Hideout, plus the roads and all three dungeons | `Play Bandit Hideout.bat` |

@@ -49,3 +49,9 @@ Losing to the Guardian puts them back on the rings, losing to Stolzar outside hi
 
 ## Checks
 `--lab-selftest --part=...` plays the rooms and the fights through the real controls, `--lab-shots --only=...` takes pictures. The older build tests still run too; only the old Foundry parts fail, as before. Not tried on Windows or with a controller by Claude.
+
+## December 30 art cleanup
+- Stolzar's human form has distinct S/E/N hover, beam/orb/meteor cast, four-step walk, recoil and idle art, with three kneel/defeat poses. Ghost transparency, floating displacement and trails remain runtime effects. His Nature cameo is unchanged.
+- The wyvern is now articulated above the broken floor: separate wings, chest, neck links, head, arm and claw. Existing hit geometry and attack sequencing are unchanged; the game still clips the model to the floor edge.
+- Stone Golem now has four stronger strides S/N including cobalt; Colossus follows actual travel with new E/N walks. Coil Knight and Volt Hare now have four-frame S/N movement, including their elite variants. Spark Mote continues its existing nondirectional drift.
+- Visual/AI state changes are confined to the relevant render paths. See the adjacent sprite-layout JSON and wyvern-rig README for native anchors. 

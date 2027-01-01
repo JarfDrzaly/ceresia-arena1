@@ -1,0 +1,1529 @@
+{
+  "palette_source": "Jared element diagram, December 28 2026: sampled most frequent color interiors.",
+  "palette": {
+    "earth": "#3e8948",
+    "fire": "#e33c44",
+    "nature": "#e4a675",
+    "aqua": "#073cfc",
+    "ice": "#2ce8f4",
+    "windom": "#950aa1",
+    "light": "#fee861",
+    "dark": "#252b43"
+  },
+  "cell_native": [
+    64,
+    96
+  ],
+  "draw_scale": 0.6666666666666666,
+  "world_art_note": "Small pickup sprite, not literal physical scale. Canon scene length 7\u20138 inches tip to tip.",
+  "crystals": {
+    "aurora": {
+      "world": {
+        "file": "aurora-crystal.png",
+        "sheet": [
+          256,
+          96
+        ],
+        "cell": [
+          64,
+          96
+        ],
+        "columns": 4,
+        "rows": 1,
+        "pivot": [
+          32,
+          92
+        ],
+        "pivot_type": "base",
+        "frame_count": 4,
+        "frames": [
+          {
+            "row": 0,
+            "col": 0,
+            "state": "shimmer_0",
+            "visible_bounds": [
+              27,
+              72,
+              36,
+              91
+            ],
+            "visible_size": [
+              9,
+              19
+            ]
+          },
+          {
+            "row": 0,
+            "col": 1,
+            "state": "shimmer_1",
+            "visible_bounds": [
+              27,
+              73,
+              36,
+              91
+            ],
+            "visible_size": [
+              9,
+              18
+            ]
+          },
+          {
+            "row": 0,
+            "col": 2,
+            "state": "shimmer_2",
+            "visible_bounds": [
+              27,
+              72,
+              36,
+              91
+            ],
+            "visible_size": [
+              9,
+              19
+            ]
+          },
+          {
+            "row": 0,
+            "col": 3,
+            "state": "shimmer_3",
+            "visible_bounds": [
+              27,
+              73,
+              36,
+              91
+            ],
+            "visible_size": [
+              9,
+              18
+            ]
+          }
+        ]
+      },
+      "detail": {
+        "file": "aurora-crystal-detail.png",
+        "sheet": [
+          256,
+          96
+        ],
+        "cell": [
+          64,
+          96
+        ],
+        "columns": 4,
+        "rows": 1,
+        "pivot": [
+          32,
+          92
+        ],
+        "pivot_type": "base",
+        "frame_count": 4,
+        "frames": [
+          {
+            "row": 0,
+            "col": 0,
+            "state": "shimmer_0",
+            "visible_bounds": [
+              15,
+              21,
+              49,
+              91
+            ],
+            "visible_size": [
+              34,
+              70
+            ]
+          },
+          {
+            "row": 0,
+            "col": 1,
+            "state": "shimmer_1",
+            "visible_bounds": [
+              15,
+              21,
+              49,
+              91
+            ],
+            "visible_size": [
+              34,
+              70
+            ]
+          },
+          {
+            "row": 0,
+            "col": 2,
+            "state": "shimmer_2",
+            "visible_bounds": [
+              15,
+              21,
+              49,
+              91
+            ],
+            "visible_size": [
+              34,
+              70
+            ]
+          },
+          {
+            "row": 0,
+            "col": 3,
+            "state": "shimmer_3",
+            "visible_bounds": [
+              15,
+              21,
+              49,
+              91
+            ],
+            "visible_size": [
+              34,
+              70
+            ]
+          }
+        ]
+      },
+      "reference": "reference/aurora-crystal-reference.png"
+    },
+    "earth": {
+      "world": {
+        "file": "earth-crystal.png",
+        "sheet": [
+          256,
+          96
+        ],
+        "cell": [
+          64,
+          96
+        ],
+        "columns": 4,
+        "rows": 1,
+        "pivot": [
+          32,
+          92
+        ],
+        "pivot_type": "base",
+        "frame_count": 4,
+        "frames": [
+          {
+            "row": 0,
+            "col": 0,
+            "state": "shimmer_0",
+            "visible_bounds": [
+              27,
+              72,
+              36,
+              91
+            ],
+            "visible_size": [
+              9,
+              19
+            ]
+          },
+          {
+            "row": 0,
+            "col": 1,
+            "state": "shimmer_1",
+            "visible_bounds": [
+              27,
+              73,
+              36,
+              91
+            ],
+            "visible_size": [
+              9,
+              18
+            ]
+          },
+          {
+            "row": 0,
+            "col": 2,
+            "state": "shimmer_2",
+            "visible_bounds": [
+              27,
+              72,
+              36,
+              91
+            ],
+            "visible_size": [
+              9,
+              19
+            ]
+          },
+          {
+            "row": 0,
+            "col": 3,
+            "state": "shimmer_3",
+            "visible_bounds": [
+              27,
+              73,
+              36,
+              91
+            ],
+            "visible_size": [
+              9,
+              18
+            ]
+          }
+        ]
+      },
+      "detail": {
+        "file": "earth-crystal-detail.png",
+        "sheet": [
+          256,
+          96
+        ],
+        "cell": [
+          64,
+          96
+        ],
+        "columns": 4,
+        "rows": 1,
+        "pivot": [
+          32,
+          92
+        ],
+        "pivot_type": "base",
+        "frame_count": 4,
+        "frames": [
+          {
+            "row": 0,
+            "col": 0,
+            "state": "shimmer_0",
+            "visible_bounds": [
+              15,
+              21,
+              49,
+              91
+            ],
+            "visible_size": [
+              34,
+              70
+            ]
+          },
+          {
+            "row": 0,
+            "col": 1,
+            "state": "shimmer_1",
+            "visible_bounds": [
+              15,
+              21,
+              49,
+              91
+            ],
+            "visible_size": [
+              34,
+              70
+            ]
+          },
+          {
+            "row": 0,
+            "col": 2,
+            "state": "shimmer_2",
+            "visible_bounds": [
+              15,
+              21,
+              49,
+              91
+            ],
+            "visible_size": [
+              34,
+              70
+            ]
+          },
+          {
+            "row": 0,
+            "col": 3,
+            "state": "shimmer_3",
+            "visible_bounds": [
+              15,
+              21,
+              49,
+              91
+            ],
+            "visible_size": [
+              34,
+              70
+            ]
+          }
+        ]
+      },
+      "reference": "reference/earth-crystal-reference.png"
+    },
+    "fire": {
+      "world": {
+        "file": "fire-crystal.png",
+        "sheet": [
+          256,
+          96
+        ],
+        "cell": [
+          64,
+          96
+        ],
+        "columns": 4,
+        "rows": 1,
+        "pivot": [
+          32,
+          92
+        ],
+        "pivot_type": "base",
+        "frame_count": 4,
+        "frames": [
+          {
+            "row": 0,
+            "col": 0,
+            "state": "shimmer_0",
+            "visible_bounds": [
+              27,
+              72,
+              36,
+              91
+            ],
+            "visible_size": [
+              9,
+              19
+            ]
+          },
+          {
+            "row": 0,
+            "col": 1,
+            "state": "shimmer_1",
+            "visible_bounds": [
+              27,
+              73,
+              36,
+              91
+            ],
+            "visible_size": [
+              9,
+              18
+            ]
+          },
+          {
+            "row": 0,
+            "col": 2,
+            "state": "shimmer_2",
+            "visible_bounds": [
+              27,
+              72,
+              36,
+              91
+            ],
+            "visible_size": [
+              9,
+              19
+            ]
+          },
+          {
+            "row": 0,
+            "col": 3,
+            "state": "shimmer_3",
+            "visible_bounds": [
+              27,
+              73,
+              36,
+              91
+            ],
+            "visible_size": [
+              9,
+              18
+            ]
+          }
+        ]
+      },
+      "detail": {
+        "file": "fire-crystal-detail.png",
+        "sheet": [
+          256,
+          96
+        ],
+        "cell": [
+          64,
+          96
+        ],
+        "columns": 4,
+        "rows": 1,
+        "pivot": [
+          32,
+          92
+        ],
+        "pivot_type": "base",
+        "frame_count": 4,
+        "frames": [
+          {
+            "row": 0,
+            "col": 0,
+            "state": "shimmer_0",
+            "visible_bounds": [
+              15,
+              21,
+              49,
+              91
+            ],
+            "visible_size": [
+              34,
+              70
+            ]
+          },
+          {
+            "row": 0,
+            "col": 1,
+            "state": "shimmer_1",
+            "visible_bounds": [
+              15,
+              21,
+              49,
+              91
+            ],
+            "visible_size": [
+              34,
+              70
+            ]
+          },
+          {
+            "row": 0,
+            "col": 2,
+            "state": "shimmer_2",
+            "visible_bounds": [
+              15,
+              21,
+              49,
+              91
+            ],
+            "visible_size": [
+              34,
+              70
+            ]
+          },
+          {
+            "row": 0,
+            "col": 3,
+            "state": "shimmer_3",
+            "visible_bounds": [
+              15,
+              21,
+              49,
+              91
+            ],
+            "visible_size": [
+              34,
+              70
+            ]
+          }
+        ]
+      },
+      "reference": "reference/fire-crystal-reference.png"
+    },
+    "nature": {
+      "world": {
+        "file": "nature-crystal.png",
+        "sheet": [
+          256,
+          96
+        ],
+        "cell": [
+          64,
+          96
+        ],
+        "columns": 4,
+        "rows": 1,
+        "pivot": [
+          32,
+          92
+        ],
+        "pivot_type": "base",
+        "frame_count": 4,
+        "frames": [
+          {
+            "row": 0,
+            "col": 0,
+            "state": "shimmer_0",
+            "visible_bounds": [
+              27,
+              72,
+              36,
+              91
+            ],
+            "visible_size": [
+              9,
+              19
+            ]
+          },
+          {
+            "row": 0,
+            "col": 1,
+            "state": "shimmer_1",
+            "visible_bounds": [
+              27,
+              73,
+              36,
+              91
+            ],
+            "visible_size": [
+              9,
+              18
+            ]
+          },
+          {
+            "row": 0,
+            "col": 2,
+            "state": "shimmer_2",
+            "visible_bounds": [
+              27,
+              72,
+              36,
+              91
+            ],
+            "visible_size": [
+              9,
+              19
+            ]
+          },
+          {
+            "row": 0,
+            "col": 3,
+            "state": "shimmer_3",
+            "visible_bounds": [
+              27,
+              73,
+              36,
+              91
+            ],
+            "visible_size": [
+              9,
+              18
+            ]
+          }
+        ]
+      },
+      "detail": {
+        "file": "nature-crystal-detail.png",
+        "sheet": [
+          256,
+          96
+        ],
+        "cell": [
+          64,
+          96
+        ],
+        "columns": 4,
+        "rows": 1,
+        "pivot": [
+          32,
+          92
+        ],
+        "pivot_type": "base",
+        "frame_count": 4,
+        "frames": [
+          {
+            "row": 0,
+            "col": 0,
+            "state": "shimmer_0",
+            "visible_bounds": [
+              15,
+              21,
+              49,
+              91
+            ],
+            "visible_size": [
+              34,
+              70
+            ]
+          },
+          {
+            "row": 0,
+            "col": 1,
+            "state": "shimmer_1",
+            "visible_bounds": [
+              15,
+              21,
+              49,
+              91
+            ],
+            "visible_size": [
+              34,
+              70
+            ]
+          },
+          {
+            "row": 0,
+            "col": 2,
+            "state": "shimmer_2",
+            "visible_bounds": [
+              15,
+              21,
+              49,
+              91
+            ],
+            "visible_size": [
+              34,
+              70
+            ]
+          },
+          {
+            "row": 0,
+            "col": 3,
+            "state": "shimmer_3",
+            "visible_bounds": [
+              15,
+              21,
+              49,
+              91
+            ],
+            "visible_size": [
+              34,
+              70
+            ]
+          }
+        ]
+      },
+      "reference": "reference/nature-crystal-reference.png"
+    },
+    "aqua": {
+      "world": {
+        "file": "aqua-crystal.png",
+        "sheet": [
+          256,
+          96
+        ],
+        "cell": [
+          64,
+          96
+        ],
+        "columns": 4,
+        "rows": 1,
+        "pivot": [
+          32,
+          92
+        ],
+        "pivot_type": "base",
+        "frame_count": 4,
+        "frames": [
+          {
+            "row": 0,
+            "col": 0,
+            "state": "shimmer_0",
+            "visible_bounds": [
+              27,
+              72,
+              36,
+              91
+            ],
+            "visible_size": [
+              9,
+              19
+            ]
+          },
+          {
+            "row": 0,
+            "col": 1,
+            "state": "shimmer_1",
+            "visible_bounds": [
+              27,
+              73,
+              36,
+              91
+            ],
+            "visible_size": [
+              9,
+              18
+            ]
+          },
+          {
+            "row": 0,
+            "col": 2,
+            "state": "shimmer_2",
+            "visible_bounds": [
+              27,
+              72,
+              36,
+              91
+            ],
+            "visible_size": [
+              9,
+              19
+            ]
+          },
+          {
+            "row": 0,
+            "col": 3,
+            "state": "shimmer_3",
+            "visible_bounds": [
+              27,
+              73,
+              36,
+              91
+            ],
+            "visible_size": [
+              9,
+              18
+            ]
+          }
+        ]
+      },
+      "detail": {
+        "file": "aqua-crystal-detail.png",
+        "sheet": [
+          256,
+          96
+        ],
+        "cell": [
+          64,
+          96
+        ],
+        "columns": 4,
+        "rows": 1,
+        "pivot": [
+          32,
+          92
+        ],
+        "pivot_type": "base",
+        "frame_count": 4,
+        "frames": [
+          {
+            "row": 0,
+            "col": 0,
+            "state": "shimmer_0",
+            "visible_bounds": [
+              15,
+              21,
+              49,
+              91
+            ],
+            "visible_size": [
+              34,
+              70
+            ]
+          },
+          {
+            "row": 0,
+            "col": 1,
+            "state": "shimmer_1",
+            "visible_bounds": [
+              15,
+              21,
+              49,
+              91
+            ],
+            "visible_size": [
+              34,
+              70
+            ]
+          },
+          {
+            "row": 0,
+            "col": 2,
+            "state": "shimmer_2",
+            "visible_bounds": [
+              15,
+              21,
+              49,
+              91
+            ],
+            "visible_size": [
+              34,
+              70
+            ]
+          },
+          {
+            "row": 0,
+            "col": 3,
+            "state": "shimmer_3",
+            "visible_bounds": [
+              15,
+              21,
+              49,
+              91
+            ],
+            "visible_size": [
+              34,
+              70
+            ]
+          }
+        ]
+      },
+      "reference": "reference/aqua-crystal-reference.png"
+    },
+    "ice": {
+      "world": {
+        "file": "ice-crystal.png",
+        "sheet": [
+          256,
+          96
+        ],
+        "cell": [
+          64,
+          96
+        ],
+        "columns": 4,
+        "rows": 1,
+        "pivot": [
+          32,
+          92
+        ],
+        "pivot_type": "base",
+        "frame_count": 4,
+        "frames": [
+          {
+            "row": 0,
+            "col": 0,
+            "state": "shimmer_0",
+            "visible_bounds": [
+              27,
+              72,
+              36,
+              91
+            ],
+            "visible_size": [
+              9,
+              19
+            ]
+          },
+          {
+            "row": 0,
+            "col": 1,
+            "state": "shimmer_1",
+            "visible_bounds": [
+              27,
+              73,
+              36,
+              91
+            ],
+            "visible_size": [
+              9,
+              18
+            ]
+          },
+          {
+            "row": 0,
+            "col": 2,
+            "state": "shimmer_2",
+            "visible_bounds": [
+              27,
+              72,
+              36,
+              91
+            ],
+            "visible_size": [
+              9,
+              19
+            ]
+          },
+          {
+            "row": 0,
+            "col": 3,
+            "state": "shimmer_3",
+            "visible_bounds": [
+              27,
+              73,
+              36,
+              91
+            ],
+            "visible_size": [
+              9,
+              18
+            ]
+          }
+        ]
+      },
+      "detail": {
+        "file": "ice-crystal-detail.png",
+        "sheet": [
+          256,
+          96
+        ],
+        "cell": [
+          64,
+          96
+        ],
+        "columns": 4,
+        "rows": 1,
+        "pivot": [
+          32,
+          92
+        ],
+        "pivot_type": "base",
+        "frame_count": 4,
+        "frames": [
+          {
+            "row": 0,
+            "col": 0,
+            "state": "shimmer_0",
+            "visible_bounds": [
+              15,
+              21,
+              49,
+              91
+            ],
+            "visible_size": [
+              34,
+              70
+            ]
+          },
+          {
+            "row": 0,
+            "col": 1,
+            "state": "shimmer_1",
+            "visible_bounds": [
+              15,
+              21,
+              49,
+              91
+            ],
+            "visible_size": [
+              34,
+              70
+            ]
+          },
+          {
+            "row": 0,
+            "col": 2,
+            "state": "shimmer_2",
+            "visible_bounds": [
+              15,
+              21,
+              49,
+              91
+            ],
+            "visible_size": [
+              34,
+              70
+            ]
+          },
+          {
+            "row": 0,
+            "col": 3,
+            "state": "shimmer_3",
+            "visible_bounds": [
+              15,
+              21,
+              49,
+              91
+            ],
+            "visible_size": [
+              34,
+              70
+            ]
+          }
+        ]
+      },
+      "reference": "reference/ice-crystal-reference.png"
+    },
+    "windom": {
+      "world": {
+        "file": "windom-crystal.png",
+        "sheet": [
+          256,
+          96
+        ],
+        "cell": [
+          64,
+          96
+        ],
+        "columns": 4,
+        "rows": 1,
+        "pivot": [
+          32,
+          92
+        ],
+        "pivot_type": "base",
+        "frame_count": 4,
+        "frames": [
+          {
+            "row": 0,
+            "col": 0,
+            "state": "shimmer_0",
+            "visible_bounds": [
+              27,
+              72,
+              36,
+              91
+            ],
+            "visible_size": [
+              9,
+              19
+            ]
+          },
+          {
+            "row": 0,
+            "col": 1,
+            "state": "shimmer_1",
+            "visible_bounds": [
+              27,
+              73,
+              36,
+              91
+            ],
+            "visible_size": [
+              9,
+              18
+            ]
+          },
+          {
+            "row": 0,
+            "col": 2,
+            "state": "shimmer_2",
+            "visible_bounds": [
+              27,
+              72,
+              36,
+              91
+            ],
+            "visible_size": [
+              9,
+              19
+            ]
+          },
+          {
+            "row": 0,
+            "col": 3,
+            "state": "shimmer_3",
+            "visible_bounds": [
+              27,
+              73,
+              36,
+              91
+            ],
+            "visible_size": [
+              9,
+              18
+            ]
+          }
+        ]
+      },
+      "detail": {
+        "file": "windom-crystal-detail.png",
+        "sheet": [
+          256,
+          96
+        ],
+        "cell": [
+          64,
+          96
+        ],
+        "columns": 4,
+        "rows": 1,
+        "pivot": [
+          32,
+          92
+        ],
+        "pivot_type": "base",
+        "frame_count": 4,
+        "frames": [
+          {
+            "row": 0,
+            "col": 0,
+            "state": "shimmer_0",
+            "visible_bounds": [
+              15,
+              21,
+              49,
+              91
+            ],
+            "visible_size": [
+              34,
+              70
+            ]
+          },
+          {
+            "row": 0,
+            "col": 1,
+            "state": "shimmer_1",
+            "visible_bounds": [
+              15,
+              21,
+              49,
+              91
+            ],
+            "visible_size": [
+              34,
+              70
+            ]
+          },
+          {
+            "row": 0,
+            "col": 2,
+            "state": "shimmer_2",
+            "visible_bounds": [
+              15,
+              21,
+              49,
+              91
+            ],
+            "visible_size": [
+              34,
+              70
+            ]
+          },
+          {
+            "row": 0,
+            "col": 3,
+            "state": "shimmer_3",
+            "visible_bounds": [
+              15,
+              21,
+              49,
+              91
+            ],
+            "visible_size": [
+              34,
+              70
+            ]
+          }
+        ]
+      },
+      "reference": "reference/windom-crystal-reference.png"
+    },
+    "light": {
+      "world": {
+        "file": "light-crystal.png",
+        "sheet": [
+          256,
+          96
+        ],
+        "cell": [
+          64,
+          96
+        ],
+        "columns": 4,
+        "rows": 1,
+        "pivot": [
+          32,
+          92
+        ],
+        "pivot_type": "base",
+        "frame_count": 4,
+        "frames": [
+          {
+            "row": 0,
+            "col": 0,
+            "state": "shimmer_0",
+            "visible_bounds": [
+              27,
+              72,
+              36,
+              91
+            ],
+            "visible_size": [
+              9,
+              19
+            ]
+          },
+          {
+            "row": 0,
+            "col": 1,
+            "state": "shimmer_1",
+            "visible_bounds": [
+              27,
+              73,
+              36,
+              91
+            ],
+            "visible_size": [
+              9,
+              18
+            ]
+          },
+          {
+            "row": 0,
+            "col": 2,
+            "state": "shimmer_2",
+            "visible_bounds": [
+              27,
+              72,
+              36,
+              91
+            ],
+            "visible_size": [
+              9,
+              19
+            ]
+          },
+          {
+            "row": 0,
+            "col": 3,
+            "state": "shimmer_3",
+            "visible_bounds": [
+              27,
+              73,
+              36,
+              91
+            ],
+            "visible_size": [
+              9,
+              18
+            ]
+          }
+        ]
+      },
+      "detail": {
+        "file": "light-crystal-detail.png",
+        "sheet": [
+          256,
+          96
+        ],
+        "cell": [
+          64,
+          96
+        ],
+        "columns": 4,
+        "rows": 1,
+        "pivot": [
+          32,
+          92
+        ],
+        "pivot_type": "base",
+        "frame_count": 4,
+        "frames": [
+          {
+            "row": 0,
+            "col": 0,
+            "state": "shimmer_0",
+            "visible_bounds": [
+              15,
+              21,
+              49,
+              91
+            ],
+            "visible_size": [
+              34,
+              70
+            ]
+          },
+          {
+            "row": 0,
+            "col": 1,
+            "state": "shimmer_1",
+            "visible_bounds": [
+              15,
+              21,
+              49,
+              91
+            ],
+            "visible_size": [
+              34,
+              70
+            ]
+          },
+          {
+            "row": 0,
+            "col": 2,
+            "state": "shimmer_2",
+            "visible_bounds": [
+              15,
+              21,
+              49,
+              91
+            ],
+            "visible_size": [
+              34,
+              70
+            ]
+          },
+          {
+            "row": 0,
+            "col": 3,
+            "state": "shimmer_3",
+            "visible_bounds": [
+              15,
+              21,
+              49,
+              91
+            ],
+            "visible_size": [
+              34,
+              70
+            ]
+          }
+        ]
+      },
+      "reference": "reference/light-crystal-reference.png"
+    },
+    "dark": {
+      "world": {
+        "file": "dark-crystal.png",
+        "sheet": [
+          256,
+          96
+        ],
+        "cell": [
+          64,
+          96
+        ],
+        "columns": 4,
+        "rows": 1,
+        "pivot": [
+          32,
+          92
+        ],
+        "pivot_type": "base",
+        "frame_count": 4,
+        "frames": [
+          {
+            "row": 0,
+            "col": 0,
+            "state": "shimmer_0",
+            "visible_bounds": [
+              27,
+              72,
+              36,
+              91
+            ],
+            "visible_size": [
+              9,
+              19
+            ]
+          },
+          {
+            "row": 0,
+            "col": 1,
+            "state": "shimmer_1",
+            "visible_bounds": [
+              27,
+              73,
+              36,
+              91
+            ],
+            "visible_size": [
+              9,
+              18
+            ]
+          },
+          {
+            "row": 0,
+            "col": 2,
+            "state": "shimmer_2",
+            "visible_bounds": [
+              27,
+              72,
+              36,
+              91
+            ],
+            "visible_size": [
+              9,
+              19
+            ]
+          },
+          {
+            "row": 0,
+            "col": 3,
+            "state": "shimmer_3",
+            "visible_bounds": [
+              27,
+              73,
+              36,
+              91
+            ],
+            "visible_size": [
+              9,
+              18
+            ]
+          }
+        ]
+      },
+      "detail": {
+        "file": "dark-crystal-detail.png",
+        "sheet": [
+          256,
+          96
+        ],
+        "cell": [
+          64,
+          96
+        ],
+        "columns": 4,
+        "rows": 1,
+        "pivot": [
+          32,
+          92
+        ],
+        "pivot_type": "base",
+        "frame_count": 4,
+        "frames": [
+          {
+            "row": 0,
+            "col": 0,
+            "state": "shimmer_0",
+            "visible_bounds": [
+              15,
+              21,
+              49,
+              91
+            ],
+            "visible_size": [
+              34,
+              70
+            ]
+          },
+          {
+            "row": 0,
+            "col": 1,
+            "state": "shimmer_1",
+            "visible_bounds": [
+              15,
+              21,
+              49,
+              91
+            ],
+            "visible_size": [
+              34,
+              70
+            ]
+          },
+          {
+            "row": 0,
+            "col": 2,
+            "state": "shimmer_2",
+            "visible_bounds": [
+              15,
+              21,
+              49,
+              91
+            ],
+            "visible_size": [
+              34,
+              70
+            ]
+          },
+          {
+            "row": 0,
+            "col": 3,
+            "state": "shimmer_3",
+            "visible_bounds": [
+              15,
+              21,
+              49,
+              91
+            ],
+            "visible_size": [
+              34,
+              70
+            ]
+          }
+        ]
+      },
+      "reference": "reference/dark-crystal-reference.png"
+    }
+  },
+  "optional_assembly": {
+    "base": "aurora-assembly-base.png",
+    "overlays": "aurora-assembly-overlays.png",
+    "cell": [
+      64,
+      96
+    ],
+    "pivot": [
+      32,
+      92
+    ],
+    "order": [
+      "earth",
+      "fire",
+      "nature",
+      "aqua",
+      "ice",
+      "windom",
+      "light",
+      "dark"
+    ],
+    "purpose": "Optional 2D menu completion-display mask only. Show any subset of the colored face overlays on neutral base; not physical detached shards, and not gameplay logic."
+  }
+}

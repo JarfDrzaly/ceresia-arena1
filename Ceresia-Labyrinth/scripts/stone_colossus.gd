@@ -20,6 +20,7 @@ var brow: Node2D = null          # the star on its forehead, while the fist is s
 var from := Vector2.ZERO         # where it lunged from
 var backs := 0.0                 # how long it still walks back
 var side_x := 1.0
+var walk_dir := Vector2.DOWN      # visual direction, independent of attack side
 var slams := 0                   # still to come in this attack
 var turns := 0
 var rings := []                  # each [how wide, whether it has hit]
@@ -70,9 +71,9 @@ func _act(hero: Node2D, dt: float) -> void:
 				backs -= dt
 				var mid: Vector2 = arena.level.screen_box(arena.screen).get_center()
 				if position.distance_to(mid) > 20.0:
-					walk_to(mid, F.n("col_walk") * 1.6, dt)
+					_walk_with_facing(mid, F.n("col_walk") * 1.6, dt)
 			elif to.length() > 46.0:
-				walk_to(hero.position, F.n("col_walk"), dt)
+				_walk_with_facing(hero.position, F.n("col_walk"), dt)
 			if state_t > 0.0 or to.length() > ARM * 1.7:
 				return
 			turns += 1
@@ -110,6 +111,15 @@ func _act(hero: Node2D, dt: float) -> void:
 		"stomp":
 			if state_t <= 0.0:
 				_enter("walk", F.n("col_calm"))
+
+
+## Keep the walking picture facing actual travel, including the retreat to the middle.
+func _walk_with_facing(goal: Vector2, speed: float, dt: float) -> void:
+	var before := position
+	walk_to(goal, speed, dt)
+	var moved := position - before
+	if moved.length_squared() > 0.0001:
+		walk_dir = moved.normalized()
 
 
 func _aim(hero: Node2D) -> void:
@@ -208,7 +218,15 @@ func _draw() -> void:
 		"stomp": frame = 18 + int(state_t < 0.3)
 	if (fist and fist.flash_t > 0.0 or flash_t > 0.0) and frame < 7:
 		frame = 20
-	sprite("stone-colossus", Vector2.ZERO, frame, side_x, _warned() if state == "raise" and state_t > LUNGE else Color.WHITE)
+	if state == "walk" and frame >= 3 and frame <= 6:
+		var way := facing_of(walk_dir)
+		if way[0] == "s":
+			sprite("stone-colossus", Vector2.ZERO, frame, 1.0)
+		else:
+			sprite("stone-colossus-%s-walk" % way[0], Vector2.ZERO, frame - 3, way[1])
+	else:
+		# Keep all combat art and attack-side overlays aligned with the original hit geometry.
+		sprite("stone-colossus", Vector2.ZERO, frame, side_x, _warned() if state == "raise" and state_t > LUNGE else Color.WHITE)
 	if open():
 		# The two places to hit.
 		var pulse := 0.5 + 0.5 * sin(life_t * 9.0)

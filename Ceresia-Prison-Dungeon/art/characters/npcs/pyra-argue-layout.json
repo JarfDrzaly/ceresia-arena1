@@ -1,0 +1,95 @@
+{
+  "image": "pyra-argue.png",
+  "cell_px": [
+    64,
+    64
+  ],
+  "atlas_px": [
+    256,
+    64
+  ],
+  "anchor_px": [
+    32,
+    60
+  ],
+  "visible_bounds_px": {
+    "width_px": [
+      26,
+      35
+    ],
+    "height_px": [
+      54,
+      54
+    ]
+  },
+  "filter": "nearest",
+  "animations": {
+    "argue": {
+      "facing": "SE (three-quarter right)",
+      "frame_order": [
+        "tense",
+        "hand to chest",
+        "point",
+        "retract"
+      ],
+      "durations_ms": [
+        135,
+        130,
+        210,
+        135
+      ],
+      "loop": true
+    }
+  },
+  "bounds_format": "[x, y, width, height] in cells; zero-based exact alpha>0 bounds",
+  "frames": [
+    {
+      "cell": [
+        0,
+        0
+      ],
+      "bounds_xywh": [
+        17,
+        6,
+        26,
+        54
+      ]
+    },
+    {
+      "cell": [
+        1,
+        0
+      ],
+      "bounds_xywh": [
+        17,
+        6,
+        26,
+        54
+      ]
+    },
+    {
+      "cell": [
+        2,
+        0
+      ],
+      "bounds_xywh": [
+        16,
+        6,
+        35,
+        54
+      ]
+    },
+    {
+      "cell": [
+        3,
+        0
+      ],
+      "bounds_xywh": [
+        17,
+        6,
+        26,
+        54
+      ]
+    }
+  ]
+}

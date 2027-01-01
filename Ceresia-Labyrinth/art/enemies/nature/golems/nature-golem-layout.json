@@ -1683,14 +1683,14 @@
           "row": 0,
           "col": 0,
           "visible_bounds": [
-            14,
-            34,
-            114,
+            18,
+            37,
+            110,
             122
           ],
           "visible_size": [
-            100,
-            88
+            92,
+            85
           ]
         },
         {
@@ -1698,13 +1698,13 @@
           "row": 0,
           "col": 1,
           "visible_bounds": [
-            15,
+            18,
             34,
-            113,
+            111,
             122
           ],
           "visible_size": [
-            98,
+            93,
             88
           ]
         },
@@ -1713,14 +1713,14 @@
           "row": 0,
           "col": 2,
           "visible_bounds": [
-            13,
-            33,
-            116,
+            16,
+            36,
+            112,
             122
           ],
           "visible_size": [
-            103,
-            89
+            96,
+            86
           ]
         },
         {
@@ -1728,13 +1728,13 @@
           "row": 0,
           "col": 3,
           "visible_bounds": [
-            15,
+            18,
             33,
-            114,
+            110,
             122
           ],
           "visible_size": [
-            99,
+            92,
             89
           ]
         },
@@ -1958,14 +1958,14 @@
           "row": 0,
           "col": 0,
           "visible_bounds": [
-            14,
-            34,
-            114,
+            18,
+            37,
+            110,
             122
           ],
           "visible_size": [
-            100,
-            88
+            92,
+            85
           ]
         },
         {
@@ -1973,13 +1973,13 @@
           "row": 0,
           "col": 1,
           "visible_bounds": [
-            15,
+            18,
             34,
-            113,
+            111,
             122
           ],
           "visible_size": [
-            98,
+            93,
             88
           ]
         },
@@ -1988,14 +1988,14 @@
           "row": 0,
           "col": 2,
           "visible_bounds": [
-            13,
-            33,
-            116,
+            16,
+            36,
+            112,
             122
           ],
           "visible_size": [
-            103,
-            89
+            96,
+            86
           ]
         },
         {
@@ -2003,13 +2003,13 @@
           "row": 0,
           "col": 3,
           "visible_bounds": [
-            15,
+            18,
             33,
-            114,
+            110,
             122
           ],
           "visible_size": [
-            99,
+            92,
             89
           ]
         },
@@ -2785,13 +2785,13 @@
           "row": 0,
           "col": 0,
           "visible_bounds": [
-            14,
+            18,
             35,
-            114,
+            110,
             122
           ],
           "visible_size": [
-            100,
+            92,
             87
           ]
         },
@@ -2801,13 +2801,13 @@
           "col": 1,
           "visible_bounds": [
             17,
-            36,
+            34,
             111,
             122
           ],
           "visible_size": [
             94,
-            86
+            88
           ]
         },
         {
@@ -2815,13 +2815,13 @@
           "row": 0,
           "col": 2,
           "visible_bounds": [
-            15,
+            20,
             36,
-            113,
+            108,
             122
           ],
           "visible_size": [
-            98,
+            88,
             86
           ]
         },
@@ -2830,14 +2830,14 @@
           "row": 0,
           "col": 3,
           "visible_bounds": [
-            16,
-            36,
-            113,
+            18,
+            33,
+            111,
             122
           ],
           "visible_size": [
-            97,
-            86
+            93,
+            89
           ]
         },
         {
@@ -3060,13 +3060,13 @@
           "row": 0,
           "col": 0,
           "visible_bounds": [
-            14,
+            18,
             35,
-            114,
+            110,
             122
           ],
           "visible_size": [
-            100,
+            92,
             87
           ]
         },
@@ -3076,13 +3076,13 @@
           "col": 1,
           "visible_bounds": [
             17,
-            36,
+            34,
             111,
             122
           ],
           "visible_size": [
             94,
-            86
+            88
           ]
         },
         {
@@ -3090,13 +3090,13 @@
           "row": 0,
           "col": 2,
           "visible_bounds": [
-            15,
+            20,
             36,
-            113,
+            108,
             122
           ],
           "visible_size": [
-            98,
+            88,
             86
           ]
         },
@@ -3105,14 +3105,14 @@
           "row": 0,
           "col": 3,
           "visible_bounds": [
-            16,
-            36,
-            113,
+            18,
+            33,
+            111,
             122
           ],
           "visible_size": [
-            97,
-            86
+            93,
+            89
           ]
         },
         {
@@ -3784,6 +3784,166 @@
           "visible_size": [
             108,
             59
+          ]
+        }
+      ]
+    },
+    "stone-colossus-e-walk": {
+      "sheet": [
+        1024,
+        256
+      ],
+      "cell": [
+        256,
+        256
+      ],
+      "columns": 4,
+      "rows": 1,
+      "gutter": 0,
+      "pivot": [
+        128,
+        250
+      ],
+      "frame_count": 4,
+      "frames": [
+        {
+          "state": "walk_0",
+          "row": 0,
+          "col": 0,
+          "visible_bounds": [
+            81,
+            137,
+            176,
+            250
+          ],
+          "visible_size": [
+            95,
+            113
+          ]
+        },
+        {
+          "state": "walk_1",
+          "row": 0,
+          "col": 1,
+          "visible_bounds": [
+            90,
+            137,
+            167,
+            250
+          ],
+          "visible_size": [
+            77,
+            113
+          ]
+        },
+        {
+          "state": "walk_2",
+          "row": 0,
+          "col": 2,
+          "visible_bounds": [
+            78,
+            137,
+            178,
+            250
+          ],
+          "visible_size": [
+            100,
+            113
+          ]
+        },
+        {
+          "state": "walk_3",
+          "row": 0,
+          "col": 3,
+          "visible_bounds": [
+            88,
+            135,
+            169,
+            250
+          ],
+          "visible_size": [
+            81,
+            115
+          ]
+        }
+      ]
+    },
+    "stone-colossus-n-walk": {
+      "sheet": [
+        1024,
+        256
+      ],
+      "cell": [
+        256,
+        256
+      ],
+      "columns": 4,
+      "rows": 1,
+      "gutter": 0,
+      "pivot": [
+        128,
+        250
+      ],
+      "frame_count": 4,
+      "frames": [
+        {
+          "state": "walk_0",
+          "row": 0,
+          "col": 0,
+          "visible_bounds": [
+            79,
+            136,
+            177,
+            250
+          ],
+          "visible_size": [
+            98,
+            114
+          ]
+        },
+        {
+          "state": "walk_1",
+          "row": 0,
+          "col": 1,
+          "visible_bounds": [
+            81,
+            135,
+            176,
+            250
+          ],
+          "visible_size": [
+            95,
+            115
+          ]
+        },
+        {
+          "state": "walk_2",
+          "row": 0,
+          "col": 2,
+          "visible_bounds": [
+            83,
+            136,
+            173,
+            250
+          ],
+          "visible_size": [
+            90,
+            114
+          ]
+        },
+        {
+          "state": "walk_3",
+          "row": 0,
+          "col": 3,
+          "visible_bounds": [
+            83,
+            135,
+            174,
+            250
+          ],
+          "visible_size": [
+            91,
+            115
           ]
         }
       ]
