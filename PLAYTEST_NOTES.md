@@ -36,6 +36,8 @@ Keep the approved dungeon topology unless these adjustments require a local chan
 - Both Amethyst arenas are 45 tiles wide. Her blink currently searches for a safe point 96 pixels from the player; test wall-adjacent blinks and preserve the Latchline interrupt window when increasing the rematch's aggression.
 - Ring Works (160) is the strongest match for the four-anchor T formation. The existing Magic Amulet is in Evidence II (159); verify the right-wall pocket in Ring Works before moving it. Leave the separate Heart Amulet in Broken Corridor (153).
 
+- Enemy variety (January 1 review): only Kennels (155) currently has hounds (two in its mandatory first wave). Consider adding a hound alongside the shield guard in Ringway (157), on a safe bank away from the doorway and ring landings; that room does not require an enemy clear. Preserve Kennels' waves and keep additional first-visit patrols from introducing unavoidable alarms. Incidental rats should not count toward room-clear doors or trigger alarms. If using the same species, [Dark PR #35](https://github.com/JarfDrzaly/ceresia-arena1/pull/35) already contains the approved Gutter Rat's S/E/N animations (64×64 cells, pivot 32,56), including a scared run. No new rat artwork is required for reuse.
+
 ## Original Claude handoff (completed in this branch)
 
 ### 1. The Prison Dungeon
