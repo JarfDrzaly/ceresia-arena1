@@ -27,10 +27,10 @@
             0
           ],
           "bounds": [
-            34,
-            18,
-            63,
-            78
+            32,
+            17,
+            64,
+            77
           ]
         },
         {
@@ -39,10 +39,10 @@
             0
           ],
           "bounds": [
-            34,
-            17,
-            63,
-            78
+            32,
+            16,
+            64,
+            77
           ]
         }
       ],
@@ -53,10 +53,10 @@
             0
           ],
           "bounds": [
-            34,
-            18,
-            65,
-            78
+            32,
+            17,
+            64,
+            77
           ]
         },
         {
@@ -65,10 +65,10 @@
             0
           ],
           "bounds": [
-            34,
-            17,
-            63,
-            77
+            32,
+            18,
+            64,
+            78
           ]
         },
         {
@@ -77,10 +77,10 @@
             0
           ],
           "bounds": [
-            32,
-            18,
-            63,
-            78
+            30,
+            17,
+            65,
+            77
           ]
         },
         {
@@ -89,10 +89,10 @@
             0
           ],
           "bounds": [
-            34,
-            17,
-            63,
-            77
+            31,
+            18,
+            64,
+            78
           ]
         }
       ],
@@ -103,9 +103,9 @@
             0
           ],
           "bounds": [
-            34,
-            17,
-            63,
+            31,
+            16,
+            65,
             78
           ]
         },
@@ -115,10 +115,10 @@
             0
           ],
           "bounds": [
-            34,
-            16,
-            63,
-            78
+            30,
+            15,
+            65,
+            77
           ]
         },
         {
@@ -127,9 +127,9 @@
             0
           ],
           "bounds": [
-            34,
-            17,
-            64,
+            30,
+            16,
+            65,
             78
           ]
         },
@@ -139,10 +139,10 @@
             0
           ],
           "bounds": [
-            34,
-            16,
-            64,
-            78
+            30,
+            15,
+            66,
+            77
           ]
         }
       ],
@@ -153,9 +153,9 @@
             0
           ],
           "bounds": [
-            34,
-            19,
-            63,
+            30,
+            16,
+            65,
             78
           ]
         },
@@ -165,10 +165,10 @@
             0
           ],
           "bounds": [
-            34,
-            20,
-            63,
-            79
+            30,
+            16,
+            65,
+            77
           ]
         }
       ],
@@ -179,10 +179,10 @@
             0
           ],
           "bounds": [
-            35,
-            13,
-            77,
-            78
+            24,
+            16,
+            76,
+            81
           ]
         },
         {
@@ -191,10 +191,10 @@
             0
           ],
           "bounds": [
-            35,
-            13,
-            78,
-            78
+            14,
+            18,
+            67,
+            80
           ]
         }
       ],
@@ -205,10 +205,10 @@
             0
           ],
           "bounds": [
-            36,
-            18,
+            30,
+            17,
             65,
-            78
+            77
           ]
         }
       ],
@@ -219,10 +219,10 @@
             0
           ],
           "bounds": [
-            35,
-            21,
-            64,
-            81
+            28,
+            25,
+            70,
+            78
           ]
         },
         {
@@ -231,10 +231,10 @@
             0
           ],
           "bounds": [
-            29,
-            13,
-            64,
-            75
+            18,
+            17,
+            66,
+            77
           ]
         },
         {
@@ -243,10 +243,10 @@
             0
           ],
           "bounds": [
-            16,
-            36,
-            78,
-            75
+            15,
+            48,
+            81,
+            77
           ]
         }
       ]
@@ -259,10 +259,10 @@
             1
           ],
           "bounds": [
-            35,
-            18,
-            70,
-            78
+            31,
+            17,
+            66,
+            77
           ]
         },
         {
@@ -271,9 +271,9 @@
             1
           ],
           "bounds": [
-            35,
-            17,
-            70,
+            32,
+            18,
+            67,
             78
           ]
         }
@@ -285,10 +285,10 @@
             1
           ],
           "bounds": [
-            37,
-            18,
-            70,
-            78
+            31,
+            17,
+            66,
+            77
           ]
         },
         {
@@ -297,9 +297,9 @@
             1
           ],
           "bounds": [
-            35,
+            31,
             17,
-            70,
+            66,
             77
           ]
         },
@@ -309,10 +309,10 @@
             1
           ],
           "bounds": [
-            33,
+            30,
             18,
-            70,
-            78
+            66,
+            77
           ]
         },
         {
@@ -321,9 +321,9 @@
             1
           ],
           "bounds": [
-            35,
+            32,
             17,
-            70,
+            66,
             77
           ]
         }
@@ -335,10 +335,10 @@
             1
           ],
           "bounds": [
-            35,
+            31,
             17,
-            70,
-            78
+            69,
+            77
           ]
         },
         {
@@ -347,10 +347,10 @@
             1
           ],
           "bounds": [
-            35,
+            30,
             16,
-            70,
-            78
+            68,
+            77
           ]
         },
         {
@@ -359,10 +359,10 @@
             1
           ],
           "bounds": [
-            35,
+            31,
             17,
             70,
-            78
+            77
           ]
         },
         {
@@ -371,10 +371,10 @@
             1
           ],
           "bounds": [
-            35,
+            30,
             16,
-            70,
-            78
+            68,
+            77
           ]
         }
       ],
@@ -385,10 +385,10 @@
             1
           ],
           "bounds": [
-            35,
-            19,
-            70,
-            78
+            30,
+            17,
+            69,
+            77
           ]
         },
         {
@@ -397,10 +397,10 @@
             1
           ],
           "bounds": [
-            35,
-            20,
-            70,
-            79
+            31,
+            17,
+            68,
+            77
           ]
         }
       ],
@@ -411,10 +411,10 @@
             1
           ],
           "bounds": [
-            36,
-            13,
-            68,
-            85
+            34,
+            16,
+            76,
+            79
           ]
         },
         {
@@ -423,10 +423,10 @@
             1
           ],
           "bounds": [
-            36,
-            13,
+            24,
+            16,
             69,
-            86
+            78
           ]
         }
       ],
@@ -437,10 +437,10 @@
             1
           ],
           "bounds": [
-            37,
-            18,
-            72,
-            78
+            29,
+            16,
+            64,
+            77
           ]
         }
       ],
@@ -451,10 +451,10 @@
             1
           ],
           "bounds": [
-            36,
-            21,
-            71,
-            81
+            30,
+            24,
+            72,
+            77
           ]
         },
         {
@@ -463,10 +463,10 @@
             1
           ],
           "bounds": [
-            25,
-            13,
-            75,
-            73
+            8,
+            17,
+            60,
+            78
           ]
         },
         {
@@ -475,10 +475,10 @@
             1
           ],
           "bounds": [
-            18,
-            37,
-            79,
-            75
+            15,
+            53,
+            80,
+            77
           ]
         }
       ]
@@ -491,10 +491,10 @@
             2
           ],
           "bounds": [
-            34,
-            18,
-            63,
-            78
+            32,
+            17,
+            66,
+            77
           ]
         },
         {
@@ -503,10 +503,10 @@
             2
           ],
           "bounds": [
-            34,
+            31,
             17,
-            63,
-            78
+            65,
+            77
           ]
         }
       ],
@@ -517,10 +517,10 @@
             2
           ],
           "bounds": [
-            34,
-            18,
+            31,
+            17,
             65,
-            78
+            77
           ]
         },
         {
@@ -529,9 +529,9 @@
             2
           ],
           "bounds": [
-            34,
+            31,
             17,
-            63,
+            66,
             77
           ]
         },
@@ -541,10 +541,10 @@
             2
           ],
           "bounds": [
-            32,
-            18,
-            63,
-            78
+            31,
+            17,
+            66,
+            77
           ]
         },
         {
@@ -553,9 +553,9 @@
             2
           ],
           "bounds": [
-            34,
-            17,
-            63,
+            31,
+            18,
+            65,
             77
           ]
         }
@@ -567,10 +567,10 @@
             2
           ],
           "bounds": [
-            34,
+            30,
             17,
-            63,
-            78
+            66,
+            77
           ]
         },
         {
@@ -579,10 +579,10 @@
             2
           ],
           "bounds": [
-            34,
+            30,
             16,
-            63,
-            78
+            66,
+            77
           ]
         },
         {
@@ -591,10 +591,10 @@
             2
           ],
           "bounds": [
-            34,
-            17,
-            64,
-            78
+            29,
+            16,
+            69,
+            77
           ]
         },
         {
@@ -603,10 +603,10 @@
             2
           ],
           "bounds": [
-            34,
-            16,
-            64,
-            78
+            28,
+            17,
+            68,
+            77
           ]
         }
       ],
@@ -617,10 +617,10 @@
             2
           ],
           "bounds": [
-            34,
-            19,
-            63,
-            78
+            29,
+            17,
+            67,
+            77
           ]
         },
         {
@@ -629,10 +629,10 @@
             2
           ],
           "bounds": [
-            34,
-            20,
-            63,
-            78
+            30,
+            17,
+            67,
+            77
           ]
         }
       ],
@@ -643,10 +643,10 @@
             2
           ],
           "bounds": [
-            35,
+            24,
             13,
             77,
-            78
+            77
           ]
         },
         {
@@ -655,10 +655,10 @@
             2
           ],
           "bounds": [
-            35,
-            13,
-            78,
-            78
+            21,
+            15,
+            76,
+            77
           ]
         }
       ],
@@ -669,9 +669,9 @@
             2
           ],
           "bounds": [
-            36,
-            18,
-            65,
+            30,
+            15,
+            66,
             78
           ]
         }
@@ -683,10 +683,10 @@
             2
           ],
           "bounds": [
-            35,
-            21,
-            64,
-            81
+            28,
+            23,
+            70,
+            77
           ]
         },
         {
@@ -695,10 +695,10 @@
             2
           ],
           "bounds": [
-            29,
-            13,
-            64,
-            75
+            31,
+            15,
+            75,
+            77
           ]
         },
         {
@@ -707,10 +707,10 @@
             2
           ],
           "bounds": [
-            16,
-            36,
-            78,
-            75
+            14,
+            53,
+            82,
+            77
           ]
         }
       ]
@@ -721,7 +721,9 @@
     "Use guard when stationary and walk only when guard actually moves, sing while state==\"sing\", rest on release, open while shield knocked aside, hurt/defeat as optional visual reactions.",
     "The existing tall gold/ivory shield is integral to the guard/walk/sing/rest pose; open moves it to the side to expose the robe and body. Singing face opens mouth and raises the shield. Halo remains above head.",
     "Do not bake the orange telegraph fan or golden sound arc into the sprite; existing code determines range and attack timing; keep frost/runtime shadows and flash separately.",
-    "Use native cobalt atlas for Secret Manor rather than multiplying its robe a second time; palette replacements affect cloth only, preserve shield, halo and skin. The red variant supports the existing Light Dungeon red Sentry."
+    "Use native cobalt atlas for Secret Manor rather than multiplying its robe a second time; palette replacements affect cloth only, preserve shield, halo and skin. The red variant supports the existing Light Dungeon red Sentry.",
+    "Reworked January 2 with matching richly shaded original Ceresia style. Three generated action groups normalized to the existing exact layout; all native pivots remain 48,78 and cell indices unchanged.",
+    "Native colors use hand-shaded pixel detail. Red/cobalt recolor the blue cloth only, maintaining same alpha silhouette and preserving ivory/gold shield, gold halo and skin."
   ],
   "variant": "normal"
 }

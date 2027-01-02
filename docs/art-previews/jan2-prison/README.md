@@ -22,7 +22,7 @@ See `Ceresia-Prison-Dungeon/art/objects/prison/PRISON_OBJECTS_README.md` and `pr
 
 ## Optional Secret Manor replacements
 
-Native Possessed Captain (lantern patrol) and Choir Sentry (shield, singing and vulnerability states) atlases plus aligned palette variants and floor/wall tiles. Read their layout JSON for native frame indices, gameplay state selection, and anchors. Do not add combat rules to the noncombat captain patrol solely because new art is available.
+Native Possessed Captain (lantern patrol) and Choir Sentry (shield, singing and vulnerability states) atlases plus aligned palette variants and floor/wall tiles. The two character sets were reworked after Jared's style feedback on January 2: richer dimensional armor and cloth shading, expressive Choir face and distinct alternating walk strides. The original action indexes, cell sizes, pivots and color-variant geometry remain unchanged. The revised review sheets include style comparisons; the floor/wall preview predates the character revisions and shows the earlier versions for scale only. Read their layout JSON for native frame indices, gameplay state selection, and anchors. Do not add combat rules to the noncombat captain patrol solely because new art is available.
 
 ## Integration and testing
 

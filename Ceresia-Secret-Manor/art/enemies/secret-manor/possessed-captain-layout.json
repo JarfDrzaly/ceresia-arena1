@@ -27,9 +27,9 @@
             0
           ],
           "bounds": [
-            30,
+            23,
             13,
-            73,
+            67,
             78
           ]
         },
@@ -39,9 +39,9 @@
             0
           ],
           "bounds": [
-            30,
-            12,
-            73,
+            24,
+            13,
+            67,
             78
           ]
         }
@@ -53,9 +53,9 @@
             0
           ],
           "bounds": [
-            30,
-            13,
-            73,
+            28,
+            12,
+            72,
             78
           ]
         },
@@ -65,9 +65,9 @@
             0
           ],
           "bounds": [
-            30,
-            12,
-            74,
+            28,
+            14,
+            71,
             78
           ]
         },
@@ -77,9 +77,9 @@
             0
           ],
           "bounds": [
-            30,
-            13,
-            73,
+            25,
+            12,
+            68,
             78
           ]
         },
@@ -89,9 +89,9 @@
             0
           ],
           "bounds": [
-            30,
-            12,
-            72,
+            28,
+            14,
+            69,
             78
           ]
         }
@@ -103,9 +103,9 @@
             0
           ],
           "bounds": [
-            30,
+            21,
             13,
-            73,
+            66,
             78
           ]
         },
@@ -115,9 +115,9 @@
             0
           ],
           "bounds": [
-            30,
+            23,
             12,
-            73,
+            68,
             78
           ]
         }
@@ -129,9 +129,9 @@
             0
           ],
           "bounds": [
-            30,
+            20,
             12,
-            74,
+            67,
             78
           ]
         },
@@ -141,9 +141,9 @@
             0
           ],
           "bounds": [
-            30,
-            11,
-            74,
+            25,
+            13,
+            76,
             78
           ]
         }
@@ -155,9 +155,9 @@
             0
           ],
           "bounds": [
-            30,
+            25,
             11,
-            76,
+            73,
             78
           ]
         },
@@ -167,9 +167,9 @@
             0
           ],
           "bounds": [
-            30,
-            10,
-            76,
+            22,
+            12,
+            73,
             78
           ]
         }
@@ -183,10 +183,10 @@
             1
           ],
           "bounds": [
-            35,
-            13,
-            71,
-            79
+            27,
+            14,
+            63,
+            78
           ]
         },
         {
@@ -195,9 +195,9 @@
             1
           ],
           "bounds": [
-            35,
-            12,
-            71,
+            26,
+            14,
+            62,
             78
           ]
         }
@@ -209,9 +209,9 @@
             1
           ],
           "bounds": [
-            35,
-            13,
-            71,
+            28,
+            15,
+            68,
             78
           ]
         },
@@ -221,10 +221,10 @@
             1
           ],
           "bounds": [
-            34,
-            12,
-            72,
-            79
+            31,
+            15,
+            71,
+            78
           ]
         },
         {
@@ -233,10 +233,10 @@
             1
           ],
           "bounds": [
-            35,
-            13,
-            71,
-            79
+            27,
+            15,
+            69,
+            78
           ]
         },
         {
@@ -245,10 +245,10 @@
             1
           ],
           "bounds": [
-            35,
-            12,
-            70,
-            79
+            26,
+            15,
+            65,
+            78
           ]
         }
       ],
@@ -259,10 +259,10 @@
             1
           ],
           "bounds": [
-            35,
-            13,
-            71,
-            79
+            26,
+            14,
+            63,
+            78
           ]
         },
         {
@@ -271,9 +271,9 @@
             1
           ],
           "bounds": [
-            35,
-            12,
-            71,
+            26,
+            13,
+            65,
             78
           ]
         }
@@ -285,9 +285,9 @@
             1
           ],
           "bounds": [
-            35,
-            12,
-            72,
+            28,
+            13,
+            70,
             78
           ]
         },
@@ -297,9 +297,9 @@
             1
           ],
           "bounds": [
-            35,
-            11,
-            72,
+            28,
+            14,
+            75,
             78
           ]
         }
@@ -311,8 +311,8 @@
             1
           ],
           "bounds": [
-            35,
-            11,
+            27,
+            14,
             74,
             78
           ]
@@ -323,9 +323,9 @@
             1
           ],
           "bounds": [
-            35,
-            10,
-            74,
+            28,
+            14,
+            76,
             78
           ]
         }
@@ -339,9 +339,9 @@
             2
           ],
           "bounds": [
-            24,
-            13,
-            67,
+            29,
+            12,
+            73,
             78
           ]
         },
@@ -351,9 +351,9 @@
             2
           ],
           "bounds": [
-            24,
+            29,
             12,
-            67,
+            73,
             78
           ]
         }
@@ -365,9 +365,9 @@
             2
           ],
           "bounds": [
-            24,
-            13,
-            67,
+            27,
+            11,
+            74,
             78
           ]
         },
@@ -377,9 +377,9 @@
             2
           ],
           "bounds": [
-            25,
-            12,
-            67,
+            26,
+            13,
+            71,
             78
           ]
         },
@@ -389,7 +389,7 @@
             2
           ],
           "bounds": [
-            24,
+            23,
             13,
             67,
             78
@@ -401,9 +401,9 @@
             2
           ],
           "bounds": [
-            23,
-            12,
-            67,
+            28,
+            13,
+            70,
             78
           ]
         }
@@ -415,9 +415,9 @@
             2
           ],
           "bounds": [
-            24,
-            13,
-            67,
+            29,
+            12,
+            74,
             78
           ]
         },
@@ -427,9 +427,9 @@
             2
           ],
           "bounds": [
-            24,
-            12,
-            67,
+            26,
+            13,
+            73,
             78
           ]
         }
@@ -441,9 +441,9 @@
             2
           ],
           "bounds": [
-            23,
-            12,
-            67,
+            26,
+            14,
+            70,
             78
           ]
         },
@@ -453,9 +453,9 @@
             2
           ],
           "bounds": [
-            23,
-            11,
-            67,
+            19,
+            13,
+            70,
             78
           ]
         }
@@ -468,8 +468,8 @@
           ],
           "bounds": [
             21,
-            11,
-            67,
+            13,
+            73,
             78
           ]
         },
@@ -479,9 +479,9 @@
             2
           ],
           "bounds": [
-            21,
-            10,
-            67,
+            23,
+            13,
+            77,
             78
           ]
         }
@@ -490,10 +490,9 @@
   },
   "scale_hint": "draw native; optional proportional scale to existing hitbox. Pivot is never animated.",
   "notes": [
-    "Secret Manor Chain Painting sentinel is a NONCOMBAT patrol; no attack or death states are introduced. Use walk where side moves, idle while waiting, turn between east/west, spot on seen_t>0, alarm on caught.",
-    "East is a true front-oblique face. Existing east/west patrol can mirror E; south and north are available.",
-    "Retain runtime vision cone and existing exclamation mark; lantern glow is drawn only inside the hand lantern, no floor shadow. The original plume (red), gold belt, eyes and lantern are unchanged in cobalt variant.",
-    "The walk has alternating forward/raised feet and subtle coat/lantern movement. Facing selection and alarm timing remain existing gameplay."
+    "Richly painted original pixel sprites. Native 96px cells, fixed foot pivot (48,78), no baked floor shadows, 36 unique poses, preserve the existing noncombat patrol states and action counts (2 idle, 4 walk, 2 turn, 2 spot, 2 alarm).",
+    "South/east/north are independently rendered; mirror E for west using the fixed pivot. Lantern light stays within the hand lantern and red plume/magenta eyes remain distinct.",
+    "Cobalt variant changes only blue fabric to vivid cobalt, preserving exact alpha geometry and non-blue steel, red plume, gold trim and magenta eyes."
   ],
   "variant": "normal"
 }
