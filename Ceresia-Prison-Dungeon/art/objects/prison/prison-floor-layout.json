@@ -1,0 +1,88 @@
+{
+  "file": "prison-floor.png",
+  "description": "Full opaque worn grey stone tiles. Identical perimeter across all four variants; deterministic static selection.",
+  "native_tile": [
+    24,
+    24
+  ],
+  "runtime_scale": 1.0,
+  "sampling": "nearest",
+  "alpha": "binary RGBA, no ground shadow",
+  "cell_size": [
+    24,
+    24
+  ],
+  "sheet_size": [
+    96,
+    24
+  ],
+  "columns": 4,
+  "rows": 1,
+  "gutter": 0,
+  "pivot": null,
+  "pivot_type": "tile-top-left",
+  "frames": [
+    {
+      "index": 0,
+      "row": 0,
+      "column": 0,
+      "state": "quiet_0",
+      "visible_bounds": [
+        0,
+        0,
+        24,
+        24
+      ]
+    },
+    {
+      "index": 1,
+      "row": 0,
+      "column": 1,
+      "state": "quiet_1",
+      "visible_bounds": [
+        0,
+        0,
+        24,
+        24
+      ]
+    },
+    {
+      "index": 2,
+      "row": 0,
+      "column": 2,
+      "state": "quiet_2",
+      "visible_bounds": [
+        0,
+        0,
+        24,
+        24
+      ]
+    },
+    {
+      "index": 3,
+      "row": 0,
+      "column": 3,
+      "state": "quiet_3",
+      "visible_bounds": [
+        0,
+        0,
+        24,
+        24
+      ]
+    }
+  ],
+  "states": {
+    "quiet_0": [
+      0
+    ],
+    "quiet_1": [
+      1
+    ],
+    "quiet_2": [
+      2
+    ],
+    "quiet_3": [
+      3
+    ]
+  }
+}

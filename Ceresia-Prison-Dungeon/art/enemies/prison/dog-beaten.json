@@ -1,0 +1,185 @@
+{
+  "image": "dog-beaten.png",
+  "cell": [
+    64,
+    64
+  ],
+  "pivot": [
+    32,
+    53
+  ],
+  "rows": [
+    "south",
+    "east",
+    "north"
+  ],
+  "west": "mirror_east_at_runtime",
+  "columns": 4,
+  "actions": [
+    "beaten-1",
+    "beaten-2",
+    "beaten-3",
+    "beaten-4"
+  ],
+  "action_groups": {
+    "beaten": {
+      "first_column": 0,
+      "count": 4
+    }
+  },
+  "poses": [
+    {
+      "row": 0,
+      "column": 0,
+      "name": "beaten-1",
+      "direction": "south",
+      "bounds": [
+        24,
+        21,
+        41,
+        52
+      ]
+    },
+    {
+      "row": 0,
+      "column": 1,
+      "name": "beaten-2",
+      "direction": "south",
+      "bounds": [
+        20,
+        27,
+        43,
+        53
+      ]
+    },
+    {
+      "row": 0,
+      "column": 2,
+      "name": "beaten-3",
+      "direction": "south",
+      "bounds": [
+        17,
+        30,
+        47,
+        53
+      ]
+    },
+    {
+      "row": 0,
+      "column": 3,
+      "name": "beaten-4",
+      "direction": "south",
+      "bounds": [
+        16,
+        34,
+        49,
+        53
+      ]
+    },
+    {
+      "row": 1,
+      "column": 0,
+      "name": "beaten-1",
+      "direction": "east",
+      "bounds": [
+        12,
+        18,
+        53,
+        52
+      ]
+    },
+    {
+      "row": 1,
+      "column": 1,
+      "name": "beaten-2",
+      "direction": "east",
+      "bounds": [
+        11,
+        29,
+        53,
+        53
+      ]
+    },
+    {
+      "row": 1,
+      "column": 2,
+      "name": "beaten-3",
+      "direction": "east",
+      "bounds": [
+        10,
+        32,
+        53,
+        53
+      ]
+    },
+    {
+      "row": 1,
+      "column": 3,
+      "name": "beaten-4",
+      "direction": "east",
+      "bounds": [
+        11,
+        31,
+        53,
+        53
+      ]
+    },
+    {
+      "row": 2,
+      "column": 0,
+      "name": "beaten-1",
+      "direction": "north",
+      "bounds": [
+        24,
+        21,
+        41,
+        52
+      ]
+    },
+    {
+      "row": 2,
+      "column": 1,
+      "name": "beaten-2",
+      "direction": "north",
+      "bounds": [
+        21,
+        28,
+        43,
+        53
+      ]
+    },
+    {
+      "row": 2,
+      "column": 2,
+      "name": "beaten-3",
+      "direction": "north",
+      "bounds": [
+        18,
+        30,
+        46,
+        53
+      ]
+    },
+    {
+      "row": 2,
+      "column": 3,
+      "name": "beaten-4",
+      "direction": "north",
+      "bounds": [
+        17,
+        33,
+        47,
+        53
+      ]
+    }
+  ],
+  "alpha": "binary (0 or 255), no baked floor shadow",
+  "notes": "Native pixel frames based on the existing approved Prison character design. Existing atlas actions remain unchanged.",
+  "suggested_fps": {
+    "glide": 8,
+    "stunned": 8,
+    "beaten-vanish": 9,
+    "spot": 8,
+    "beaten": 8
+  }
+}

@@ -1,0 +1,9 @@
+# Directional doorway art
+
+72×96 cells, RGBA hard pixel edges, no baked room/floor shadow. The floor threshold is confined to the passage; base `(36,72)` aligns to the existing 24px tile center at scale 1 in the current test. The east doorway is an authored perspective view, not a rotated front door; mirror horizontally for west. North prison open/barred is a matched new design, with Manor north and true south matching its silver-purple arch. The neutral gray atlas supports runtime color tinting.
+
+`*-side-e.png`: frames 0 open (composite), 1 barred (composite), 2 foreground near post + arch top, 3 open base, 4 barred base. For depth-aware rendering, use base (3 or 4) behind heroes and foreground (2) in front at identical placement. Composite frames are provided for immediate single-draw fallback. `prison-side-e-*` and `neutral-gray-side-e-*` are individual 72×96 convenience PNGs. `prison-north.png` and `secret-manor-north.png`: open then barred; Manor south uses the same five-frame contract as east.
+
+Manor picture doors use canonical planes in the 5×2 order root, frost, kiln, chain, tide, cloud, storm, golem, lamp, blank. The existing north atlas remains untouched. `manor-picture-doors-e/s.png` contains ten complete pictures in alternate views. `manor-picture-doors-e/s-back.png` contains the back composite without foreground. `manor-picture-panels-e/s.png` and `manor-picture-frame-e/s-layers.png` permit shared frame and palette reuse; frame cells 0 and 1 are back and foreground. East mirrors west. True south has changed facing geometry and rear framing, not a vertical-flipped north sprite.
+
+Existing door textures are references for palette and material identity only; no gameplay, collision, wall or map scripts changed. See `doorway-layout.json` for exact indices, anchor, and integration contract.

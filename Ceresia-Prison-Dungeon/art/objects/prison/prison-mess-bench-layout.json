@@ -1,0 +1,46 @@
+{
+  "file": "prison-mess-bench.png",
+  "description": "Matching oak bench, three-tile length.",
+  "native_tile": [
+    24,
+    24
+  ],
+  "runtime_scale": 1.0,
+  "sampling": "nearest",
+  "alpha": "binary RGBA, no ground shadow",
+  "cell_size": [
+    72,
+    24
+  ],
+  "sheet_size": [
+    72,
+    24
+  ],
+  "columns": 1,
+  "rows": 1,
+  "gutter": 0,
+  "pivot": [
+    36,
+    24
+  ],
+  "pivot_type": "base-bottom-middle",
+  "frames": [
+    {
+      "index": 0,
+      "row": 0,
+      "column": 0,
+      "state": "idle",
+      "visible_bounds": [
+        3,
+        4,
+        69,
+        24
+      ]
+    }
+  ],
+  "states": {
+    "idle": [
+      0
+    ]
+  }
+}

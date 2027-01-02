@@ -1,0 +1,241 @@
+{
+  "title": "Directional doorways \u2014 Prison and all dungeon styles",
+  "cell_size": [
+    72,
+    96
+  ],
+  "pixel_edges": "RGBA8, alpha 0/255, nearest-neighbor",
+  "base_point": [
+    36,
+    72
+  ],
+  "anchor_in_cell": "middle of the 24px walkway; anchor corresponds to existing door tile center; use scale 1 because art is authored in world pixels for 24px tiles",
+  "east": {
+    "orientation": "east/rightward exit, toward +x; geometry drawn in three-quarter overhead perspective",
+    "walkway_y_half_open": [
+      60,
+      84
+    ],
+    "open_forward_floor_direction": [
+      1,
+      0
+    ],
+    "west": "mirror east horizontally around base point (36,72). For integer raster x -> 71-x; collision and door tile remain unchanged.",
+    "states": {
+      "open": 0,
+      "barred": 1,
+      "foreground": 2,
+      "back_open": 3,
+      "back_barred": 4
+    },
+    "files": [
+      "prison-side-e.png",
+      "neutral-gray-side-e.png",
+      "ice-side-e.png",
+      "fire-side-e.png",
+      "water-side-e.png",
+      "windom-side-e.png",
+      "nature-side-e.png",
+      "dark-side-e.png",
+      "labyrinth-side-e.png",
+      "secret-manor-side-e.png"
+    ],
+    "frame_order": "one row, exactly 5 cells; no gaps",
+    "rendering": "For correct depth, draw frame 3/4 below characters, then draw frame 2 over them only while traversing the arch. Frame 0/1 is a fully composed fallback for previews/rooms where layering is unavailable. Do not add foreground twice when doing manual layer rendering."
+  },
+  "north": {
+    "base_point": [
+      36,
+      72
+    ],
+    "walkway_width": 24,
+    "states": {
+      "open": 0,
+      "barred": 1
+    },
+    "files": [
+      "prison-north.png",
+      "secret-manor-north.png"
+    ]
+  },
+  "south": {
+    "base_point": [
+      36,
+      72
+    ],
+    "walkway_width": 24,
+    "files": [
+      "secret-manor-south.png"
+    ],
+    "states": {
+      "open": 0,
+      "barred": 1,
+      "foreground": 2,
+      "back_open": 3,
+      "back_barred": 4
+    },
+    "rendering": "New south-facing exit geometry; draw back then near arch over hero. Never vertically flip north image."
+  },
+  "manor_paintings": {
+    "source": "Ceresia-Secret-Manor/art/objects/secret-manor/props/picture-doors.png (canonical front atlas)",
+    "cell_size": [
+      72,
+      96
+    ],
+    "base_point": [
+      36,
+      72
+    ],
+    "atlas_grid": [
+      5,
+      2
+    ],
+    "frame_order": [
+      "root",
+      "frost",
+      "kiln",
+      "chain",
+      "tide",
+      "cloud",
+      "storm",
+      "golem",
+      "lamp",
+      "blank"
+    ],
+    "east": "east plane with real trim thickness. Mirror west along x. Use same full frame atlas or layer back + frame foreground.",
+    "south": "south plane with dark rear trim; open route still reads as themed picture. Do not reuse north art rotated vertically.",
+    "files": {
+      "e": {
+        "composite": "manor-picture-doors-e.png",
+        "back_composite": "manor-picture-doors-e-back.png",
+        "panels": "manor-picture-panels-e.png",
+        "frame_layers": "manor-picture-frame-e-layers.png"
+      },
+      "s": {
+        "composite": "manor-picture-doors-s.png",
+        "back_composite": "manor-picture-doors-s-back.png",
+        "panels": "manor-picture-panels-s.png",
+        "frame_layers": "manor-picture-frame-s-layers.png"
+      }
+    },
+    "frame_layers": {
+      "back": 0,
+      "foreground": 1
+    },
+    "note": "Original north painting atlas stays untouched. Panel is nearest-rendered in its projected plane, reusable separate from the hand-built frame. All ten retain existing index order; blank last."
+  },
+  "palette_source": {
+    "prison": "PRI_PALETTE in prison_level.gd",
+    "neutral-gray": "untinted masonry",
+    "ice": "ice-door.png",
+    "fire": "dungeon-door.png",
+    "water": "sluice-door.png",
+    "windom": "windom-door.png",
+    "nature": "tan-door.png",
+    "dark": "dark-door.png",
+    "labyrinth": "lab_level.gd VOID + GOLD_L/GLOW_L, dark-door.png",
+    "secret-manor": "stair-gate and picture-door frame palettes"
+  },
+  "palettes": {
+    "prison": [
+      "#1b1923",
+      "#37353f",
+      "#5a5763",
+      "#8e8a96",
+      "#292932",
+      "#747780",
+      "#b6b9c0",
+      "#747482"
+    ],
+    "neutral-gray": [
+      "#191919",
+      "#3c3c3c",
+      "#686868",
+      "#a5a5a5",
+      "#292929",
+      "#727272",
+      "#bbbbbb",
+      "#767676"
+    ],
+    "ice": [
+      "#101a34",
+      "#30476a",
+      "#5278a6",
+      "#96c7e7",
+      "#284570",
+      "#659bce",
+      "#dcfaff",
+      "#a9c8d9"
+    ],
+    "fire": [
+      "#221319",
+      "#512831",
+      "#863f35",
+      "#b96942",
+      "#60351c",
+      "#be812b",
+      "#edc65f",
+      "#6d3d32"
+    ],
+    "water": [
+      "#101b29",
+      "#293b4c",
+      "#476578",
+      "#8ba1b0",
+      "#534424",
+      "#b29451",
+      "#f0d58a",
+      "#627d8b"
+    ],
+    "windom": [
+      "#201e2d",
+      "#353743",
+      "#626676",
+      "#a5acb4",
+      "#643b83",
+      "#c576ef",
+      "#e6b1ff",
+      "#777b8f"
+    ],
+    "nature": [
+      "#45322d",
+      "#674d3d",
+      "#8c6b4d",
+      "#d5b88a",
+      "#5d452e",
+      "#b79669",
+      "#f4d695",
+      "#aa8968"
+    ],
+    "dark": [
+      "#101525",
+      "#20283d",
+      "#35435b",
+      "#78869b",
+      "#493324",
+      "#d9aa55",
+      "#f0d092",
+      "#525e75"
+    ],
+    "labyrinth": [
+      "#151022",
+      "#2a2340",
+      "#4b3e61",
+      "#9186ac",
+      "#70452a",
+      "#e8b04a",
+      "#ffeea5",
+      "#9a93b4"
+    ],
+    "secret-manor": [
+      "#242140",
+      "#44435e",
+      "#72728d",
+      "#a4aabd",
+      "#584477",
+      "#a4aabd",
+      "#d9e2e2",
+      "#8f7fc0"
+    ]
+  }
+}

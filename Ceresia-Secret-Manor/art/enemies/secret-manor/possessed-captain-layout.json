@@ -1,0 +1,499 @@
+{
+  "sheet": "possessed-captain.png",
+  "cell": [
+    96,
+    96
+  ],
+  "pivot": [
+    48,
+    78
+  ],
+  "columns": 12,
+  "rows": 3,
+  "direction_order": [
+    "S",
+    "E",
+    "N"
+  ],
+  "west": "mirror E about x48",
+  "contains_shadow": false,
+  "pixel_filter": "nearest",
+  "states": {
+    "S": {
+      "idle": [
+        {
+          "cell": [
+            0,
+            0
+          ],
+          "bounds": [
+            30,
+            13,
+            73,
+            78
+          ]
+        },
+        {
+          "cell": [
+            1,
+            0
+          ],
+          "bounds": [
+            30,
+            12,
+            73,
+            78
+          ]
+        }
+      ],
+      "walk": [
+        {
+          "cell": [
+            2,
+            0
+          ],
+          "bounds": [
+            30,
+            13,
+            73,
+            78
+          ]
+        },
+        {
+          "cell": [
+            3,
+            0
+          ],
+          "bounds": [
+            30,
+            12,
+            74,
+            78
+          ]
+        },
+        {
+          "cell": [
+            4,
+            0
+          ],
+          "bounds": [
+            30,
+            13,
+            73,
+            78
+          ]
+        },
+        {
+          "cell": [
+            5,
+            0
+          ],
+          "bounds": [
+            30,
+            12,
+            72,
+            78
+          ]
+        }
+      ],
+      "turn": [
+        {
+          "cell": [
+            6,
+            0
+          ],
+          "bounds": [
+            30,
+            13,
+            73,
+            78
+          ]
+        },
+        {
+          "cell": [
+            7,
+            0
+          ],
+          "bounds": [
+            30,
+            12,
+            73,
+            78
+          ]
+        }
+      ],
+      "spot": [
+        {
+          "cell": [
+            8,
+            0
+          ],
+          "bounds": [
+            30,
+            12,
+            74,
+            78
+          ]
+        },
+        {
+          "cell": [
+            9,
+            0
+          ],
+          "bounds": [
+            30,
+            11,
+            74,
+            78
+          ]
+        }
+      ],
+      "alarm": [
+        {
+          "cell": [
+            10,
+            0
+          ],
+          "bounds": [
+            30,
+            11,
+            76,
+            78
+          ]
+        },
+        {
+          "cell": [
+            11,
+            0
+          ],
+          "bounds": [
+            30,
+            10,
+            76,
+            78
+          ]
+        }
+      ]
+    },
+    "E": {
+      "idle": [
+        {
+          "cell": [
+            0,
+            1
+          ],
+          "bounds": [
+            35,
+            13,
+            71,
+            79
+          ]
+        },
+        {
+          "cell": [
+            1,
+            1
+          ],
+          "bounds": [
+            35,
+            12,
+            71,
+            78
+          ]
+        }
+      ],
+      "walk": [
+        {
+          "cell": [
+            2,
+            1
+          ],
+          "bounds": [
+            35,
+            13,
+            71,
+            78
+          ]
+        },
+        {
+          "cell": [
+            3,
+            1
+          ],
+          "bounds": [
+            34,
+            12,
+            72,
+            79
+          ]
+        },
+        {
+          "cell": [
+            4,
+            1
+          ],
+          "bounds": [
+            35,
+            13,
+            71,
+            79
+          ]
+        },
+        {
+          "cell": [
+            5,
+            1
+          ],
+          "bounds": [
+            35,
+            12,
+            70,
+            79
+          ]
+        }
+      ],
+      "turn": [
+        {
+          "cell": [
+            6,
+            1
+          ],
+          "bounds": [
+            35,
+            13,
+            71,
+            79
+          ]
+        },
+        {
+          "cell": [
+            7,
+            1
+          ],
+          "bounds": [
+            35,
+            12,
+            71,
+            78
+          ]
+        }
+      ],
+      "spot": [
+        {
+          "cell": [
+            8,
+            1
+          ],
+          "bounds": [
+            35,
+            12,
+            72,
+            78
+          ]
+        },
+        {
+          "cell": [
+            9,
+            1
+          ],
+          "bounds": [
+            35,
+            11,
+            72,
+            78
+          ]
+        }
+      ],
+      "alarm": [
+        {
+          "cell": [
+            10,
+            1
+          ],
+          "bounds": [
+            35,
+            11,
+            74,
+            78
+          ]
+        },
+        {
+          "cell": [
+            11,
+            1
+          ],
+          "bounds": [
+            35,
+            10,
+            74,
+            78
+          ]
+        }
+      ]
+    },
+    "N": {
+      "idle": [
+        {
+          "cell": [
+            0,
+            2
+          ],
+          "bounds": [
+            24,
+            13,
+            67,
+            78
+          ]
+        },
+        {
+          "cell": [
+            1,
+            2
+          ],
+          "bounds": [
+            24,
+            12,
+            67,
+            78
+          ]
+        }
+      ],
+      "walk": [
+        {
+          "cell": [
+            2,
+            2
+          ],
+          "bounds": [
+            24,
+            13,
+            67,
+            78
+          ]
+        },
+        {
+          "cell": [
+            3,
+            2
+          ],
+          "bounds": [
+            25,
+            12,
+            67,
+            78
+          ]
+        },
+        {
+          "cell": [
+            4,
+            2
+          ],
+          "bounds": [
+            24,
+            13,
+            67,
+            78
+          ]
+        },
+        {
+          "cell": [
+            5,
+            2
+          ],
+          "bounds": [
+            23,
+            12,
+            67,
+            78
+          ]
+        }
+      ],
+      "turn": [
+        {
+          "cell": [
+            6,
+            2
+          ],
+          "bounds": [
+            24,
+            13,
+            67,
+            78
+          ]
+        },
+        {
+          "cell": [
+            7,
+            2
+          ],
+          "bounds": [
+            24,
+            12,
+            67,
+            78
+          ]
+        }
+      ],
+      "spot": [
+        {
+          "cell": [
+            8,
+            2
+          ],
+          "bounds": [
+            23,
+            12,
+            67,
+            78
+          ]
+        },
+        {
+          "cell": [
+            9,
+            2
+          ],
+          "bounds": [
+            23,
+            11,
+            67,
+            78
+          ]
+        }
+      ],
+      "alarm": [
+        {
+          "cell": [
+            10,
+            2
+          ],
+          "bounds": [
+            21,
+            11,
+            67,
+            78
+          ]
+        },
+        {
+          "cell": [
+            11,
+            2
+          ],
+          "bounds": [
+            21,
+            10,
+            67,
+            78
+          ]
+        }
+      ]
+    }
+  },
+  "scale_hint": "draw native; optional proportional scale to existing hitbox. Pivot is never animated.",
+  "notes": [
+    "Secret Manor Chain Painting sentinel is a NONCOMBAT patrol; no attack or death states are introduced. Use walk where side moves, idle while waiting, turn between east/west, spot on seen_t>0, alarm on caught.",
+    "East is a true front-oblique face. Existing east/west patrol can mirror E; south and north are available.",
+    "Retain runtime vision cone and existing exclamation mark; lantern glow is drawn only inside the hand lantern, no floor shadow. The original plume (red), gold belt, eyes and lantern are unchanged in cobalt variant.",
+    "The walk has alternating forward/raised feet and subtle coat/lantern movement. Facing selection and alarm timing remain existing gameplay."
+  ],
+  "variant": "normal"
+}
