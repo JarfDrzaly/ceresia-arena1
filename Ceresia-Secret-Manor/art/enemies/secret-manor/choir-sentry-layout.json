@@ -1,0 +1,729 @@
+{
+  "sheet": "choir-sentry.png",
+  "cell": [
+    96,
+    96
+  ],
+  "pivot": [
+    48,
+    78
+  ],
+  "columns": 18,
+  "rows": 3,
+  "direction_order": [
+    "S",
+    "E",
+    "N"
+  ],
+  "west": "mirror E about x48",
+  "contains_shadow": false,
+  "pixel_filter": "nearest",
+  "states": {
+    "S": {
+      "guard": [
+        {
+          "cell": [
+            0,
+            0
+          ],
+          "bounds": [
+            32,
+            17,
+            64,
+            77
+          ]
+        },
+        {
+          "cell": [
+            1,
+            0
+          ],
+          "bounds": [
+            32,
+            16,
+            64,
+            77
+          ]
+        }
+      ],
+      "walk": [
+        {
+          "cell": [
+            2,
+            0
+          ],
+          "bounds": [
+            32,
+            17,
+            64,
+            77
+          ]
+        },
+        {
+          "cell": [
+            3,
+            0
+          ],
+          "bounds": [
+            32,
+            18,
+            64,
+            78
+          ]
+        },
+        {
+          "cell": [
+            4,
+            0
+          ],
+          "bounds": [
+            30,
+            17,
+            65,
+            77
+          ]
+        },
+        {
+          "cell": [
+            5,
+            0
+          ],
+          "bounds": [
+            31,
+            18,
+            64,
+            78
+          ]
+        }
+      ],
+      "sing": [
+        {
+          "cell": [
+            6,
+            0
+          ],
+          "bounds": [
+            31,
+            16,
+            65,
+            78
+          ]
+        },
+        {
+          "cell": [
+            7,
+            0
+          ],
+          "bounds": [
+            30,
+            15,
+            65,
+            77
+          ]
+        },
+        {
+          "cell": [
+            8,
+            0
+          ],
+          "bounds": [
+            30,
+            16,
+            65,
+            78
+          ]
+        },
+        {
+          "cell": [
+            9,
+            0
+          ],
+          "bounds": [
+            30,
+            15,
+            66,
+            77
+          ]
+        }
+      ],
+      "rest": [
+        {
+          "cell": [
+            10,
+            0
+          ],
+          "bounds": [
+            30,
+            16,
+            65,
+            78
+          ]
+        },
+        {
+          "cell": [
+            11,
+            0
+          ],
+          "bounds": [
+            30,
+            16,
+            65,
+            77
+          ]
+        }
+      ],
+      "open": [
+        {
+          "cell": [
+            12,
+            0
+          ],
+          "bounds": [
+            24,
+            16,
+            76,
+            81
+          ]
+        },
+        {
+          "cell": [
+            13,
+            0
+          ],
+          "bounds": [
+            14,
+            18,
+            67,
+            80
+          ]
+        }
+      ],
+      "hurt": [
+        {
+          "cell": [
+            14,
+            0
+          ],
+          "bounds": [
+            30,
+            17,
+            65,
+            77
+          ]
+        }
+      ],
+      "defeat": [
+        {
+          "cell": [
+            15,
+            0
+          ],
+          "bounds": [
+            28,
+            25,
+            70,
+            78
+          ]
+        },
+        {
+          "cell": [
+            16,
+            0
+          ],
+          "bounds": [
+            18,
+            17,
+            66,
+            77
+          ]
+        },
+        {
+          "cell": [
+            17,
+            0
+          ],
+          "bounds": [
+            15,
+            48,
+            81,
+            77
+          ]
+        }
+      ]
+    },
+    "E": {
+      "guard": [
+        {
+          "cell": [
+            0,
+            1
+          ],
+          "bounds": [
+            31,
+            17,
+            66,
+            77
+          ]
+        },
+        {
+          "cell": [
+            1,
+            1
+          ],
+          "bounds": [
+            32,
+            18,
+            67,
+            78
+          ]
+        }
+      ],
+      "walk": [
+        {
+          "cell": [
+            2,
+            1
+          ],
+          "bounds": [
+            31,
+            17,
+            66,
+            77
+          ]
+        },
+        {
+          "cell": [
+            3,
+            1
+          ],
+          "bounds": [
+            31,
+            17,
+            66,
+            77
+          ]
+        },
+        {
+          "cell": [
+            4,
+            1
+          ],
+          "bounds": [
+            30,
+            18,
+            66,
+            77
+          ]
+        },
+        {
+          "cell": [
+            5,
+            1
+          ],
+          "bounds": [
+            32,
+            17,
+            66,
+            77
+          ]
+        }
+      ],
+      "sing": [
+        {
+          "cell": [
+            6,
+            1
+          ],
+          "bounds": [
+            31,
+            17,
+            69,
+            77
+          ]
+        },
+        {
+          "cell": [
+            7,
+            1
+          ],
+          "bounds": [
+            30,
+            16,
+            68,
+            77
+          ]
+        },
+        {
+          "cell": [
+            8,
+            1
+          ],
+          "bounds": [
+            31,
+            17,
+            70,
+            77
+          ]
+        },
+        {
+          "cell": [
+            9,
+            1
+          ],
+          "bounds": [
+            30,
+            16,
+            68,
+            77
+          ]
+        }
+      ],
+      "rest": [
+        {
+          "cell": [
+            10,
+            1
+          ],
+          "bounds": [
+            30,
+            17,
+            69,
+            77
+          ]
+        },
+        {
+          "cell": [
+            11,
+            1
+          ],
+          "bounds": [
+            31,
+            17,
+            68,
+            77
+          ]
+        }
+      ],
+      "open": [
+        {
+          "cell": [
+            12,
+            1
+          ],
+          "bounds": [
+            34,
+            16,
+            76,
+            79
+          ]
+        },
+        {
+          "cell": [
+            13,
+            1
+          ],
+          "bounds": [
+            24,
+            16,
+            69,
+            78
+          ]
+        }
+      ],
+      "hurt": [
+        {
+          "cell": [
+            14,
+            1
+          ],
+          "bounds": [
+            29,
+            16,
+            64,
+            77
+          ]
+        }
+      ],
+      "defeat": [
+        {
+          "cell": [
+            15,
+            1
+          ],
+          "bounds": [
+            30,
+            24,
+            72,
+            77
+          ]
+        },
+        {
+          "cell": [
+            16,
+            1
+          ],
+          "bounds": [
+            8,
+            17,
+            60,
+            78
+          ]
+        },
+        {
+          "cell": [
+            17,
+            1
+          ],
+          "bounds": [
+            15,
+            53,
+            80,
+            77
+          ]
+        }
+      ]
+    },
+    "N": {
+      "guard": [
+        {
+          "cell": [
+            0,
+            2
+          ],
+          "bounds": [
+            32,
+            17,
+            66,
+            77
+          ]
+        },
+        {
+          "cell": [
+            1,
+            2
+          ],
+          "bounds": [
+            31,
+            17,
+            65,
+            77
+          ]
+        }
+      ],
+      "walk": [
+        {
+          "cell": [
+            2,
+            2
+          ],
+          "bounds": [
+            31,
+            17,
+            65,
+            77
+          ]
+        },
+        {
+          "cell": [
+            3,
+            2
+          ],
+          "bounds": [
+            31,
+            17,
+            66,
+            77
+          ]
+        },
+        {
+          "cell": [
+            4,
+            2
+          ],
+          "bounds": [
+            31,
+            17,
+            66,
+            77
+          ]
+        },
+        {
+          "cell": [
+            5,
+            2
+          ],
+          "bounds": [
+            31,
+            18,
+            65,
+            77
+          ]
+        }
+      ],
+      "sing": [
+        {
+          "cell": [
+            6,
+            2
+          ],
+          "bounds": [
+            30,
+            17,
+            66,
+            77
+          ]
+        },
+        {
+          "cell": [
+            7,
+            2
+          ],
+          "bounds": [
+            30,
+            16,
+            66,
+            77
+          ]
+        },
+        {
+          "cell": [
+            8,
+            2
+          ],
+          "bounds": [
+            29,
+            16,
+            69,
+            77
+          ]
+        },
+        {
+          "cell": [
+            9,
+            2
+          ],
+          "bounds": [
+            28,
+            17,
+            68,
+            77
+          ]
+        }
+      ],
+      "rest": [
+        {
+          "cell": [
+            10,
+            2
+          ],
+          "bounds": [
+            29,
+            17,
+            67,
+            77
+          ]
+        },
+        {
+          "cell": [
+            11,
+            2
+          ],
+          "bounds": [
+            30,
+            17,
+            67,
+            77
+          ]
+        }
+      ],
+      "open": [
+        {
+          "cell": [
+            12,
+            2
+          ],
+          "bounds": [
+            24,
+            13,
+            77,
+            77
+          ]
+        },
+        {
+          "cell": [
+            13,
+            2
+          ],
+          "bounds": [
+            21,
+            15,
+            76,
+            77
+          ]
+        }
+      ],
+      "hurt": [
+        {
+          "cell": [
+            14,
+            2
+          ],
+          "bounds": [
+            30,
+            15,
+            66,
+            78
+          ]
+        }
+      ],
+      "defeat": [
+        {
+          "cell": [
+            15,
+            2
+          ],
+          "bounds": [
+            28,
+            23,
+            70,
+            77
+          ]
+        },
+        {
+          "cell": [
+            16,
+            2
+          ],
+          "bounds": [
+            31,
+            15,
+            75,
+            77
+          ]
+        },
+        {
+          "cell": [
+            17,
+            2
+          ],
+          "bounds": [
+            14,
+            53,
+            82,
+            77
+          ]
+        }
+      ]
+    }
+  },
+  "scale_hint": "draw native; optional proportional scale to existing hitbox. Pivot is never animated.",
+  "notes": [
+    "Use guard when stationary and walk only when guard actually moves, sing while state==\"sing\", rest on release, open while shield knocked aside, hurt/defeat as optional visual reactions.",
+    "The existing tall gold/ivory shield is integral to the guard/walk/sing/rest pose; open moves it to the side to expose the robe and body. Singing face opens mouth and raises the shield. Halo remains above head.",
+    "Do not bake the orange telegraph fan or golden sound arc into the sprite; existing code determines range and attack timing; keep frost/runtime shadows and flash separately.",
+    "Use native cobalt atlas for Secret Manor rather than multiplying its robe a second time; palette replacements affect cloth only, preserve shield, halo and skin. The red variant supports the existing Light Dungeon red Sentry.",
+    "Reworked January 2 with matching richly shaded original Ceresia style. Three generated action groups normalized to the existing exact layout; all native pivots remain 48,78 and cell indices unchanged.",
+    "Native colors use hand-shaded pixel detail. Red/cobalt recolor the blue cloth only, maintaining same alpha silhouette and preserving ivory/gold shield, gold halo and skin."
+  ],
+  "variant": "normal"
+}

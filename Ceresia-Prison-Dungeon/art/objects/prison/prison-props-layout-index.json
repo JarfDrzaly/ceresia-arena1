@@ -1,0 +1,198 @@
+{
+  "native_tile": [
+    24,
+    24
+  ],
+  "assets": [
+    {
+      "file": "prison-floor.png",
+      "layout": "prison-floor-layout.json",
+      "state_count": 4,
+      "cell_size": [
+        24,
+        24
+      ],
+      "pivot": null
+    },
+    {
+      "file": "prison-wall.png",
+      "layout": "prison-wall-layout.json",
+      "state_count": 7,
+      "cell_size": [
+        24,
+        24
+      ],
+      "pivot": null
+    },
+    {
+      "file": "prison-evidence-secret-door.png",
+      "layout": "prison-evidence-secret-door-layout.json",
+      "state_count": 3,
+      "cell_size": [
+        24,
+        24
+      ],
+      "pivot": null
+    },
+    {
+      "file": "prison-pressure-plate.png",
+      "layout": "prison-pressure-plate-layout.json",
+      "state_count": 2,
+      "cell_size": [
+        24,
+        24
+      ],
+      "pivot": null
+    },
+    {
+      "file": "prison-cell-door.png",
+      "layout": "prison-cell-door-layout.json",
+      "state_count": 2,
+      "cell_size": [
+        48,
+        72
+      ],
+      "pivot": [
+        24,
+        72
+      ]
+    },
+    {
+      "file": "prison-lever.png",
+      "layout": "prison-lever-layout.json",
+      "state_count": 2,
+      "cell_size": [
+        24,
+        24
+      ],
+      "pivot": [
+        12,
+        24
+      ]
+    },
+    {
+      "file": "prison-laundry-sheet.png",
+      "layout": "prison-laundry-sheet-layout.json",
+      "state_count": 1,
+      "cell_size": [
+        48,
+        48
+      ],
+      "pivot": [
+        24,
+        48
+      ]
+    },
+    {
+      "file": "prison-laundry-basket.png",
+      "layout": "prison-laundry-basket-layout.json",
+      "state_count": 1,
+      "cell_size": [
+        24,
+        24
+      ],
+      "pivot": [
+        12,
+        24
+      ]
+    },
+    {
+      "file": "prison-mess-table.png",
+      "layout": "prison-mess-table-layout.json",
+      "state_count": 1,
+      "cell_size": [
+        72,
+        48
+      ],
+      "pivot": [
+        36,
+        48
+      ]
+    },
+    {
+      "file": "prison-mess-bench.png",
+      "layout": "prison-mess-bench-layout.json",
+      "state_count": 1,
+      "cell_size": [
+        72,
+        24
+      ],
+      "pivot": [
+        36,
+        24
+      ]
+    },
+    {
+      "file": "prison-evidence-shelf.png",
+      "layout": "prison-evidence-shelf-layout.json",
+      "state_count": 1,
+      "cell_size": [
+        72,
+        72
+      ],
+      "pivot": [
+        36,
+        72
+      ]
+    },
+    {
+      "file": "prison-locked-chest.png",
+      "layout": "prison-locked-chest-layout.json",
+      "state_count": 1,
+      "cell_size": [
+        48,
+        48
+      ],
+      "pivot": [
+        24,
+        48
+      ]
+    },
+    {
+      "file": "prison-weapon-rack.png",
+      "layout": "prison-weapon-rack-layout.json",
+      "state_count": 1,
+      "cell_size": [
+        72,
+        72
+      ],
+      "pivot": [
+        36,
+        72
+      ]
+    },
+    {
+      "file": "prison-parchment-wall.png",
+      "layout": "prison-parchment-wall-layout.json",
+      "state_count": 1,
+      "cell_size": [
+        24,
+        24
+      ],
+      "pivot": null
+    },
+    {
+      "file": "prison-latchline-stand.png",
+      "layout": "prison-latchline-stand-layout.json",
+      "state_count": 1,
+      "cell_size": [
+        24,
+        48
+      ],
+      "pivot": [
+        12,
+        48
+      ]
+    },
+    {
+      "file": "prison-pit-edge.png",
+      "layout": "prison-pit-edge-layout.json",
+      "state_count": 8,
+      "cell_size": [
+        24,
+        24
+      ],
+      "pivot": null
+    }
+  ]
+}

@@ -1,0 +1,223 @@
+{
+  "cell": [
+    96,
+    96
+  ],
+  "pivot": [
+    48,
+    78
+  ],
+  "rows": [
+    "south",
+    "east",
+    "north"
+  ],
+  "actions": [
+    "idle",
+    "walk-a",
+    "walk-pass",
+    "walk-b",
+    "charmed-a",
+    "charmed-b"
+  ],
+  "poses": [
+    {
+      "row": 0,
+      "column": 0,
+      "bounds": [
+        27,
+        17,
+        69,
+        78
+      ]
+    },
+    {
+      "row": 0,
+      "column": 1,
+      "bounds": [
+        28,
+        16,
+        69,
+        78
+      ]
+    },
+    {
+      "row": 0,
+      "column": 2,
+      "bounds": [
+        29,
+        16,
+        68,
+        78
+      ]
+    },
+    {
+      "row": 0,
+      "column": 3,
+      "bounds": [
+        28,
+        16,
+        67,
+        78
+      ]
+    },
+    {
+      "row": 0,
+      "column": 4,
+      "bounds": [
+        28,
+        9,
+        70,
+        78
+      ]
+    },
+    {
+      "row": 0,
+      "column": 5,
+      "bounds": [
+        26,
+        7,
+        68,
+        78
+      ]
+    },
+    {
+      "row": 1,
+      "column": 0,
+      "bounds": [
+        32,
+        17,
+        63,
+        78
+      ]
+    },
+    {
+      "row": 1,
+      "column": 1,
+      "bounds": [
+        31,
+        17,
+        66,
+        78
+      ]
+    },
+    {
+      "row": 1,
+      "column": 2,
+      "bounds": [
+        33,
+        17,
+        61,
+        78
+      ]
+    },
+    {
+      "row": 1,
+      "column": 3,
+      "bounds": [
+        31,
+        18,
+        64,
+        78
+      ]
+    },
+    {
+      "row": 1,
+      "column": 4,
+      "bounds": [
+        27,
+        8,
+        67,
+        78
+      ]
+    },
+    {
+      "row": 1,
+      "column": 5,
+      "bounds": [
+        30,
+        8,
+        65,
+        78
+      ]
+    },
+    {
+      "row": 2,
+      "column": 0,
+      "bounds": [
+        27,
+        16,
+        69,
+        78
+      ]
+    },
+    {
+      "row": 2,
+      "column": 1,
+      "bounds": [
+        27,
+        15,
+        68,
+        78
+      ]
+    },
+    {
+      "row": 2,
+      "column": 2,
+      "bounds": [
+        29,
+        15,
+        68,
+        78
+      ]
+    },
+    {
+      "row": 2,
+      "column": 3,
+      "bounds": [
+        29,
+        15,
+        69,
+        78
+      ]
+    },
+    {
+      "row": 2,
+      "column": 4,
+      "bounds": [
+        25,
+        7,
+        69,
+        78
+      ]
+    },
+    {
+      "row": 2,
+      "column": 5,
+      "bounds": [
+        26,
+        6,
+        71,
+        78
+      ]
+    }
+  ],
+  "west": "mirror east",
+  "transparent": true,
+  "notes": "Generated original art, normalized to one native scale and 48,78 foot pivot. Native body height about 61px; hard alpha edges. No baked shadow.",
+  "animation_sequences": {
+    "idle": [
+      0
+    ],
+    "walk": [
+      1,
+      2,
+      3,
+      2
+    ],
+    "charmed": [
+      4,
+      5
+    ]
+  }
+}

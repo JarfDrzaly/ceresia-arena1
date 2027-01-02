@@ -1,0 +1,260 @@
+{
+  "cell": [
+    96,
+    96
+  ],
+  "pivot": [
+    48,
+    78
+  ],
+  "rows": [
+    "south",
+    "east",
+    "north"
+  ],
+  "actions": [
+    "idle",
+    "walk-a",
+    "walk-pass",
+    "walk-b",
+    "tell",
+    "attack",
+    "recover"
+  ],
+  "poses": [
+    {
+      "row": 0,
+      "column": 0,
+      "bounds": [
+        24,
+        15,
+        77,
+        78
+      ]
+    },
+    {
+      "row": 0,
+      "column": 1,
+      "bounds": [
+        27,
+        14,
+        79,
+        78
+      ]
+    },
+    {
+      "row": 0,
+      "column": 2,
+      "bounds": [
+        29,
+        15,
+        77,
+        78
+      ]
+    },
+    {
+      "row": 0,
+      "column": 3,
+      "bounds": [
+        29,
+        14,
+        81,
+        78
+      ]
+    },
+    {
+      "row": 0,
+      "column": 4,
+      "bounds": [
+        17,
+        10,
+        73,
+        78
+      ]
+    },
+    {
+      "row": 0,
+      "column": 5,
+      "bounds": [
+        6,
+        16,
+        75,
+        78
+      ]
+    },
+    {
+      "row": 0,
+      "column": 6,
+      "bounds": [
+        24,
+        15,
+        75,
+        78
+      ]
+    },
+    {
+      "row": 1,
+      "column": 0,
+      "bounds": [
+        27,
+        13,
+        67,
+        78
+      ]
+    },
+    {
+      "row": 1,
+      "column": 1,
+      "bounds": [
+        24,
+        12,
+        69,
+        78
+      ]
+    },
+    {
+      "row": 1,
+      "column": 2,
+      "bounds": [
+        25,
+        12,
+        63,
+        78
+      ]
+    },
+    {
+      "row": 1,
+      "column": 3,
+      "bounds": [
+        26,
+        12,
+        68,
+        78
+      ]
+    },
+    {
+      "row": 1,
+      "column": 4,
+      "bounds": [
+        21,
+        9,
+        69,
+        78
+      ]
+    },
+    {
+      "row": 1,
+      "column": 5,
+      "bounds": [
+        24,
+        15,
+        95,
+        78
+      ]
+    },
+    {
+      "row": 1,
+      "column": 6,
+      "bounds": [
+        24,
+        12,
+        62,
+        78
+      ]
+    },
+    {
+      "row": 2,
+      "column": 0,
+      "bounds": [
+        17,
+        14,
+        69,
+        78
+      ]
+    },
+    {
+      "row": 2,
+      "column": 1,
+      "bounds": [
+        17,
+        13,
+        66,
+        78
+      ]
+    },
+    {
+      "row": 2,
+      "column": 2,
+      "bounds": [
+        18,
+        14,
+        67,
+        78
+      ]
+    },
+    {
+      "row": 2,
+      "column": 3,
+      "bounds": [
+        17,
+        13,
+        67,
+        78
+      ]
+    },
+    {
+      "row": 2,
+      "column": 4,
+      "bounds": [
+        20,
+        10,
+        76,
+        78
+      ]
+    },
+    {
+      "row": 2,
+      "column": 5,
+      "bounds": [
+        24,
+        15,
+        95,
+        78
+      ]
+    },
+    {
+      "row": 2,
+      "column": 6,
+      "bounds": [
+        18,
+        14,
+        70,
+        78
+      ]
+    }
+  ],
+  "west": "mirror east",
+  "transparent": true,
+  "notes": "Generated original art, normalized to one native scale and 48,78 foot pivot. Native body height about 64px; hard alpha edges. No baked shadow.",
+  "animation_sequences": {
+    "idle": [
+      0
+    ],
+    "walk": [
+      1,
+      2,
+      3,
+      2
+    ],
+    "raise": [
+      4
+    ],
+    "attack": [
+      5
+    ],
+    "recover": [
+      6
+    ]
+  },
+  "integration_note": "Captain replacement follows current ordinary guard atlas columns. In prison_guard.gd, use the existing guard-facing row selector, cell 96, pivot 48,78, scale and tint as chosen by developer; replace the bespoke bandit placeholder branch for captain. No code changed."
+}

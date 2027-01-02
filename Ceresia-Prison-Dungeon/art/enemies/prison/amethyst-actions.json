@@ -1,0 +1,489 @@
+{
+  "image": "amethyst-actions.png",
+  "cell": [
+    96,
+    96
+  ],
+  "pivot": [
+    48,
+    78
+  ],
+  "rows": [
+    "south",
+    "east",
+    "north"
+  ],
+  "west": "mirror_east_at_runtime",
+  "columns": 12,
+  "actions": [
+    "glide-1",
+    "glide-2",
+    "glide-3",
+    "glide-4",
+    "stunned-1",
+    "stunned-2",
+    "beaten-vanish-1",
+    "beaten-vanish-2",
+    "beaten-vanish-3",
+    "beaten-vanish-4",
+    "beaten-vanish-5",
+    "beaten-vanish-6"
+  ],
+  "action_groups": {
+    "glide": {
+      "first_column": 0,
+      "count": 4
+    },
+    "stunned": {
+      "first_column": 4,
+      "count": 2
+    },
+    "beaten-vanish": {
+      "first_column": 6,
+      "count": 6
+    }
+  },
+  "poses": [
+    {
+      "row": 0,
+      "column": 0,
+      "name": "glide-1",
+      "direction": "south",
+      "bounds": [
+        24,
+        10,
+        72,
+        74
+      ]
+    },
+    {
+      "row": 0,
+      "column": 1,
+      "name": "glide-2",
+      "direction": "south",
+      "bounds": [
+        25,
+        7,
+        73,
+        68
+      ]
+    },
+    {
+      "row": 0,
+      "column": 2,
+      "name": "glide-3",
+      "direction": "south",
+      "bounds": [
+        24,
+        9,
+        72,
+        71
+      ]
+    },
+    {
+      "row": 0,
+      "column": 3,
+      "name": "glide-4",
+      "direction": "south",
+      "bounds": [
+        23,
+        11,
+        71,
+        74
+      ]
+    },
+    {
+      "row": 0,
+      "column": 4,
+      "name": "stunned-1",
+      "direction": "south",
+      "bounds": [
+        18,
+        15,
+        79,
+        78
+      ]
+    },
+    {
+      "row": 0,
+      "column": 5,
+      "name": "stunned-2",
+      "direction": "south",
+      "bounds": [
+        23,
+        18,
+        73,
+        78
+      ]
+    },
+    {
+      "row": 0,
+      "column": 6,
+      "name": "beaten-vanish-1",
+      "direction": "south",
+      "bounds": [
+        15,
+        14,
+        81,
+        77
+      ]
+    },
+    {
+      "row": 0,
+      "column": 7,
+      "name": "beaten-vanish-2",
+      "direction": "south",
+      "bounds": [
+        24,
+        28,
+        72,
+        78
+      ]
+    },
+    {
+      "row": 0,
+      "column": 8,
+      "name": "beaten-vanish-3",
+      "direction": "south",
+      "bounds": [
+        24,
+        34,
+        71,
+        78
+      ]
+    },
+    {
+      "row": 0,
+      "column": 9,
+      "name": "beaten-vanish-4",
+      "direction": "south",
+      "bounds": [
+        23,
+        27,
+        74,
+        78
+      ]
+    },
+    {
+      "row": 0,
+      "column": 10,
+      "name": "beaten-vanish-5",
+      "direction": "south",
+      "bounds": [
+        23,
+        15,
+        74,
+        78
+      ]
+    },
+    {
+      "row": 0,
+      "column": 11,
+      "name": "beaten-vanish-6",
+      "direction": "south",
+      "bounds": [
+        32,
+        19,
+        68,
+        48
+      ]
+    },
+    {
+      "row": 1,
+      "column": 0,
+      "name": "glide-1",
+      "direction": "east",
+      "bounds": [
+        23,
+        10,
+        72,
+        74
+      ]
+    },
+    {
+      "row": 1,
+      "column": 1,
+      "name": "glide-2",
+      "direction": "east",
+      "bounds": [
+        21,
+        7,
+        73,
+        68
+      ]
+    },
+    {
+      "row": 1,
+      "column": 2,
+      "name": "glide-3",
+      "direction": "east",
+      "bounds": [
+        22,
+        9,
+        72,
+        71
+      ]
+    },
+    {
+      "row": 1,
+      "column": 3,
+      "name": "glide-4",
+      "direction": "east",
+      "bounds": [
+        23,
+        11,
+        71,
+        74
+      ]
+    },
+    {
+      "row": 1,
+      "column": 4,
+      "name": "stunned-1",
+      "direction": "east",
+      "bounds": [
+        18,
+        15,
+        78,
+        78
+      ]
+    },
+    {
+      "row": 1,
+      "column": 5,
+      "name": "stunned-2",
+      "direction": "east",
+      "bounds": [
+        24,
+        18,
+        73,
+        78
+      ]
+    },
+    {
+      "row": 1,
+      "column": 6,
+      "name": "beaten-vanish-1",
+      "direction": "east",
+      "bounds": [
+        21,
+        11,
+        75,
+        77
+      ]
+    },
+    {
+      "row": 1,
+      "column": 7,
+      "name": "beaten-vanish-2",
+      "direction": "east",
+      "bounds": [
+        25,
+        28,
+        74,
+        78
+      ]
+    },
+    {
+      "row": 1,
+      "column": 8,
+      "name": "beaten-vanish-3",
+      "direction": "east",
+      "bounds": [
+        22,
+        33,
+        73,
+        78
+      ]
+    },
+    {
+      "row": 1,
+      "column": 9,
+      "name": "beaten-vanish-4",
+      "direction": "east",
+      "bounds": [
+        22,
+        27,
+        75,
+        78
+      ]
+    },
+    {
+      "row": 1,
+      "column": 10,
+      "name": "beaten-vanish-5",
+      "direction": "east",
+      "bounds": [
+        22,
+        15,
+        75,
+        76
+      ]
+    },
+    {
+      "row": 1,
+      "column": 11,
+      "name": "beaten-vanish-6",
+      "direction": "east",
+      "bounds": [
+        32,
+        19,
+        62,
+        48
+      ]
+    },
+    {
+      "row": 2,
+      "column": 0,
+      "name": "glide-1",
+      "direction": "north",
+      "bounds": [
+        24,
+        10,
+        71,
+        74
+      ]
+    },
+    {
+      "row": 2,
+      "column": 1,
+      "name": "glide-2",
+      "direction": "north",
+      "bounds": [
+        26,
+        7,
+        72,
+        68
+      ]
+    },
+    {
+      "row": 2,
+      "column": 2,
+      "name": "glide-3",
+      "direction": "north",
+      "bounds": [
+        25,
+        9,
+        71,
+        71
+      ]
+    },
+    {
+      "row": 2,
+      "column": 3,
+      "name": "glide-4",
+      "direction": "north",
+      "bounds": [
+        24,
+        11,
+        70,
+        74
+      ]
+    },
+    {
+      "row": 2,
+      "column": 4,
+      "name": "stunned-1",
+      "direction": "north",
+      "bounds": [
+        14,
+        15,
+        83,
+        78
+      ]
+    },
+    {
+      "row": 2,
+      "column": 5,
+      "name": "stunned-2",
+      "direction": "north",
+      "bounds": [
+        24,
+        18,
+        72,
+        78
+      ]
+    },
+    {
+      "row": 2,
+      "column": 6,
+      "name": "beaten-vanish-1",
+      "direction": "north",
+      "bounds": [
+        14,
+        12,
+        81,
+        77
+      ]
+    },
+    {
+      "row": 2,
+      "column": 7,
+      "name": "beaten-vanish-2",
+      "direction": "north",
+      "bounds": [
+        23,
+        27,
+        75,
+        78
+      ]
+    },
+    {
+      "row": 2,
+      "column": 8,
+      "name": "beaten-vanish-3",
+      "direction": "north",
+      "bounds": [
+        24,
+        35,
+        72,
+        78
+      ]
+    },
+    {
+      "row": 2,
+      "column": 9,
+      "name": "beaten-vanish-4",
+      "direction": "north",
+      "bounds": [
+        21,
+        27,
+        75,
+        78
+      ]
+    },
+    {
+      "row": 2,
+      "column": 10,
+      "name": "beaten-vanish-5",
+      "direction": "north",
+      "bounds": [
+        21,
+        15,
+        75,
+        77
+      ]
+    },
+    {
+      "row": 2,
+      "column": 11,
+      "name": "beaten-vanish-6",
+      "direction": "north",
+      "bounds": [
+        29,
+        19,
+        64,
+        48
+      ]
+    }
+  ],
+  "alpha": "binary (0 or 255), no baked floor shadow",
+  "notes": "Native pixel frames based on the existing approved Prison character design. Existing atlas actions remain unchanged.",
+  "suggested_fps": {
+    "glide": 8,
+    "stunned": 8,
+    "beaten-vanish": 9,
+    "spot": 8,
+    "beaten": 8
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "image": "guard-alert-mark.png",
+  "cell": [
+    24,
+    24
+  ],
+  "pivot": [
+    12,
+    23
+  ],
+  "rows": [
+    "icon"
+  ],
+  "actions": [
+    "spot-mark"
+  ],
+  "poses": [
+    {
+      "row": 0,
+      "column": 0,
+      "bounds": [
+        8,
+        2,
+        17,
+        22
+      ]
+    }
+  ],
+  "notes": "Standalone !. Draw separately above guard/head; no baked-in icon in guard poses."
+}

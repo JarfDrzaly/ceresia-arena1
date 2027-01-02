@@ -1,0 +1,46 @@
+{
+  "file": "prison-weapon-rack.png",
+  "description": "Wall-standing weapons rack with displayed blades, scenery only.",
+  "native_tile": [
+    24,
+    24
+  ],
+  "runtime_scale": 1.0,
+  "sampling": "nearest",
+  "alpha": "binary RGBA, no ground shadow",
+  "cell_size": [
+    72,
+    72
+  ],
+  "sheet_size": [
+    72,
+    72
+  ],
+  "columns": 1,
+  "rows": 1,
+  "gutter": 0,
+  "pivot": [
+    36,
+    72
+  ],
+  "pivot_type": "base-bottom-middle",
+  "frames": [
+    {
+      "index": 0,
+      "row": 0,
+      "column": 0,
+      "state": "idle",
+      "visible_bounds": [
+        3,
+        8,
+        69,
+        72
+      ]
+    }
+  ],
+  "states": {
+    "idle": [
+      0
+    ]
+  }
+}

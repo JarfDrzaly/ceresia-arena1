@@ -1,0 +1,43 @@
+{
+  "file": "prison-parchment-wall.png",
+  "description": "One 24px paper-maze wall panel matching the authored internal obstacle cell.",
+  "native_tile": [
+    24,
+    24
+  ],
+  "runtime_scale": 1.0,
+  "sampling": "nearest",
+  "alpha": "binary RGBA, no ground shadow",
+  "cell_size": [
+    24,
+    24
+  ],
+  "sheet_size": [
+    24,
+    24
+  ],
+  "columns": 1,
+  "rows": 1,
+  "gutter": 0,
+  "pivot": null,
+  "pivot_type": "tile-top-left",
+  "frames": [
+    {
+      "index": 0,
+      "row": 0,
+      "column": 0,
+      "state": "idle",
+      "visible_bounds": [
+        0,
+        0,
+        24,
+        24
+      ]
+    }
+  ],
+  "states": {
+    "idle": [
+      0
+    ]
+  }
+}

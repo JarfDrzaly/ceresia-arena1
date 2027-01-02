@@ -1,0 +1,263 @@
+{
+  "image": "shield-guard-actions.png",
+  "cell": [
+    96,
+    96
+  ],
+  "pivot": [
+    48,
+    78
+  ],
+  "rows": [
+    "south",
+    "east",
+    "north"
+  ],
+  "west": "mirror_east_at_runtime",
+  "columns": 6,
+  "actions": [
+    "spot-1",
+    "spot-2",
+    "beaten-1",
+    "beaten-2",
+    "beaten-3",
+    "beaten-4"
+  ],
+  "action_groups": {
+    "spot": {
+      "first_column": 0,
+      "count": 2
+    },
+    "beaten": {
+      "first_column": 2,
+      "count": 4
+    }
+  },
+  "poses": [
+    {
+      "row": 0,
+      "column": 0,
+      "name": "spot-1",
+      "direction": "south",
+      "bounds": [
+        23,
+        15,
+        74,
+        78
+      ]
+    },
+    {
+      "row": 0,
+      "column": 1,
+      "name": "spot-2",
+      "direction": "south",
+      "bounds": [
+        22,
+        16,
+        73,
+        78
+      ]
+    },
+    {
+      "row": 0,
+      "column": 2,
+      "name": "beaten-1",
+      "direction": "south",
+      "bounds": [
+        26,
+        15,
+        71,
+        77
+      ]
+    },
+    {
+      "row": 0,
+      "column": 3,
+      "name": "beaten-2",
+      "direction": "south",
+      "bounds": [
+        22,
+        25,
+        74,
+        78
+      ]
+    },
+    {
+      "row": 0,
+      "column": 4,
+      "name": "beaten-3",
+      "direction": "south",
+      "bounds": [
+        18,
+        36,
+        78,
+        79
+      ]
+    },
+    {
+      "row": 0,
+      "column": 5,
+      "name": "beaten-4",
+      "direction": "south",
+      "bounds": [
+        17,
+        50,
+        79,
+        78
+      ]
+    },
+    {
+      "row": 1,
+      "column": 0,
+      "name": "spot-1",
+      "direction": "east",
+      "bounds": [
+        27,
+        15,
+        68,
+        78
+      ]
+    },
+    {
+      "row": 1,
+      "column": 1,
+      "name": "spot-2",
+      "direction": "east",
+      "bounds": [
+        26,
+        16,
+        69,
+        78
+      ]
+    },
+    {
+      "row": 1,
+      "column": 2,
+      "name": "beaten-1",
+      "direction": "east",
+      "bounds": [
+        28,
+        16,
+        68,
+        77
+      ]
+    },
+    {
+      "row": 1,
+      "column": 3,
+      "name": "beaten-2",
+      "direction": "east",
+      "bounds": [
+        22,
+        28,
+        73,
+        78
+      ]
+    },
+    {
+      "row": 1,
+      "column": 4,
+      "name": "beaten-3",
+      "direction": "east",
+      "bounds": [
+        20,
+        39,
+        77,
+        79
+      ]
+    },
+    {
+      "row": 1,
+      "column": 5,
+      "name": "beaten-4",
+      "direction": "east",
+      "bounds": [
+        19,
+        54,
+        79,
+        78
+      ]
+    },
+    {
+      "row": 2,
+      "column": 0,
+      "name": "spot-1",
+      "direction": "north",
+      "bounds": [
+        21,
+        15,
+        73,
+        78
+      ]
+    },
+    {
+      "row": 2,
+      "column": 1,
+      "name": "spot-2",
+      "direction": "north",
+      "bounds": [
+        23,
+        15,
+        73,
+        78
+      ]
+    },
+    {
+      "row": 2,
+      "column": 2,
+      "name": "beaten-1",
+      "direction": "north",
+      "bounds": [
+        25,
+        15,
+        71,
+        77
+      ]
+    },
+    {
+      "row": 2,
+      "column": 3,
+      "name": "beaten-2",
+      "direction": "north",
+      "bounds": [
+        22,
+        22,
+        74,
+        78
+      ]
+    },
+    {
+      "row": 2,
+      "column": 4,
+      "name": "beaten-3",
+      "direction": "north",
+      "bounds": [
+        18,
+        38,
+        78,
+        79
+      ]
+    },
+    {
+      "row": 2,
+      "column": 5,
+      "name": "beaten-4",
+      "direction": "north",
+      "bounds": [
+        17,
+        50,
+        79,
+        78
+      ]
+    }
+  ],
+  "alpha": "binary (0 or 255), no baked floor shadow",
+  "notes": "Native pixel frames based on the existing approved Prison character design. Existing atlas actions remain unchanged.",
+  "suggested_fps": {
+    "glide": 8,
+    "stunned": 8,
+    "beaten-vanish": 9,
+    "spot": 8,
+    "beaten": 8
+  }
+}

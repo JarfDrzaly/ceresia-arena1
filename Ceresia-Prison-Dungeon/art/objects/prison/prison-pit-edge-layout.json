@@ -1,0 +1,148 @@
+{
+  "file": "prison-pit-edge.png",
+  "description": "Transparent pit lip overlays placed on pit cells; names identify neighboring solid ground direction, not pit-facing direction.",
+  "native_tile": [
+    24,
+    24
+  ],
+  "runtime_scale": 1.0,
+  "sampling": "nearest",
+  "alpha": "binary RGBA, no ground shadow",
+  "cell_size": [
+    24,
+    24
+  ],
+  "sheet_size": [
+    192,
+    24
+  ],
+  "columns": 8,
+  "rows": 1,
+  "gutter": 0,
+  "pivot": null,
+  "pivot_type": "tile-top-left",
+  "frames": [
+    {
+      "index": 0,
+      "row": 0,
+      "column": 0,
+      "state": "north",
+      "visible_bounds": [
+        0,
+        0,
+        24,
+        11
+      ]
+    },
+    {
+      "index": 1,
+      "row": 0,
+      "column": 1,
+      "state": "south",
+      "visible_bounds": [
+        0,
+        21,
+        24,
+        24
+      ]
+    },
+    {
+      "index": 2,
+      "row": 0,
+      "column": 2,
+      "state": "west",
+      "visible_bounds": [
+        0,
+        0,
+        5,
+        24
+      ]
+    },
+    {
+      "index": 3,
+      "row": 0,
+      "column": 3,
+      "state": "east",
+      "visible_bounds": [
+        19,
+        0,
+        24,
+        24
+      ]
+    },
+    {
+      "index": 4,
+      "row": 0,
+      "column": 4,
+      "state": "north_west",
+      "visible_bounds": [
+        0,
+        0,
+        24,
+        24
+      ]
+    },
+    {
+      "index": 5,
+      "row": 0,
+      "column": 5,
+      "state": "north_east",
+      "visible_bounds": [
+        0,
+        0,
+        24,
+        24
+      ]
+    },
+    {
+      "index": 6,
+      "row": 0,
+      "column": 6,
+      "state": "south_west",
+      "visible_bounds": [
+        0,
+        0,
+        24,
+        24
+      ]
+    },
+    {
+      "index": 7,
+      "row": 0,
+      "column": 7,
+      "state": "south_east",
+      "visible_bounds": [
+        0,
+        0,
+        24,
+        24
+      ]
+    }
+  ],
+  "states": {
+    "north": [
+      0
+    ],
+    "south": [
+      1
+    ],
+    "west": [
+      2
+    ],
+    "east": [
+      3
+    ],
+    "north_west": [
+      4
+    ],
+    "north_east": [
+      5
+    ],
+    "south_west": [
+      6
+    ],
+    "south_east": [
+      7
+    ]
+  }
+}

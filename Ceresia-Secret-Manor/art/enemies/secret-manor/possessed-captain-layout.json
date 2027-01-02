@@ -1,0 +1,498 @@
+{
+  "sheet": "possessed-captain.png",
+  "cell": [
+    96,
+    96
+  ],
+  "pivot": [
+    48,
+    78
+  ],
+  "columns": 12,
+  "rows": 3,
+  "direction_order": [
+    "S",
+    "E",
+    "N"
+  ],
+  "west": "mirror E about x48",
+  "contains_shadow": false,
+  "pixel_filter": "nearest",
+  "states": {
+    "S": {
+      "idle": [
+        {
+          "cell": [
+            0,
+            0
+          ],
+          "bounds": [
+            23,
+            13,
+            67,
+            78
+          ]
+        },
+        {
+          "cell": [
+            1,
+            0
+          ],
+          "bounds": [
+            24,
+            13,
+            67,
+            78
+          ]
+        }
+      ],
+      "walk": [
+        {
+          "cell": [
+            2,
+            0
+          ],
+          "bounds": [
+            28,
+            12,
+            72,
+            78
+          ]
+        },
+        {
+          "cell": [
+            3,
+            0
+          ],
+          "bounds": [
+            28,
+            14,
+            71,
+            78
+          ]
+        },
+        {
+          "cell": [
+            4,
+            0
+          ],
+          "bounds": [
+            25,
+            12,
+            68,
+            78
+          ]
+        },
+        {
+          "cell": [
+            5,
+            0
+          ],
+          "bounds": [
+            28,
+            14,
+            69,
+            78
+          ]
+        }
+      ],
+      "turn": [
+        {
+          "cell": [
+            6,
+            0
+          ],
+          "bounds": [
+            21,
+            13,
+            66,
+            78
+          ]
+        },
+        {
+          "cell": [
+            7,
+            0
+          ],
+          "bounds": [
+            23,
+            12,
+            68,
+            78
+          ]
+        }
+      ],
+      "spot": [
+        {
+          "cell": [
+            8,
+            0
+          ],
+          "bounds": [
+            20,
+            12,
+            67,
+            78
+          ]
+        },
+        {
+          "cell": [
+            9,
+            0
+          ],
+          "bounds": [
+            25,
+            13,
+            76,
+            78
+          ]
+        }
+      ],
+      "alarm": [
+        {
+          "cell": [
+            10,
+            0
+          ],
+          "bounds": [
+            25,
+            11,
+            73,
+            78
+          ]
+        },
+        {
+          "cell": [
+            11,
+            0
+          ],
+          "bounds": [
+            22,
+            12,
+            73,
+            78
+          ]
+        }
+      ]
+    },
+    "E": {
+      "idle": [
+        {
+          "cell": [
+            0,
+            1
+          ],
+          "bounds": [
+            27,
+            14,
+            63,
+            78
+          ]
+        },
+        {
+          "cell": [
+            1,
+            1
+          ],
+          "bounds": [
+            26,
+            14,
+            62,
+            78
+          ]
+        }
+      ],
+      "walk": [
+        {
+          "cell": [
+            2,
+            1
+          ],
+          "bounds": [
+            28,
+            15,
+            68,
+            78
+          ]
+        },
+        {
+          "cell": [
+            3,
+            1
+          ],
+          "bounds": [
+            31,
+            15,
+            71,
+            78
+          ]
+        },
+        {
+          "cell": [
+            4,
+            1
+          ],
+          "bounds": [
+            27,
+            15,
+            69,
+            78
+          ]
+        },
+        {
+          "cell": [
+            5,
+            1
+          ],
+          "bounds": [
+            26,
+            15,
+            65,
+            78
+          ]
+        }
+      ],
+      "turn": [
+        {
+          "cell": [
+            6,
+            1
+          ],
+          "bounds": [
+            26,
+            14,
+            63,
+            78
+          ]
+        },
+        {
+          "cell": [
+            7,
+            1
+          ],
+          "bounds": [
+            26,
+            13,
+            65,
+            78
+          ]
+        }
+      ],
+      "spot": [
+        {
+          "cell": [
+            8,
+            1
+          ],
+          "bounds": [
+            28,
+            13,
+            70,
+            78
+          ]
+        },
+        {
+          "cell": [
+            9,
+            1
+          ],
+          "bounds": [
+            28,
+            14,
+            75,
+            78
+          ]
+        }
+      ],
+      "alarm": [
+        {
+          "cell": [
+            10,
+            1
+          ],
+          "bounds": [
+            27,
+            14,
+            74,
+            78
+          ]
+        },
+        {
+          "cell": [
+            11,
+            1
+          ],
+          "bounds": [
+            28,
+            14,
+            76,
+            78
+          ]
+        }
+      ]
+    },
+    "N": {
+      "idle": [
+        {
+          "cell": [
+            0,
+            2
+          ],
+          "bounds": [
+            29,
+            12,
+            73,
+            78
+          ]
+        },
+        {
+          "cell": [
+            1,
+            2
+          ],
+          "bounds": [
+            29,
+            12,
+            73,
+            78
+          ]
+        }
+      ],
+      "walk": [
+        {
+          "cell": [
+            2,
+            2
+          ],
+          "bounds": [
+            27,
+            11,
+            74,
+            78
+          ]
+        },
+        {
+          "cell": [
+            3,
+            2
+          ],
+          "bounds": [
+            26,
+            13,
+            71,
+            78
+          ]
+        },
+        {
+          "cell": [
+            4,
+            2
+          ],
+          "bounds": [
+            23,
+            13,
+            67,
+            78
+          ]
+        },
+        {
+          "cell": [
+            5,
+            2
+          ],
+          "bounds": [
+            28,
+            13,
+            70,
+            78
+          ]
+        }
+      ],
+      "turn": [
+        {
+          "cell": [
+            6,
+            2
+          ],
+          "bounds": [
+            29,
+            12,
+            74,
+            78
+          ]
+        },
+        {
+          "cell": [
+            7,
+            2
+          ],
+          "bounds": [
+            26,
+            13,
+            73,
+            78
+          ]
+        }
+      ],
+      "spot": [
+        {
+          "cell": [
+            8,
+            2
+          ],
+          "bounds": [
+            26,
+            14,
+            70,
+            78
+          ]
+        },
+        {
+          "cell": [
+            9,
+            2
+          ],
+          "bounds": [
+            19,
+            13,
+            70,
+            78
+          ]
+        }
+      ],
+      "alarm": [
+        {
+          "cell": [
+            10,
+            2
+          ],
+          "bounds": [
+            21,
+            13,
+            73,
+            78
+          ]
+        },
+        {
+          "cell": [
+            11,
+            2
+          ],
+          "bounds": [
+            23,
+            13,
+            77,
+            78
+          ]
+        }
+      ]
+    }
+  },
+  "scale_hint": "draw native; optional proportional scale to existing hitbox. Pivot is never animated.",
+  "notes": [
+    "Richly painted original pixel sprites. Native 96px cells, fixed foot pivot (48,78), no baked floor shadows, 36 unique poses, preserve the existing noncombat patrol states and action counts (2 idle, 4 walk, 2 turn, 2 spot, 2 alarm).",
+    "South/east/north are independently rendered; mirror E for west using the fixed pivot. Lantern light stays within the hand lantern and red plume/magenta eyes remain distinct.",
+    "Cobalt variant changes only blue fabric to vivid cobalt, preserving exact alpha geometry and non-blue steel, red plume, gold trim and magenta eyes."
+  ],
+  "variant": "normal"
+}
